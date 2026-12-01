@@ -1,0 +1,48 @@
+{
+  "method": "Exact SHA-256 matching against launch inventory or preflight input hashes. No unmatched file is asserted to be launch state.",
+  "recovered": [
+    {
+      "path": "var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/home_pose.json",
+      "sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21"
+    },
+    {
+      "path": "var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/capabilities.json",
+      "sha256": "418a921a972e01c04a3129d8399d61f7d73fa3be612d8c36e831714598ac339a"
+    },
+    {
+      "path": "var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/robot_geometry.json",
+      "sha256": "25bac56a5660d0820a39f8507808fc5ad87c4500a2a52abfccb5d3816f3a7023"
+    },
+    {
+      "path": "var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_resources.py",
+      "sha256": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4"
+    },
+    {
+      "path": "var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_geometry.json",
+      "sha256": "25bac56a5660d0820a39f8507808fc5ad87c4500a2a52abfccb5d3816f3a7023"
+    },
+    {
+      "path": "var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/config/motors/arm-004.json",
+      "sha256": "0f429a8621f67eba43caf1cd62c9ce003777df41bda2b3e4741fb20990ca1edd"
+    },
+    {
+      "path": "var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/sorting-acceptance-evidence.json",
+      "sha256": "786aecbe068af5a25636bb376f533123e2b3b6ff6278d59016d667ce109d7fd5"
+    }
+  ],
+  "unavailable": [
+    {
+      "path": "/opt/armfarm/pens/station.py",
+      "sha256": "a245aca8923d44788ab8c368cc507024ac3ca23f4e77fcaa09d39c85f204500d"
+    },
+    {
+      "path": "/opt/armfarm/reset-baseline/manifest.json",
+      "sha256": "bad13afda8b6ec7705689ad204daf2a7edba8177392b2594b4c8267e9f34bfe8"
+    },
+    {
+      "path": "/var/lib/armfarm/stations/armfarm/settings.json",
+      "sha256": "6f988d6f86fbb5e1f31541b7626ab196088f1d6a651576c7a837b25317042543"
+    }
+  ],
+  "has_launch_inventory": false
+}

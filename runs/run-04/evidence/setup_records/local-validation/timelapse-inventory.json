@@ -1,0 +1,138 @@
+{
+  "folder": "/home/pi/arm-experiment-camera/recordings/e03e6aec-4e4a-4931-9152-f6f1bd10c730",
+  "recording": {
+    "name": "e03e6aec-4e4a-4931-9152-f6f1bd10c730",
+    "started_at_utc": "2026-11-20T01:15:41.598908+00:00",
+    "deadline_unix": 1795153541.5989752,
+    "duration_limit_seconds": 16200,
+    "interval_seconds": 2,
+    "output_fps": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "source": "http://127.0.0.1:8098/frame.jpg",
+    "state": "completed",
+    "frames": 8100,
+    "last_frame_at_utc": "2026-11-20T05:45:39.603120+00:00",
+    "capture_finished_at_utc": "2026-11-20T05:45:41.600194+00:00",
+    "stopped_by_signal": false,
+    "video_bytes": 477904080,
+    "finished_at_utc": "2026-11-20T06:05:50.220154+00:00"
+  },
+  "files": [
+    {
+      "name": "timelapse.mp4",
+      "bytes": 477904080,
+      "sha256": "df157c4e85b0d8843563b5a573f8810492b84721edf5cc16023116d84e2a6b9a"
+    },
+    {
+      "name": "recording.json",
+      "bytes": 597,
+      "sha256": "76ba953455abdb4b74562477a596b7c02bdf033c13bb251f144e0a2788a0f344"
+    },
+    {
+      "name": "frames.jsonl",
+      "bytes": 1594593,
+      "sha256": "e1f82808d300fa26cb2f44d3be9b1fa9c177f41726d4e98d079eaee49f6fe9c4"
+    },
+    {
+      "name": "errors.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ffmpeg.log",
+      "bytes": 94,
+      "sha256": "31ea932b1bcb6e182adb23dd6a775de828e5bd5d14ff9c532f0993ff269b1aa9"
+    }
+  ],
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuvj420p",
+        "level": 40,
+        "color_range": "pc",
+        "color_space": "bt470bg",
+        "chroma_location": "center",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 4147200,
+        "duration": "270.000000",
+        "bit_rate": "14157045",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "8100",
+        "extradata_size": 49,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      }
+    ],
+    "format": {
+      "filename": "/home/pi/arm-experiment-camera/recordings/e03e6aec-4e4a-4931-9152-f6f1bd10c730/timelapse.mp4",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "270.000000",
+      "size": "477904080",
+      "bit_rate": "14160120",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "errors": ""
+}

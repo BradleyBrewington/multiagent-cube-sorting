@@ -1,0 +1,130 @@
+{
+  "id": "d7e42c7c-010e-4d66-bf09-8564f8017b28",
+  "pen_id": "91eee98c-f54c-4ca0-8228-307646a18acc",
+  "manifest": {
+    "actor": "operator: repeat 6; clarified sorting prompt; fresh workspaces; Pi timelapse; database-independent live control",
+    "config": {
+      "arms": [
+        "arm-003",
+        "arm-004",
+        "arm-008",
+        "arm-009"
+      ],
+      "name": "Astra - sort numbered cubes left to right - repeat 6",
+      "task": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+      "setup": "",
+      "agents": [
+        {
+          "id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+          "arms": [
+            "arm-003"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-003",
+          "task": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        },
+        {
+          "id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+          "arms": [
+            "arm-004"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-004",
+          "task": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        },
+        {
+          "id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+          "arms": [
+            "arm-008"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-008",
+          "task": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        },
+        {
+          "id": "0387a505-5168-48c5-8d6d-ba827af85404",
+          "arms": [
+            "arm-009"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-009",
+          "task": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        }
+      ],
+      "motion": true,
+      "task_id": "sort-numbered-cubes",
+      "criteria": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+      "database": false,
+      "experiment": "",
+      "repetition": 6,
+      "access_mode": "context_tools",
+      "prompt_mode": "task_only",
+      "task_version": 3,
+      "communication": true,
+      "duration_minutes": 240,
+      "communication_mode": "group",
+      "execution_environment": "central-v1"
+    },
+    "schema": 1,
+    "runtime": "claude-code",
+    "start_mode": "fresh_workspace",
+    "measurement": "recorder episodes and agent-reported outcomes; operator reviews recorded separately",
+    "worker_host": "protopi4",
+    "pen_revision": 1,
+    "freshness_version": 2
+  },
+  "state": "stopped",
+  "controls": {
+    "agents": {
+      "0387a505-5168-48c5-8d6d-ba827af85404": {
+        "database": false,
+        "communication": true
+      },
+      "4d932e9e-c2c5-4a14-a85a-65088288be54": {
+        "database": false,
+        "communication": true
+      },
+      "5c2040b8-b3f4-4b83-a6c1-8b66901b9778": {
+        "database": false,
+        "communication": true
+      },
+      "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5": {
+        "database": false,
+        "communication": true
+      }
+    },
+    "database": false,
+    "communication": true
+  },
+  "created_at": "2026-11-20 12:37:52.938458-05:00",
+  "started_at": "2026-11-20 17:38:11.605466+00:00",
+  "finished_at": "2026-11-20 20:48:52.796717+00:00",
+  "deadline": "2026-11-20 21:38:11.605466+00:00",
+  "error": null,
+  "history_deleted_at": null,
+  "history_deleted_by": null
+}

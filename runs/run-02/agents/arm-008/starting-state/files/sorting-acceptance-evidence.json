@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-18",
+  "parking_joints_observed": {
+    "shoulder_pan": 13.142857142857142,
+    "shoulder_lift": -92.83516483516483,
+    "elbow_flex": 80.13186813186813,
+    "wrist_flex": 25.23076923076923,
+    "wrist_roll": 0.21978021978021978,
+    "gripper": 49.76494291470786
+  },
+  "empty_gripper_visually_verified": true,
+  "camera_sha256": {
+    "top": "5fb28b639ab640f1f2c7e5c23cc7e7f9ff76442e05b5f8ec9a6c451ff030f671",
+    "wrist": "a3d7f57027d5333316a16b58ed1ac8984bf4b9c6268f89b5a497a5786d016f3f"
+  },
+  "limitations": "Nominal FK and visually labeled points are not external metrology. Use coarse projection followed by current visual alignment. Table heights remain nominal priors; no arbitrary-path collision acceptance."
+}

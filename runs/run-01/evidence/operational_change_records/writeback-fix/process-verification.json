@@ -1,0 +1,10 @@
+{
+  "database": "175874|46|327106347\n2026-11-14 00:30:15.671762-05\n",
+  "provider_pids": [
+    "1781455",
+    "1781456",
+    "1781457",
+    "1781458"
+  ],
+  "services": "MainPID=1780419\nId=armfarm-pen-worker.service\nActiveState=active\n\nMainPID=1780418\nId=armfarm-pens.service\nActiveState=active\n\nMainPID=1736834\nId=armfarm-auth.service\nActiveState=active\n\nMainPID=898\nId=postgresql@17-main.service\nActiveState=active\n"
+}

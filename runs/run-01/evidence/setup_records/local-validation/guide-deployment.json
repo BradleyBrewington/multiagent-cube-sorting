@@ -1,0 +1,26 @@
+[
+  {
+    "arm": "arm-003",
+    "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+    "baseline_verified": true,
+    "physical_validated": false
+  },
+  {
+    "arm": "arm-004",
+    "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+    "baseline_verified": true,
+    "physical_validated": false
+  },
+  {
+    "arm": "arm-008",
+    "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+    "baseline_verified": true,
+    "physical_validated": false
+  },
+  {
+    "arm": "arm-009",
+    "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+    "baseline_verified": true,
+    "physical_validated": false
+  }
+]

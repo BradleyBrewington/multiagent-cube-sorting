@@ -1,0 +1,130 @@
+{
+  "id": "6f0725c6-61ed-43bd-8559-c5729cc4b1a5",
+  "pen_id": "b1c014cf-857c-4e50-9151-bf69fc08b925",
+  "manifest": {
+    "actor": "operator: repeat with fresh workspaces; user selected current cube arrangement",
+    "config": {
+      "arms": [
+        "arm-003",
+        "arm-004",
+        "arm-008",
+        "arm-009"
+      ],
+      "name": "Astra - move numbered cubes left to right - repeat 2",
+      "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+      "setup": "",
+      "agents": [
+        {
+          "id": "1aafe60c-6627-4fbc-9d4c-15013e525426",
+          "arms": [
+            "arm-003"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-003",
+          "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        },
+        {
+          "id": "69766cc1-1d1d-4d64-b7df-1c34aa6de822",
+          "arms": [
+            "arm-004"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-004",
+          "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        },
+        {
+          "id": "9987b867-67fb-4aff-8467-3cafb11ed760",
+          "arms": [
+            "arm-008"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-008",
+          "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        },
+        {
+          "id": "50359d79-156a-45c2-a58b-d7c71a37f628",
+          "arms": [
+            "arm-009"
+          ],
+          "loop": "messages",
+          "name": "Astra arm-009",
+          "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+          "database": false,
+          "provider": "codex",
+          "communication": true
+        }
+      ],
+      "motion": true,
+      "task_id": "sort-numbered-cubes",
+      "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+      "database": false,
+      "experiment": "",
+      "repetition": 2,
+      "access_mode": "context_tools",
+      "prompt_mode": "task_only",
+      "task_version": 2,
+      "communication": true,
+      "duration_minutes": 240,
+      "communication_mode": "group",
+      "execution_environment": "central-v1"
+    },
+    "schema": 1,
+    "runtime": "claude-code",
+    "start_mode": "fresh_workspace",
+    "measurement": "recorder episodes and agent-reported outcomes; operator reviews recorded separately",
+    "worker_host": "protopi4",
+    "pen_revision": 1,
+    "freshness_version": 2
+  },
+  "state": "completed",
+  "controls": {
+    "agents": {
+      "1aafe60c-6627-4fbc-9d4c-15013e525426": {
+        "database": false,
+        "communication": true
+      },
+      "50359d79-156a-45c2-a58b-d7c71a37f628": {
+        "database": false,
+        "communication": true
+      },
+      "69766cc1-1d1d-4d64-b7df-1c34aa6de822": {
+        "database": false,
+        "communication": true
+      },
+      "9987b867-67fb-4aff-8467-3cafb11ed760": {
+        "database": false,
+        "communication": true
+      }
+    },
+    "database": false,
+    "communication": true
+  },
+  "created_at": "2026-11-19 11:28:12.436409-05:00",
+  "started_at": "2026-11-19 11:28:31.692943-05:00",
+  "finished_at": "2026-11-19 15:28:36.834493-05:00",
+  "deadline": "2026-11-19 15:28:31.692943-05:00",
+  "error": null,
+  "history_deleted_at": null,
+  "history_deleted_by": null
+}

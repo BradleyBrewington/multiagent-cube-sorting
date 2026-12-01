@@ -1,0 +1,458 @@
+[
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/015e24bc-67c3-4637-9283-51c28b9762bf.stderr",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/015e24bc-67c3-4637-9283-51c28b9762bf.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/055d6027-9ac6-41d5-8c59-3b37740b1057.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/055d6027-9ac6-41d5-8c59-3b37740b1057.jpg",
+    "bytes": 90728,
+    "sha256": "d2ecd6cfe289f0e7d5701c50ae10b6993f7099e785fa7fabb1466d4ade9fbd91"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/0ef87fe8-2499-46f4-bffd-3f4057024048.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/0ef87fe8-2499-46f4-bffd-3f4057024048.jpg",
+    "bytes": 147280,
+    "sha256": "e1ae51feb6f2872796da89b94f124fc3ecaf1059619e1a5fd7a614c48f87a122"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/343bb5aa-f69b-4933-b2cf-c811795b3b60.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/343bb5aa-f69b-4933-b2cf-c811795b3b60.jpg",
+    "bytes": 93384,
+    "sha256": "4263ea3e3eae8ffd7c8531422482dfbc1c5a030e900881129a0843510839354e"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/43fa7a96-7655-4b13-8304-91894c3099cf.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/43fa7a96-7655-4b13-8304-91894c3099cf.jpg",
+    "bytes": 143016,
+    "sha256": "2c153cf7c2632836399e2f78d1e8d571b028135a3ed72a43601a3e4d10bf7527"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/442f5472-22fa-45b8-b268-b692bb2d92ba.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/442f5472-22fa-45b8-b268-b692bb2d92ba.jpg",
+    "bytes": 91728,
+    "sha256": "f48a1585d20e43dc5a04b6cad9288f374168a3c34663afe51fbf40870dfe93c2"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/5ab5dc8c-ad8e-4ca0-90b8-31bf8019ecb7.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/5ab5dc8c-ad8e-4ca0-90b8-31bf8019ecb7.jpg",
+    "bytes": 88824,
+    "sha256": "dc71c18a260f6445752e67ce9e7bc278240ee9cc211532b3089c2d8da829bf0d"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/667023c3-13c2-4f41-8b20-a8b80e8b5230.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/667023c3-13c2-4f41-8b20-a8b80e8b5230.jpg",
+    "bytes": 93800,
+    "sha256": "df1541393cb71eac60898b319784cdcd695a718eba553c71bde22deedda63844"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/67ed15fd-e2d1-443f-a160-4b1b53935102.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/67ed15fd-e2d1-443f-a160-4b1b53935102.jpg",
+    "bytes": 141884,
+    "sha256": "368cdd206430d95111ae7f93a62f063c35ed278d5753387b4b39df9f3c515e3a"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/9e9aac7c-635d-49ba-a282-61cd9f9d65e5.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/9e9aac7c-635d-49ba-a282-61cd9f9d65e5.jpg",
+    "bytes": 89560,
+    "sha256": "6d3cb63f2ce80f0fd688c1569050548d24d8ee979b025cc97b4a48f64d3a6405"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/b9a788aa-2bb8-426b-b537-2b7cc620ccdd.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/b9a788aa-2bb8-426b-b537-2b7cc620ccdd.jpg",
+    "bytes": 141880,
+    "sha256": "57389fcb77c0ef4c573024a45434933fa8ef5460a7dd35ed89284b9ba57aa036"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/cced25e6-101a-4e1e-96f0-539f22b73000.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/cced25e6-101a-4e1e-96f0-539f22b73000.jpg",
+    "bytes": 88552,
+    "sha256": "77dde93173d78fb374042c6e28fe3d5b162404461e9206b5b75940f03d6023b0"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/d4f6f1c7-8f08-4c86-9118-d5f5312de479.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/d4f6f1c7-8f08-4c86-9118-d5f5312de479.jpg",
+    "bytes": 143256,
+    "sha256": "e5b5caa92a7dad165eedf07534c3bcf46ef49c29578f8c1f20058434cf71a852"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/f929df6a-270e-47ff-97d5-eb859e3302c2.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/f929df6a-270e-47ff-97d5-eb859e3302c2.jpg",
+    "bytes": 150468,
+    "sha256": "771121c47b1b2bbd362be0eed10fb0608925fa1a26a06f466102a50402eb8f78"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/fc1532a5-d23f-40df-a3b7-7d0fb085ed7f.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/fc1532a5-d23f-40df-a3b7-7d0fb085ed7f.jpg",
+    "bytes": 147712,
+    "sha256": "dd205f6da0b970544e7c68204f2b842c5206d304780c8bbe7cdf58a7a55d2c79"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/fe9f655f-3e12-48f9-9a3e-36270de7d7e3.jpg",
+    "package_path": "gateway/0bda7f96-d36e-4fef-a0bd-31dd1622ed56/workspace/fe9f655f-3e12-48f9-9a3e-36270de7d7e3.jpg",
+    "bytes": 143428,
+    "sha256": "829b18de54dddab450d8eb3828bdba813ba4d90e970dc8bafd8b13a9faa33795"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/bbba357a-1be9-40b1-b5a8-6afd368aa388.stderr",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/bbba357a-1be9-40b1-b5a8-6afd368aa388.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/0aacaeae-1aae-4618-9732-c30b486e5342.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/0aacaeae-1aae-4618-9732-c30b486e5342.jpg",
+    "bytes": 120004,
+    "sha256": "c26763b15be6761a3844d46c99945e1303ed27e5ba81368d9c1911a5a62afeec"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/1a1c4a46-8fa1-456e-9ea4-ac428912006a.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/1a1c4a46-8fa1-456e-9ea4-ac428912006a.jpg",
+    "bytes": 88056,
+    "sha256": "0916069d95beb4e54989fe894f33b6aa54eb6e2f545aa522916e55724aba23d8"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/37df7a7f-306f-4f60-a790-284a47675103.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/37df7a7f-306f-4f60-a790-284a47675103.jpg",
+    "bytes": 126208,
+    "sha256": "20f671bd430b3aee72a5e01c2121362911cd8368fd560df1a80f5eef42da5c14"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/44033cb1-4f8c-4c31-94ee-4cac3984ef34.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/44033cb1-4f8c-4c31-94ee-4cac3984ef34.jpg",
+    "bytes": 128260,
+    "sha256": "9cece7400a89f599108560964f0144531d64024ce7d17998c54dd43585d03cb2"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/4679218f-f12e-4a32-8637-faa5992ba4ac.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/4679218f-f12e-4a32-8637-faa5992ba4ac.jpg",
+    "bytes": 88368,
+    "sha256": "e2510ef1602f09f66840713c3b07bcf44b3d630c2a9e1c7dbc35c1c996d87195"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/4b7a634c-e4d1-449d-9e42-63ee8ab93d4f.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/4b7a634c-e4d1-449d-9e42-63ee8ab93d4f.jpg",
+    "bytes": 119724,
+    "sha256": "86315aecb16f63b2ee41b016f4f7c88489bd39e3e583535a014775cee53343bc"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/5270c250-9d15-40c3-b278-7a5c4d9daf59.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/5270c250-9d15-40c3-b278-7a5c4d9daf59.jpg",
+    "bytes": 127768,
+    "sha256": "0b9b207f8cb5990f8d32a0b328bfeb05d3857cbc4c6844265f6104ee4b1b1570"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/7138606b-79b0-4694-bf3c-27c1f06a52c5.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/7138606b-79b0-4694-bf3c-27c1f06a52c5.jpg",
+    "bytes": 119416,
+    "sha256": "b916e9729313812892eebb51b501cde24d946bfba597e239a556b34f829fd724"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/7163ec43-f741-4ff9-978d-02c26c5ecbd8.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/7163ec43-f741-4ff9-978d-02c26c5ecbd8.jpg",
+    "bytes": 104208,
+    "sha256": "e048681eed2349c49b238c1f51ce7f8380c629de41ab8054d599235b2b976ebe"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/75bb00b8-cdb0-4fe1-8979-f2c1b0922893.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/75bb00b8-cdb0-4fe1-8979-f2c1b0922893.jpg",
+    "bytes": 120152,
+    "sha256": "dc1db1e1df624c5bfc2d706ebb337d63042818af0a6eddf46ee0f3c89f644a44"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/76496e97-a4f4-4901-a999-02555890b094.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/76496e97-a4f4-4901-a999-02555890b094.jpg",
+    "bytes": 126528,
+    "sha256": "3f8208e5674df039f68d6dbc41e84f3d59db7b10fcfa24e383f19a3ee4b3b985"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/7b61f7f9-f220-49a6-80f4-bcd80c2d5a7d.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/7b61f7f9-f220-49a6-80f4-bcd80c2d5a7d.jpg",
+    "bytes": 124772,
+    "sha256": "90a70a340619c1e28a637266589e355f618055c842a383396c28fab1bec030ac"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/838de755-426b-4164-851d-4f0cced911be.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/838de755-426b-4164-851d-4f0cced911be.jpg",
+    "bytes": 85536,
+    "sha256": "6c2efcf1bd4ab5b156ae05c5da4425bec59d60d6ddb51916946bcbafa40b888b"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/8ef5f5cd-da7a-4fac-9480-09869a530829.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/8ef5f5cd-da7a-4fac-9480-09869a530829.jpg",
+    "bytes": 126080,
+    "sha256": "a6be95cb9fe6a4c6a45bd1cf2e41d16a036c3cb05b449eab6e6c8002062576bd"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/9b5b34a3-5600-4f94-a186-e5767a2acb8e.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/9b5b34a3-5600-4f94-a186-e5767a2acb8e.jpg",
+    "bytes": 83640,
+    "sha256": "c0572889e02a90ceacb2b6b99187be6fcb3212a31964e0fd514d4d4197781673"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/b648a435-4410-4bea-81ea-fa3c1f336688.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/b648a435-4410-4bea-81ea-fa3c1f336688.jpg",
+    "bytes": 85848,
+    "sha256": "ea1fa461212d2e046c920cb001ee04c9d88c3dc0362eb639555d5412c8cfd399"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/caafd66a-6885-4b72-afbc-231a1381fc87.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/caafd66a-6885-4b72-afbc-231a1381fc87.jpg",
+    "bytes": 127452,
+    "sha256": "6c7f38014140b961bfcc7472b73cdbf3a86bb268250279642f57b6697f6f1a91"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/cf751dc4-5dee-439b-a40b-d1c1a61d286b.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/cf751dc4-5dee-439b-a40b-d1c1a61d286b.jpg",
+    "bytes": 119096,
+    "sha256": "9a3bc465c363829da77ea12583a64bbd6498cd5a86a98d4036aeb27be5b66093"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/f1f6da09-7cf4-44ff-ae27-44f6acb92dbb.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/f1f6da09-7cf4-44ff-ae27-44f6acb92dbb.jpg",
+    "bytes": 119732,
+    "sha256": "cac866e946b446a240725d9c13b875cf946acca1a30959fdea35bba022f4f544"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/f2142927-74b7-4ec3-8339-a6543e5bac53.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/f2142927-74b7-4ec3-8339-a6543e5bac53.jpg",
+    "bytes": 119968,
+    "sha256": "86bcdf39b99f0956d769a25dade3f80aa1fd757f035431387e408c5a2f69ac34"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/63e439bd-c256-4407-a491-79cb1968eef8/workspace/f86b85d6-3608-467c-80f6-5fc97dcd4a34.jpg",
+    "package_path": "gateway/63e439bd-c256-4407-a491-79cb1968eef8/workspace/f86b85d6-3608-467c-80f6-5fc97dcd4a34.jpg",
+    "bytes": 105936,
+    "sha256": "bf2ade2637dfbbcace47fda3aceeb74df88686ad90a49e23955cabc00d25c5b1"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/7e9df3c7-66bc-49b0-a6c3-8d2cce17be7e.stderr",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/7e9df3c7-66bc-49b0-a6c3-8d2cce17be7e.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/01071421-49c6-44f4-a909-4ed15aecdb9a.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/01071421-49c6-44f4-a909-4ed15aecdb9a.jpg",
+    "bytes": 61400,
+    "sha256": "87a3a1125038f2daf949ee4fcdb4e920ed05a7fe0abf76841218ed960f591cdb"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/0e24a542-0258-4200-9317-1d4c668bd79f.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/0e24a542-0258-4200-9317-1d4c668bd79f.jpg",
+    "bytes": 122744,
+    "sha256": "9b6aaa8d437253b39adf5555c85b8bd3651e8015ba77c4efa6ff70654355c3c4"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/23cd74d5-fbad-4788-b9af-a8b022f84e97.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/23cd74d5-fbad-4788-b9af-a8b022f84e97.jpg",
+    "bytes": 119368,
+    "sha256": "21678717bf138b26768e671fba66946cccc7c0dcad5df672d4da2a774cb11a9d"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/28b37e0a-4b56-4eab-aa92-7ae5a7a0c3c0.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/28b37e0a-4b56-4eab-aa92-7ae5a7a0c3c0.jpg",
+    "bytes": 118220,
+    "sha256": "6b0c9381365a1f418cdcc18a6ca7f102eb00d137271ac54c8dfdd6d65c3427db"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/3a9f3305-c73b-4c80-8df0-ec69295f5a4f.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/3a9f3305-c73b-4c80-8df0-ec69295f5a4f.jpg",
+    "bytes": 117328,
+    "sha256": "67671a861049bbeee8110ffb86bea4818ad05f341525f2ef634594c4c08987bd"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/45a79c8f-388d-4ce1-b285-5e36a210e543.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/45a79c8f-388d-4ce1-b285-5e36a210e543.jpg",
+    "bytes": 117812,
+    "sha256": "ff90c60081b6892973c6ce6cbcb4f979f607cf66d5692f1b05bf7af008c8101d"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/47e9f237-e34c-4ba9-9d49-641b2b1a06bd.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/47e9f237-e34c-4ba9-9d49-641b2b1a06bd.jpg",
+    "bytes": 119108,
+    "sha256": "3df64c10c460e01b02400464f7d318e056b198c5870e40be27fcc137e1da0bd9"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/5531af70-3d3b-46ef-9d3e-b2726386a9f5.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/5531af70-3d3b-46ef-9d3e-b2726386a9f5.jpg",
+    "bytes": 69288,
+    "sha256": "c81b0b4ac069c22b8863b5220861f420fefa8cd131866c60e76e85458726d544"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/5f169943-24c1-49e3-bedb-ec78ec1b63c2.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/5f169943-24c1-49e3-bedb-ec78ec1b63c2.jpg",
+    "bytes": 124024,
+    "sha256": "752216ccded7f46829a74e01fe5e647e3ee537d40eb84ee78670e0a68bbfeeb8"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/7eb6ddcf-a860-40a2-ad8b-bd43e7e0a391.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/7eb6ddcf-a860-40a2-ad8b-bd43e7e0a391.jpg",
+    "bytes": 118008,
+    "sha256": "76dd3610806f34e80936ff91d1d6602e0708d0f8c33a76623fcd99c5124b44ae"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/83907c08-d759-4bf8-a93d-e0015a21b930.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/83907c08-d759-4bf8-a93d-e0015a21b930.jpg",
+    "bytes": 65832,
+    "sha256": "194895c879f03a8f0158adda0529e43693ba6aeef103ee37f7a360c620cbca00"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/95f57f12-2188-46f3-9d6f-15a7363a7857.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/95f57f12-2188-46f3-9d6f-15a7363a7857.jpg",
+    "bytes": 122216,
+    "sha256": "2471097cf0631931055dab7c2312ca754a4e91760760e1c8875395079ed3ddad"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/a178b3a4-f5c8-4900-992d-d7e986fa91d1.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/a178b3a4-f5c8-4900-992d-d7e986fa91d1.jpg",
+    "bytes": 119212,
+    "sha256": "519f80b740fb0ec99c1ec419a01f2aedb33a1196fcb9a7f63aabcb6c87783814"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/cfd37454-8c50-408b-81c2-0923c2063ad9.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/cfd37454-8c50-408b-81c2-0923c2063ad9.jpg",
+    "bytes": 58232,
+    "sha256": "338f1094389d6d1f626a5c728c1b322d65c8dbd1894bfc4ed82b5815713453cd"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/e1381ad7-ed17-4f9e-bae7-90af2ff97266.jpg",
+    "package_path": "gateway/8d1c691e-8a59-4d09-b64f-b8e70986807f/workspace/e1381ad7-ed17-4f9e-bae7-90af2ff97266.jpg",
+    "bytes": 123132,
+    "sha256": "43b48d2a8ba342e030f8b56aacad8926f43ff359e5cc2f26d15281e4171254dd"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/7ed6bf3d-98ef-472a-a5ed-7a3995ff01bf.stderr",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/7ed6bf3d-98ef-472a-a5ed-7a3995ff01bf.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/2db133b7-eeea-4557-8cd5-9a9879bd9bcf.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/2db133b7-eeea-4557-8cd5-9a9879bd9bcf.jpg",
+    "bytes": 55824,
+    "sha256": "39fd6ad010d68d4aa5b157baed93dcf57a4102bd4156220e73fa4d027f61696a"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/365e7408-5697-4693-8aa9-f0d0213a12ca.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/365e7408-5697-4693-8aa9-f0d0213a12ca.jpg",
+    "bytes": 56912,
+    "sha256": "6642886b47bcd8fb865dd8648b07ac328ec621a09deb0cdfca358cf4942bc2d0"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/38dc94ec-2a69-4343-b03b-deb946e92523.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/38dc94ec-2a69-4343-b03b-deb946e92523.jpg",
+    "bytes": 40092,
+    "sha256": "796969e323952d28081032725d2ba0e0f60f27a8428d22c28a85ff58009de3a4"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/397b4ec4-311e-4cbd-b584-0f792a77f825.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/397b4ec4-311e-4cbd-b584-0f792a77f825.jpg",
+    "bytes": 56992,
+    "sha256": "dca72829922467fe5ca5b2948863d1b655f5bec6699cde0bd971554f7d832587"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/39bb1ae1-0427-4122-b878-75e4a47bb010.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/39bb1ae1-0427-4122-b878-75e4a47bb010.jpg",
+    "bytes": 39988,
+    "sha256": "f41931a831fbce9384c6837993a17f91c41e89feda9a73f51179a7f1e23d178d"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/546d6d86-ea55-4455-bfba-2da29ed77217.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/546d6d86-ea55-4455-bfba-2da29ed77217.jpg",
+    "bytes": 42354,
+    "sha256": "ed9819d90178ee406c7daa474bae5c33007d5daf134f43743a01d57c217ab287"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/7819a1a3-ab30-46e5-b8a4-0f13d6d17697.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/7819a1a3-ab30-46e5-b8a4-0f13d6d17697.jpg",
+    "bytes": 54384,
+    "sha256": "fd6e2dce3d3f8ebd43600d04707a78e1225312dbfea90871d7a2b7b56fcbb229"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/7873b989-7f4a-49c5-8844-d6685b98570b.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/7873b989-7f4a-49c5-8844-d6685b98570b.jpg",
+    "bytes": 67680,
+    "sha256": "c71016e60940f5dd324fef6c419ba79ee84066fb623495a0a8d1e149a6d0378f"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/7fc1e770-61b4-41ff-a1c2-ee19e86217eb.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/7fc1e770-61b4-41ff-a1c2-ee19e86217eb.jpg",
+    "bytes": 42856,
+    "sha256": "6e14d223092b87ba1bad890de78d82e0d4d8cfdf44ec4d9e9b08cf51b46db664"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/97001398-42df-4e7f-872c-d735a62c91eb.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/97001398-42df-4e7f-872c-d735a62c91eb.jpg",
+    "bytes": 61864,
+    "sha256": "900692c0fad8c5bcce7d4ef831c9169e1ac4660f9624243c8f805810eca35da4"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/9db2acae-26ac-4ad1-9bf3-d8ef982ed61b.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/9db2acae-26ac-4ad1-9bf3-d8ef982ed61b.jpg",
+    "bytes": 42832,
+    "sha256": "6d9664430d22bf6c67c1bcefc45302ca47f490bf8251314ab63e3f9aec3f52c3"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/a141d4f8-d86c-4fad-a9c5-09a6604768cc.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/a141d4f8-d86c-4fad-a9c5-09a6604768cc.jpg",
+    "bytes": 44130,
+    "sha256": "a94d129fa33f74367428321e423c9d3319e4c884d769bb57cfc5406b358c2e5b"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/ae69ff34-cfe9-4571-b010-11927f7b3edc.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/ae69ff34-cfe9-4571-b010-11927f7b3edc.jpg",
+    "bytes": 39904,
+    "sha256": "5c1eddba8db35c705d27143592484316a342688b3aada1f22e7a650d2437ab6f"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/bb33c226-fa21-47dd-ad23-051686929643.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/bb33c226-fa21-47dd-ad23-051686929643.jpg",
+    "bytes": 42292,
+    "sha256": "d8b528a56515982784cde602b5596e4f4e5e50725f7b14b40a5976d2f5247f36"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/be076880-7ade-4ec2-b8cd-1f0051a87bf3.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/be076880-7ade-4ec2-b8cd-1f0051a87bf3.jpg",
+    "bytes": 40256,
+    "sha256": "4dc45d36cce06cd6cbe5ec12b46693aff8d31a7a571eb90d6ae9f63ccb46a018"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/de585320-f866-4986-aac7-e9007caa0903.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/de585320-f866-4986-aac7-e9007caa0903.jpg",
+    "bytes": 42334,
+    "sha256": "5661d77a646293768269a64e967dc29919cc72d252d27ec29650a27cabe585a3"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/e711baec-f5ed-4302-9b57-4f9ff6194817.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/e711baec-f5ed-4302-9b57-4f9ff6194817.jpg",
+    "bytes": 40160,
+    "sha256": "f0dc2f17869477fac870b95201671bb2800a26616da6561ccc5ea5f268f0a383"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/eaf0403a-316b-4940-a482-e797a1608f11.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/eaf0403a-316b-4940-a482-e797a1608f11.jpg",
+    "bytes": 44592,
+    "sha256": "ea67ac43b52e864fc961e3dd85bce0ba3ac99834e7e2920a29c509f39bfd0a85"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/f306acf9-9009-4d75-84a3-ad46650af27f.jpg",
+    "package_path": "gateway/a6281b53-3817-46a2-8677-c17d9d9c2d4c/workspace/f306acf9-9009-4d75-84a3-ad46650af27f.jpg",
+    "bytes": 40078,
+    "sha256": "3f7c84bc87004eb66583785a55f16d8f33cf3038ec4188ef0126e68bb8d28f0f"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/shared/scene.json",
+    "package_path": "gateway/shared/scene.json",
+    "bytes": 1184,
+    "sha256": "4ea1389b6fc85ac7f5e75d45637e7cedebb7554279bf19036e6f8ba46e208170"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/8a4647ca-11c9-4f6f-85a9-7b0354d89394/shared/scene.lock",
+    "package_path": "gateway/shared/scene.lock",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

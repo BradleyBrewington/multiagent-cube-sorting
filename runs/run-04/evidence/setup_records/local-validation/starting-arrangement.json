@@ -1,0 +1,6 @@
+{
+  "left_to_right": [3, 1, 4, 2],
+  "arms_left_to_right": ["arm-003", "arm-004", "arm-009", "arm-008"],
+  "source": "Observed in top-camera snapshots during preparation; cubes left in user placement",
+  "previous_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731"
+}

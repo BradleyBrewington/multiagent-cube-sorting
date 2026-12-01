@@ -1,0 +1,39 @@
+{
+  "state": "running",
+  "run_id": "8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+  "started_at": "2026-11-20 11:26:52.217703-05:00",
+  "deadline": "2026-11-20 15:26:52.217703-05:00",
+  "timelapse": {
+    "name": "8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+    "started_at_utc": "2026-11-20T16:26:29.987720+00:00",
+    "deadline_unix": 1795208189.9877973,
+    "duration_limit_seconds": 16200,
+    "interval_seconds": 2,
+    "output_fps": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "source": "http://127.0.0.1:8098/frame.jpg",
+    "state": "recording",
+    "frames": 21,
+    "last_frame_at_utc": "2026-11-20T16:27:09.992166+00:00",
+    "production_recording_started": true
+  },
+  "initial_prompts_verified": true,
+  "database_independent_live_control": true,
+  "browser_group_chat_verified": true,
+  "live_request_seconds": 0.14587682695128024,
+  "previous_verification_attempt": "8a81c106-1115-4339-bf10-8fc6af2a313f",
+  "source_hashes": {
+    "runtime.py": "a13949c88fa33fa1a591a9d9bee4e2e734488d8084cc0f2f4d9c05c23a6fc53d",
+    "live_worker.py": "9968226c58ee33c3c468f8dde9b6ef265a6188edadca9b852fb1b97f00b24fcb",
+    "live_state.py": "b7a9d458f9f4298bb71acec5284504e4d07715a30d0d09e14bfad177db2c03bd",
+    "live_archive.py": "b046b3870035428bd7cdd5d6ba3ae23b1d2e18158d8c3193d3bf3e9dded97605",
+    "live_bridge.py": "28c59bf390ecb0a7a7589b1d3273192418d97a8ff20c44b8a45ed72ce4c9506c",
+    "live_view.py": "5c417e21c8d749a95a4234fc9d6aa211c6e112e831c7f0a6997b6976dc283555",
+    "service.py": "6343cec6d2ca44963312476ebb94831e85a0da1cd7daf5a5062330ac5ccc6f85",
+    "store.py": "b35e4758e9689f6d4a4cf55df1c2d19c198031b4971d9498886230777da8415d",
+    "static/app.js": "4825908f244e61d2c3988d270d1373c7296c2f85e98563b7e8efecf3e7f79671"
+  }
+}

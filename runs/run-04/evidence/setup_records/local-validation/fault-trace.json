@@ -1,0 +1,398 @@
+[
+  {
+    "at": "2026-11-19 18:53:12.200537-05:00",
+    "operation": "7a9a8a4d-6905-41fd-bf58-1cae05444424",
+    "code": "import robot_resources as r,recording\nrecording.start_recording('Transport cube4 to rightmost final site')\nwith r.hardware() as b:\n for pt in [[.23,-.09,.14],[.263,-.008,.14]]:\n  s=r.state(b);assert not any(s['faults'].values());p=r.cartesian_plan(pt,s['joints'],s['limits'],tilt=35,roll=3,offset=[0,-.025,0]);m=r.move(b,p['joints'],5,precision=True);print(m);assert max(abs(m['final'][j]-v) for j,v in m['requested'].items())<2\nrecording.stop_recording(success=False,notes='Cube4 transported to final hover; release pending')",
+    "receipt": {
+      "episodes": [
+        {
+          "id": "20261119T175315-ca6fd979",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "7a9a8a4d-6905-41fd-bf58-1cae05444424",
+          "attempt_id": "7a9a8a4d-6905-41fd-bf58-1cae05444424",
+          "started": 1795132395.1075706,
+          "finished": null,
+          "frames": null,
+          "success": null,
+          "quality_flags": null,
+          "training_ready": null,
+          "episode_purpose": "task_attempt",
+          "state": "started"
+        },
+        {
+          "id": "20261119T175315-ca6fd979",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "7a9a8a4d-6905-41fd-bf58-1cae05444424",
+          "attempt_id": "7a9a8a4d-6905-41fd-bf58-1cae05444424",
+          "started": 1795132395.1075706,
+          "finished": 1795132413.8200278,
+          "frames": 455,
+          "success": false,
+          "quality_flags": [],
+          "training_ready": true,
+          "episode_purpose": "task_attempt",
+          "state": "finalized"
+        }
+      ],
+      "operation": "7a9a8a4d-6905-41fd-bf58-1cae05444424",
+      "arm": "arm-008",
+      "exit_code": 0,
+      "cancelled": false,
+      "seconds": 19.626005034006084,
+      "output": "{'requested': {'shoulder_pan': 21.189547608289637, 'shoulder_lift': -31.5959520548276, 'elbow_flex': 15.653776809466784, 'wrist_flex': 71.00898772783619, 'wrist_roll': 3.0}, 'final': {'shoulder_pan': 21.142857142857142, 'shoulder_lift': -31.736263736263737, 'elbow_flex': 15.692307692307692, 'wrist_flex': 71.03296703296704, 'wrist_roll': 2.9450549450549453}}\n{'requested': {'shoulder_pan': -1.745050201535722, 'shoulder_lift': -25.447363804325438, 'elbow_flex': 10.901342417054213, 'wrist_flex': 69.60544258873789, 'wrist_roll': 3.0}, 'final': {'shoulder_pan': -1.8021978021978022, 'shoulder_lift': -25.318681318681318, 'elbow_flex': 11.208791208791208, 'wrist_flex': 69.45054945054945, 'wrist_roll': 2.9450549450549453}}\n",
+      "output_truncated": false,
+      "output_characters": 723,
+      "log_path": "7a9a8a4d-6905-41fd-bf58-1cae05444424.log",
+      "fault_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "freshness_version": 2
+    }
+  },
+  {
+    "at": "2026-11-19 18:53:44.127202-05:00",
+    "operation": "101eaa77-a930-4905-8043-252c38a3789b",
+    "code": "import robot_resources as r,recording\nrecording.start_recording('Lower cube4 at final rightmost site')\nwith r.hardware() as b:\n s=r.state(b);p=r.cartesian_plan([.263,-.008,.04],s['joints'],s['limits'],tilt=35,roll=3,offset=[0,-.025,0]);print(r.move(b,p['joints'],6,precision=True))\nrecording.stop_recording(success=False,notes='Lowered at final site; release pending')",
+    "receipt": {
+      "episodes": [
+        {
+          "id": "20261119T175346-f3e74bc9",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "101eaa77-a930-4905-8043-252c38a3789b",
+          "attempt_id": "101eaa77-a930-4905-8043-252c38a3789b",
+          "started": 1795132427.0043457,
+          "finished": null,
+          "frames": null,
+          "success": null,
+          "quality_flags": null,
+          "training_ready": null,
+          "episode_purpose": "task_attempt",
+          "state": "started"
+        },
+        {
+          "id": "20261119T175346-f3e74bc9",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "101eaa77-a930-4905-8043-252c38a3789b",
+          "attempt_id": "101eaa77-a930-4905-8043-252c38a3789b",
+          "started": 1795132427.0043457,
+          "finished": 1795132436.6911857,
+          "frames": 203,
+          "success": false,
+          "quality_flags": [
+            "camera_error"
+          ],
+          "training_ready": false,
+          "episode_purpose": "task_attempt",
+          "state": "finalized"
+        }
+      ],
+      "operation": "101eaa77-a930-4905-8043-252c38a3789b",
+      "arm": "arm-008",
+      "exit_code": 0,
+      "cancelled": false,
+      "seconds": 10.614217316004215,
+      "output": "{'requested': {'shoulder_pan': -1.7449824951948145, 'shoulder_lift': -20.606387544611227, 'elbow_flex': 50.453738388531306, 'wrist_flex': 25.21206834544545, 'wrist_roll': 3.0}, 'final': {'shoulder_pan': -1.8021978021978022, 'shoulder_lift': -20.395604395604394, 'elbow_flex': 50.59340659340659, 'wrist_flex': 25.494505494505493, 'wrist_roll': 2.9450549450549453}}\n",
+      "output_truncated": false,
+      "output_characters": 364,
+      "log_path": "101eaa77-a930-4905-8043-252c38a3789b.log",
+      "fault_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "freshness_version": 2
+    }
+  },
+  {
+    "at": "2026-11-19 18:54:10.943089-05:00",
+    "operation": "f805ac93-33fd-47b6-9e5c-84bdf243f010",
+    "code": "import robot_resources as r,recording\nrecording.start_recording('Release cube4 at final rightmost location')\nwith r.hardware() as b:\n print(r.move(b,{'gripper':50},2))\n s=r.state(b);p=r.cartesian_plan([.263,-.008,.14],s['joints'],s['limits'],tilt=35,roll=3,offset=[0,-.025,0]);print(r.move(b,p['joints'],6,precision=True))\nrecording.stop_recording(success=True,notes='Cube4 released at final rightmost site, empty gripper retracted')",
+    "receipt": {
+      "episodes": [
+        {
+          "id": "20261119T175417-500031b9",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "f805ac93-33fd-47b6-9e5c-84bdf243f010",
+          "attempt_id": "f805ac93-33fd-47b6-9e5c-84bdf243f010",
+          "started": 1795132457.0658448,
+          "finished": null,
+          "frames": null,
+          "success": null,
+          "quality_flags": null,
+          "training_ready": null,
+          "episode_purpose": "task_attempt",
+          "state": "started"
+        },
+        {
+          "id": "20261119T175417-500031b9",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "f805ac93-33fd-47b6-9e5c-84bdf243f010",
+          "attempt_id": "f805ac93-33fd-47b6-9e5c-84bdf243f010",
+          "started": 1795132457.0658448,
+          "finished": 1795132470.9176416,
+          "frames": 322,
+          "success": true,
+          "quality_flags": [],
+          "training_ready": true,
+          "episode_purpose": "task_attempt",
+          "state": "finalized"
+        }
+      ],
+      "operation": "f805ac93-33fd-47b6-9e5c-84bdf243f010",
+      "arm": "arm-008",
+      "exit_code": 0,
+      "cancelled": false,
+      "seconds": 14.817906455995399,
+      "output": "{'requested': {'gripper': 50}, 'final': {'gripper': 49.76494291470786}}\n{'requested': {'shoulder_pan': -1.7450502138203783, 'shoulder_lift': -25.447363712036942, 'elbow_flex': 10.901342292528152, 'wrist_flex': 69.60544269351404, 'wrist_roll': 3.0}, 'final': {'shoulder_pan': -1.8021978021978022, 'shoulder_lift': -25.75824175824176, 'elbow_flex': 11.12087912087912, 'wrist_flex': 69.8021978021978, 'wrist_roll': 2.9450549450549453}}\n",
+      "output_truncated": false,
+      "output_characters": 433,
+      "log_path": "f805ac93-33fd-47b6-9e5c-84bdf243f010.log",
+      "fault_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "freshness_version": 2
+    }
+  },
+  {
+    "at": "2026-11-19 18:54:46.326265-05:00",
+    "operation": "7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1",
+    "code": "import robot_resources as r,recording,json,numpy as np\nrecording.start_recording('Park arm008 after completed sorting')\nwith r.hardware() as b:\n s=r.state(b);q=json.load(open('capabilities.json'))['parking_joints_deg'];zs=[r.tool_pose({j:s['joints'][j]+f*(v-s['joints'][j]) for j,v in q.items()})[2,3] for f in np.linspace(0,1,61)];print('min_z',min(zs));assert min(zs)>.11\n print(r.move(b,{**q,'gripper':50},9,precision=True))\nrecording.stop_recording(success=True,notes='Arm parked empty after cube4 final placement')",
+    "receipt": {
+      "episodes": [
+        {
+          "id": "20261119T175448-1441030c",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1",
+          "attempt_id": "7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1",
+          "started": 1795132488.7858574,
+          "finished": null,
+          "frames": null,
+          "success": null,
+          "quality_flags": null,
+          "training_ready": null,
+          "episode_purpose": "reset",
+          "state": "started"
+        },
+        {
+          "id": "20261119T175448-1441030c",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1",
+          "attempt_id": "7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1",
+          "started": 1795132488.7858574,
+          "finished": 1795132500.280962,
+          "frames": 271,
+          "success": null,
+          "quality_flags": [
+            "interrupted",
+            "target_outside_calibration"
+          ],
+          "training_ready": false,
+          "episode_purpose": "reset",
+          "state": "interrupted"
+        }
+      ],
+      "operation": "7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1",
+      "arm": "arm-008",
+      "exit_code": 1,
+      "cancelled": false,
+      "seconds": 11.76919042901136,
+      "output": "min_z 0.13804027238942687\n[feedback] Motor response missing; retrying 1/2.\nTraceback (most recent call last):\n  File \"/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1.py\", line 5, in <module>\n    print(r.move(b,{**q,'gripper':50},9,precision=True))\n          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/robot_resources.py\", line 257, in move\n    raise RuntimeError(f\"{j}: motor fault\")\nRuntimeError: shoulder_pan: motor fault\n",
+      "output_truncated": false,
+      "output_characters": 670,
+      "log_path": "7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1.log",
+      "fault_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "freshness_version": 2
+    }
+  },
+  {
+    "at": "2026-11-19 18:55:25.838922-05:00",
+    "operation": "f4c753e7-836f-490d-9a2a-1d95de780f03",
+    "code": "import recording,calibrate_workspace as c\nfrom lerobot.motors import Motor,MotorNormMode\nfrom lerobot.motors.feetech import FeetechMotorsBus\nb=FeetechMotorsBus(port=recording.serial_port(),motors={'shoulder_pan':Motor(1,'sts3215',MotorNormMode.DEGREES)})\ntry:\n b.connect(handshake=False)\n for name in ['Present_Position','Goal_Position','Present_Temperature','Present_Load','Present_Voltage','Status','Torque_Enable','Min_Position_Limit','Max_Position_Limit']:\n  print(name,c.read_register(b,name,'shoulder_pan'))\nfinally:b.disconnect(disable_torque=False)\n",
+    "receipt": {
+      "episodes": [],
+      "operation": "f4c753e7-836f-490d-9a2a-1d95de780f03",
+      "arm": "arm-008",
+      "exit_code": 0,
+      "cancelled": false,
+      "seconds": 2.6054376769898226,
+      "output": "Present_Position (1134, 32)\nGoal_Position (64256, 32)\nPresent_Temperature (31, 32)\nPresent_Load (200, 32)\nPresent_Voltage (125, 32)\nStatus (32, 32)\nTorque_Enable (1, 32)\nMin_Position_Limit (921, 32)\nMax_Position_Limit (3050, 32)\n",
+      "output_truncated": false,
+      "output_characters": 229,
+      "log_path": "f4c753e7-836f-490d-9a2a-1d95de780f03.log",
+      "fault_bits": [
+        32,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "freshness_version": 2
+    }
+  },
+  {
+    "at": "2026-11-19 18:56:15.229775-05:00",
+    "operation": "d5d0317d-29ff-4521-9bba-91439306ba16",
+    "code": "import recording,calibrate_workspace as c,time\nfrom lerobot.motors import Motor,MotorNormMode\nfrom lerobot.motors.feetech import FeetechMotorsBus\nrecording.start_recording('Relieve invalid shoulder pan goal and bounded overload recovery while empty')\nb=FeetechMotorsBus(port=recording.serial_port(),motors={'shoulder_pan':Motor(1,'sts3215',MotorNormMode.DEGREES)})\ntry:\n b.connect(handshake=False);recording.arm_writer_lease()\n assert c.fault_bits(b,'shoulder_pan')==c.OVERLOAD\n p,_=c.read_register(b,'Present_Position','shoulder_pan');lo,_=c.read_register(b,'Min_Position_Limit','shoulder_pan');hi,_=c.read_register(b,'Max_Position_Limit','shoulder_pan');assert lo<=p<=hi\n c.write_register(b,'Goal_Position','shoulder_pan',p)\n g,_=c.read_register(b,'Goal_Position','shoulder_pan');print('hold_goal',g,'present',p);assert g==p\n print('cleared',c.recover_overload(b,'shoulder_pan'))\n for i in range(4):\n  time.sleep(.5);print('stable',c.read_register(b,'Present_Position','shoulder_pan'),c.read_register(b,'Goal_Position','shoulder_pan'),c.fault_bits(b,'shoulder_pan'))\nfinally:b.disconnect(disable_torque=False)\nrecording.stop_recording(success=True,notes='Invalid goal replaced by measured in-range hold; overload cleared once, empty arm held without travel')",
+    "receipt": {
+      "episodes": [
+        {
+          "id": "20261119T175651-501cd27a",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "d5d0317d-29ff-4521-9bba-91439306ba16",
+          "attempt_id": "d5d0317d-29ff-4521-9bba-91439306ba16",
+          "started": 1795132611.1249702,
+          "finished": null,
+          "frames": null,
+          "success": null,
+          "quality_flags": null,
+          "training_ready": null,
+          "episode_purpose": "recovery",
+          "state": "started"
+        },
+        {
+          "id": "20261119T175651-501cd27a",
+          "designation": "arm-008",
+          "pen_id": "99752d78-6123-4d54-ac3a-c845af565659",
+          "pen_run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+          "pen_agent_id": "787b29ff-eb6c-4b5b-8a07-77c945bf0505",
+          "collector_name": "Astra arm-008",
+          "operation_id": "d5d0317d-29ff-4521-9bba-91439306ba16",
+          "attempt_id": "d5d0317d-29ff-4521-9bba-91439306ba16",
+          "started": 1795132611.1249702,
+          "finished": 1795132613.3928874,
+          "frames": 13,
+          "success": true,
+          "quality_flags": [
+            "torque_disabled"
+          ],
+          "training_ready": false,
+          "episode_purpose": "recovery",
+          "state": "finalized"
+        }
+      ],
+      "operation": "d5d0317d-29ff-4521-9bba-91439306ba16",
+      "arm": "arm-008",
+      "exit_code": 0,
+      "cancelled": false,
+      "seconds": 5.2079562729923055,
+      "output": "hold_goal 1134 present 1134\n[stop] shoulder_pan: overload protection cleared\ncleared True\nstable (1169, 0) (1134, 0) 0\nstable (1169, 0) (1134, 0) 0\nstable (1169, 0) (1134, 0) 0\nstable (1169, 0) (1134, 0) 0\n",
+      "output_truncated": false,
+      "output_characters": 206,
+      "log_path": "d5d0317d-29ff-4521-9bba-91439306ba16.log",
+      "fault_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "freshness_version": 2
+    }
+  }
+]

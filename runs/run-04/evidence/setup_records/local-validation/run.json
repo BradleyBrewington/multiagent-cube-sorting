@@ -1,0 +1,90 @@
+{
+  "run_id": "e03e6aec-4e4a-4931-9152-f6f1bd10c730",
+  "pen_id": "496d1558-b386-45b9-b7b4-629555f3e1e6",
+  "config": {
+    "arms": [
+      "arm-003",
+      "arm-004",
+      "arm-008",
+      "arm-009"
+    ],
+    "name": "Astra - move numbered cubes left to right - repeat 4",
+    "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+    "setup": "",
+    "agents": [
+      {
+        "id": "3ea71ae7-82e2-4cb6-926a-92c1cca9b45b",
+        "arms": [
+          "arm-003"
+        ],
+        "loop": "messages",
+        "name": "Astra arm-003",
+        "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "database": false,
+        "provider": "codex",
+        "communication": true
+      },
+      {
+        "id": "04cf7625-85c6-40f9-a79e-b27ed7110496",
+        "arms": [
+          "arm-004"
+        ],
+        "loop": "messages",
+        "name": "Astra arm-004",
+        "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "database": false,
+        "provider": "codex",
+        "communication": true
+      },
+      {
+        "id": "3f1c900a-2f2e-4d18-b602-b21eb3d542cb",
+        "arms": [
+          "arm-008"
+        ],
+        "loop": "messages",
+        "name": "Astra arm-008",
+        "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "database": false,
+        "provider": "codex",
+        "communication": true
+      },
+      {
+        "id": "76ea6a5d-b60e-4f2b-9711-74e222fe4814",
+        "arms": [
+          "arm-009"
+        ],
+        "loop": "messages",
+        "name": "Astra arm-009",
+        "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "database": false,
+        "provider": "codex",
+        "communication": true
+      }
+    ],
+    "motion": true,
+    "task_id": "sort-numbered-cubes",
+    "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+    "database": false,
+    "experiment": "",
+    "repetition": 4,
+    "access_mode": "context_tools",
+    "prompt_mode": "task_only",
+    "task_version": 2,
+    "communication": true,
+    "duration_minutes": 240,
+    "communication_mode": "group",
+    "execution_environment": "central-v1"
+  }
+}

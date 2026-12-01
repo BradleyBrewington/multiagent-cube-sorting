@@ -1,0 +1,25 @@
+{
+  "errors": "Nov 20 14:02:17 protopi4 systemd[1]: Stopping armfarm-pens.service - ArmFarm agent pen dashboard and run records...\nNov 20 14:02:17 protopi4 systemd[1]: armfarm-pens.service: Deactivated successfully.\nNov 20 14:02:17 protopi4 systemd[1]: Stopped armfarm-pens.service - ArmFarm agent pen dashboard and run records.\nNov 20 14:02:17 protopi4 systemd[1]: armfarm-pens.service: Consumed 7min 30.322s CPU time.\nNov 20 14:02:17 protopi4 systemd[1]: Started armfarm-pens.service - ArmFarm agent pen dashboard and run records.\n",
+  "io": "Linux 6.18.39+rpt-rpi-v8 (protopi4) \t20/11/26 \t_aarch64_\t(4 CPU)\n\navg-cpu:  %user   %nice %system %iowait  %steal   %idle\n          12.39    0.43    5.56   12.85    0.00   68.78\n\nDevice            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util\nloop0            0.00      0.00     0.00   0.00  207.98     7.48    0.01      0.04     0.00   0.00    1.21     4.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.01\nmmcblk0          1.43     21.51     0.04   2.64   30.10    15.03   15.22    147.33    10.36  40.49  127.06     9.68    0.00      8.17     0.00  35.71   84.40 64129.89    0.00    0.00    1.98  22.63\nsda              0.00      0.01     0.00   0.00    1.53    18.40    0.00      0.00     0.00   0.00    0.00     0.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00\nsdb              0.01      0.10     0.00   0.46    2.27    14.99    2.33     28.25     0.96  29.26   27.38    12.12    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.06   4.09\nsdc              0.00      0.01     0.00   0.00    1.46    19.05    0.00      0.00     0.00   0.00    0.00     0.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00\nsdd              0.00      0.01     0.00   0.00    1.58    18.40    0.00      0.00     0.00   0.00    0.00     0.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00\nzram0            0.20      0.80     0.00   0.00    0.03     4.01    0.64      2.55     0.00   0.00    0.08     4.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00\n\n\navg-cpu:  %user   %nice %system %iowait  %steal   %idle\n           8.65    0.51    4.58    9.16    0.00   77.10\n\nDevice            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util\nmmcblk0          0.00      0.00     0.00   0.00    0.00     0.00   66.00    516.00    62.00  48.44   45.18     7.82    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    2.98  30.00\n\n\navg-cpu:  %user   %nice %system %iowait  %steal   %idle\n          19.95    0.00    5.63   33.25    0.00   41.18\n\nDevice            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util\nsdb              0.00      0.00     0.00   0.00    0.00     0.00    5.00     60.00     0.00   0.00    3.40    12.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.02   0.80\n\n\navg-cpu:  %user   %nice %system %iowait  %steal   %idle\n          31.91    0.00    9.30   18.84    0.00   39.95\n\nDevice            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util\nmmcblk0          0.00      0.00     0.00   0.00    0.00     0.00    7.00     32.00    10.00  58.82 1016.29     4.57    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    7.12  87.60\n\n\n",
+  "ssh": "MainPID=867\nNice=-5\n",
+  "linger": "Linger=yes\n",
+  "unit": "MainPID=2119653\nExecMainStartTimestamp=Fri 2026-11-20 11:38:03 CST\n",
+  "auth_files": [
+    {
+      "name": "pool.lock",
+      "bytes": 0
+    },
+    {
+      "name": "pool.json",
+      "bytes": 3892
+    },
+    {
+      "name": "pen-worker.key",
+      "bytes": 64
+    },
+    {
+      "name": "code-before-pool-20260923.tgz",
+      "bytes": 5249
+    }
+  ]
+}

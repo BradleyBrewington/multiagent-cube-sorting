@@ -1,0 +1,28 @@
+{
+  "applied_at": 1795043704.9298804,
+  "before": {
+    "sysctl": {
+      "vm.dirty_background_bytes": 0,
+      "vm.dirty_bytes": 0,
+      "vm.dirty_expire_centisecs": 3000,
+      "vm.dirty_writeback_centisecs": 500,
+      "vm.dirty_background_ratio": 10,
+      "vm.dirty_ratio": 20
+    },
+    "postgres": "backend_flush_after|0|8kB|user\nbgwriter_flush_after|64|8kB|sighup\ncheckpoint_flush_after|32|8kB|sighup\nfsync|on||sighup\nfull_page_writes|on||sighup\nsynchronous_commit|on||user\nwal_sync_method|open_datasync||sighup\n"
+  },
+  "after": {
+    "sysctl": {
+      "vm.dirty_background_bytes": 1048576,
+      "vm.dirty_bytes": 8388608,
+      "vm.dirty_expire_centisecs": 500,
+      "vm.dirty_writeback_centisecs": 100,
+      "vm.dirty_background_ratio": 0,
+      "vm.dirty_ratio": 0
+    },
+    "postgres": "backend_flush_after|8|8kB|f\nbgwriter_flush_after|8|8kB|f\ncheckpoint_flush_after|8|8kB|f\nfsync|on||f\nfull_page_writes|on||f\nsynchronous_commit|on||f\nwal_sync_method|open_datasync||f\n"
+  },
+  "processes_unchanged": true,
+  "processes": "MainPID=1780419\nId=armfarm-pen-worker.service\nActiveState=active\n\nMainPID=1780418\nId=armfarm-pens.service\nActiveState=active\n\nMainPID=1736834\nId=armfarm-auth.service\nActiveState=active\n\nMainPID=898\nId=postgresql@17-main.service\nActiveState=active\n",
+  "backup": "/var/backups/armfarm-writeback-20261118"
+}

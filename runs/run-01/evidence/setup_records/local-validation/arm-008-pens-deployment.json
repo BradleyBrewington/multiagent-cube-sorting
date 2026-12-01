@@ -1,0 +1,25 @@
+{
+  "arm": "arm-008",
+  "calibration_error": null,
+  "sorting_readiness": {
+    "physical_validated": false,
+    "error": "Awaiting clear workspace, parking and geometry acceptance",
+    "arm": "arm-008"
+  },
+  "home": {
+    "target": {
+      "shoulder_pan": 13.054945054945055,
+      "shoulder_lift": -92.65934065934066,
+      "elbow_flex": 80.0,
+      "wrist_flex": 25.23076923076923
+    },
+    "measured": {
+      "shoulder_pan": 14.637362637362637,
+      "shoulder_lift": -100.74725274725274,
+      "elbow_flex": 96.3076923076923,
+      "wrist_flex": 17.054945054945055
+    },
+    "max_error_degrees": 16.307692307692307
+  },
+  "freshness_version": 2
+}

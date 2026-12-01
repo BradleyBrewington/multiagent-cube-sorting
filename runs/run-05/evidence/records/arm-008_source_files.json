@@ -1,0 +1,800 @@
+[
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f/episode.json",
+    "package_path": "episodes/arm-008/20261120T103415-d62a9d5f/episode.json",
+    "bytes": 7941,
+    "sha256": "03a4c84b9428d7ae57fbee6cdb0c6202321f56834e71a2e05f918bcbdf0f3f92"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f/interruption.json",
+    "package_path": "episodes/arm-008/20261120T103415-d62a9d5f/interruption.json",
+    "bytes": 107,
+    "sha256": "0bee9911b2d71a4af865f4c64fc54986933b88d61f012ce965b948a2d742a145"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f/commands.jsonl",
+    "package_path": "episodes/arm-008/20261120T103415-d62a9d5f/commands.jsonl",
+    "bytes": 609069,
+    "sha256": "51ace0946e95566407bf55f157c846b927ecc69f5a3d7d81281f02ee25d6371a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f/calibration.json",
+    "package_path": "episodes/arm-008/20261120T103415-d62a9d5f/calibration.json",
+    "bytes": 768,
+    "sha256": "f98828cfcd8b4eb6d0c0c9fcd9301a53ea2f12cae9e05231522aead664de4b5c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f/top.mjpg",
+    "package_path": "episodes/arm-008/20261120T103415-d62a9d5f/top.mjpg",
+    "bytes": 5534395,
+    "sha256": "18bd628536623d0ecb1d1b85500300cf2eebe2c028e039187ff777515e2f241a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f/wrist.mjpg",
+    "package_path": "episodes/arm-008/20261120T103415-d62a9d5f/wrist.mjpg",
+    "bytes": 3965841,
+    "sha256": "e22af5f3f7624af8b8a4ed5f1087414a11fc726cd52658440c0cc24b3f3df631"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f/frames.jsonl",
+    "package_path": "episodes/arm-008/20261120T103415-d62a9d5f/frames.jsonl",
+    "bytes": 524598,
+    "sha256": "548103b14c98317576410a1922debad411300b4eea0c86a8f5d679a9bf08b0fb"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9/episode.json",
+    "package_path": "episodes/arm-008/20261120T103302-01580bd9/episode.json",
+    "bytes": 7974,
+    "sha256": "1469b7a9b8bc45ee500429b4b0e97259dacfa2611cad05daed18fae95542f0ba"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9/interruption.json",
+    "package_path": "episodes/arm-008/20261120T103302-01580bd9/interruption.json",
+    "bytes": 107,
+    "sha256": "924df5cdcd931aede67c8984aaf6dfed1cca784f7063b9af3945494dcfbd0a78"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9/commands.jsonl",
+    "package_path": "episodes/arm-008/20261120T103302-01580bd9/commands.jsonl",
+    "bytes": 259119,
+    "sha256": "97df815abd1148aa3628a3bc9d93d30cbb560c2d55de4047c8eef3e16059c5b6"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9/calibration.json",
+    "package_path": "episodes/arm-008/20261120T103302-01580bd9/calibration.json",
+    "bytes": 768,
+    "sha256": "f98828cfcd8b4eb6d0c0c9fcd9301a53ea2f12cae9e05231522aead664de4b5c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9/top.mjpg",
+    "package_path": "episodes/arm-008/20261120T103302-01580bd9/top.mjpg",
+    "bytes": 6116058,
+    "sha256": "dac034ea55f51d8bed1d90261ff4e93f018c00f9a9bb0f9039023639c915c04f"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9/wrist.mjpg",
+    "package_path": "episodes/arm-008/20261120T103302-01580bd9/wrist.mjpg",
+    "bytes": 3868070,
+    "sha256": "7db96179b674d06dad6a3695015f47bf0cce45fae662b0b146f07bf7356df7a3"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9/frames.jsonl",
+    "package_path": "episodes/arm-008/20261120T103302-01580bd9/frames.jsonl",
+    "bytes": 604769,
+    "sha256": "6e80407ed7bb4c82e356fcc29bf24e2e16a7f8802feffe2aaa0bc5d7185c562c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103555-8c760d47/episode.json",
+    "package_path": "episodes/arm-008/20261120T103555-8c760d47/episode.json",
+    "bytes": 7909,
+    "sha256": "f9faae3f47c92308a114a4677dde3f555711c4a9c2479f6383d19da16c6336aa"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103555-8c760d47/commands.jsonl",
+    "package_path": "episodes/arm-008/20261120T103555-8c760d47/commands.jsonl",
+    "bytes": 217159,
+    "sha256": "d6049f1f6defeca21e34ded5c2030fb4561beb3f1327507a7c0295bb393d01ee"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103555-8c760d47/calibration.json",
+    "package_path": "episodes/arm-008/20261120T103555-8c760d47/calibration.json",
+    "bytes": 768,
+    "sha256": "f98828cfcd8b4eb6d0c0c9fcd9301a53ea2f12cae9e05231522aead664de4b5c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103555-8c760d47/top.mjpg",
+    "package_path": "episodes/arm-008/20261120T103555-8c760d47/top.mjpg",
+    "bytes": 5340494,
+    "sha256": "55e1d9e81caa39b0b5fdcae370f406fb9799243ad1c94926946317286bf152e2"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103555-8c760d47/wrist.mjpg",
+    "package_path": "episodes/arm-008/20261120T103555-8c760d47/wrist.mjpg",
+    "bytes": 3636251,
+    "sha256": "7640e1f4e5dd452549880236485d1aa4c07f5d8e2daec0c10198c3fe7cf25a7a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103555-8c760d47/frames.jsonl",
+    "package_path": "episodes/arm-008/20261120T103555-8c760d47/frames.jsonl",
+    "bytes": 495115,
+    "sha256": "73f4bdc63381eb4b5843346f602ee7690f7dd0bf38836d7f9fafec4ac2a9e20c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e/episode.json",
+    "package_path": "episodes/arm-008/20261120T103521-fe517b3e/episode.json",
+    "bytes": 7920,
+    "sha256": "c2f344adfce41b70766f9bae481411fe4c3294ebdf955cd4a586907c4e0993a5"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e/commands.jsonl",
+    "package_path": "episodes/arm-008/20261120T103521-fe517b3e/commands.jsonl",
+    "bytes": 144238,
+    "sha256": "6313c4e61436962a9f27a91d11dd609bbec6d87525d6a400b4f5bcf3725fba01"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e/calibration.json",
+    "package_path": "episodes/arm-008/20261120T103521-fe517b3e/calibration.json",
+    "bytes": 768,
+    "sha256": "f98828cfcd8b4eb6d0c0c9fcd9301a53ea2f12cae9e05231522aead664de4b5c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e/top.mjpg",
+    "package_path": "episodes/arm-008/20261120T103521-fe517b3e/top.mjpg",
+    "bytes": 4421562,
+    "sha256": "944147abd28c7190d428accfdbae4b10c072dc7500d6da50c70bfcd98c53ea7c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e/wrist.mjpg",
+    "package_path": "episodes/arm-008/20261120T103521-fe517b3e/wrist.mjpg",
+    "bytes": 3047310,
+    "sha256": "b8b35ee86538428574e904e92013ab883cd3be076b15348c4e4b483a84866362"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e/frames.jsonl",
+    "package_path": "episodes/arm-008/20261120T103521-fe517b3e/frames.jsonl",
+    "bytes": 420610,
+    "sha256": "cb5464d42e47ea367453a6f2de18585319291d3bd5dce0890c32dccda2e7b9e5"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103332-4e3f61a6/episode.json",
+    "package_path": "episodes/arm-008/20261120T103332-4e3f61a6/episode.json",
+    "bytes": 7904,
+    "sha256": "0544be29624054970fdbe6ce0dae09467453a10a14d10396c95cc8ccf0193614"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103332-4e3f61a6/commands.jsonl",
+    "package_path": "episodes/arm-008/20261120T103332-4e3f61a6/commands.jsonl",
+    "bytes": 109655,
+    "sha256": "1f58ab1d575c5ec524715aea254104e683b3a5731d4d142f6699f476794e0a1b"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103332-4e3f61a6/calibration.json",
+    "package_path": "episodes/arm-008/20261120T103332-4e3f61a6/calibration.json",
+    "bytes": 768,
+    "sha256": "f98828cfcd8b4eb6d0c0c9fcd9301a53ea2f12cae9e05231522aead664de4b5c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103332-4e3f61a6/top.mjpg",
+    "package_path": "episodes/arm-008/20261120T103332-4e3f61a6/top.mjpg",
+    "bytes": 2253213,
+    "sha256": "07219f1853606933ef7f893b481dc94e1809242f5005ba4d830c1360858f27da"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103332-4e3f61a6/wrist.mjpg",
+    "package_path": "episodes/arm-008/20261120T103332-4e3f61a6/wrist.mjpg",
+    "bytes": 1538635,
+    "sha256": "06d75315a26e9fed6b11a3cbbaf8521ddff1426d732693352dcf01df612ce8b6"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103332-4e3f61a6/frames.jsonl",
+    "package_path": "episodes/arm-008/20261120T103332-4e3f61a6/frames.jsonl",
+    "bytes": 239432,
+    "sha256": "44b9a53a12d001bf0f475c40bac809a305afa39501c580cd34a44505891a37fb"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103353-47b24642/episode.json",
+    "package_path": "episodes/arm-008/20261120T103353-47b24642/episode.json",
+    "bytes": 7893,
+    "sha256": "6253ac02443ee9a087cf2d9efa507b3e4225bfd4cf0be55c9afce82eda56b970"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103353-47b24642/commands.jsonl",
+    "package_path": "episodes/arm-008/20261120T103353-47b24642/commands.jsonl",
+    "bytes": 92083,
+    "sha256": "90e3c5e044943e064adead4f08efbc9e0fbb0c72149f994b478c282c39477717"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103353-47b24642/calibration.json",
+    "package_path": "episodes/arm-008/20261120T103353-47b24642/calibration.json",
+    "bytes": 768,
+    "sha256": "f98828cfcd8b4eb6d0c0c9fcd9301a53ea2f12cae9e05231522aead664de4b5c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103353-47b24642/top.mjpg",
+    "package_path": "episodes/arm-008/20261120T103353-47b24642/top.mjpg",
+    "bytes": 2181802,
+    "sha256": "144e464f327996addac1ca9bd2d1de5ab8e555e1776d3c0e3c01fa2df5959729"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103353-47b24642/wrist.mjpg",
+    "package_path": "episodes/arm-008/20261120T103353-47b24642/wrist.mjpg",
+    "bytes": 1486945,
+    "sha256": "b635b27e996d95876e779ae2af02c7947914bb906ee18917d829063123ba44f4"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103353-47b24642/frames.jsonl",
+    "package_path": "episodes/arm-008/20261120T103353-47b24642/frames.jsonl",
+    "bytes": 203108,
+    "sha256": "c2b23f3096d0056b21e1ac389fc4d05d99c37d22855fcae5c9db155588b8849e"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103627-df0e583f/episode.json",
+    "package_path": "episodes/arm-008/20261120T103627-df0e583f/episode.json",
+    "bytes": 7964,
+    "sha256": "7eab73a1d6fd41c93a651f3222b080960ce5c7f664020f86e93bf602fa0d0796"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103627-df0e583f/commands.jsonl",
+    "package_path": "episodes/arm-008/20261120T103627-df0e583f/commands.jsonl",
+    "bytes": 498034,
+    "sha256": "b5d387458ab49dc146a2d7a5723f28c95e445e0de443c6eb994e97eb906d4f6c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103627-df0e583f/calibration.json",
+    "package_path": "episodes/arm-008/20261120T103627-df0e583f/calibration.json",
+    "bytes": 768,
+    "sha256": "f98828cfcd8b4eb6d0c0c9fcd9301a53ea2f12cae9e05231522aead664de4b5c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103627-df0e583f/top.mjpg",
+    "package_path": "episodes/arm-008/20261120T103627-df0e583f/top.mjpg",
+    "bytes": 11521225,
+    "sha256": "9b59a6129e9a175168b983ca8e555b717aa58017d1af8145534be94464718158"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103627-df0e583f/wrist.mjpg",
+    "package_path": "episodes/arm-008/20261120T103627-df0e583f/wrist.mjpg",
+    "bytes": 8023318,
+    "sha256": "3862952cc16958dac1df9fc7c12fe69f86970063418c3898ef6325bd1157d147"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103627-df0e583f/frames.jsonl",
+    "package_path": "episodes/arm-008/20261120T103627-df0e583f/frames.jsonl",
+    "bytes": 1162238,
+    "sha256": "c0d2a4f5f93fae264359f3960f86f0f43bc4385b53d71c996895dac063691158"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-cancellations/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c",
+    "package_path": "cancellations/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/sorting-acceptance-evidence.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/sorting-acceptance-evidence.json",
+    "bytes": 704,
+    "sha256": "6deb112289843fbbf49d531c00519deba17fbf46dcf029b8deb940e153f7e5c5"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_plan_store.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_plan_store.py",
+    "bytes": 2651,
+    "sha256": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/motion_commands.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/motion_commands.py",
+    "bytes": 5571,
+    "sha256": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.py",
+    "bytes": 480,
+    "sha256": "75def5a9ff7ec7bf02dd89d0605eb8f7b84f50abdb63a2aa02cba1e22d135273"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.py",
+    "bytes": 420,
+    "sha256": "42fbc95508d7d37a5fc5b8be2b1f62c23e9ed7f88d11dfda7078a173961753bb"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.receipt.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.receipt.json",
+    "bytes": 4299,
+    "sha256": "95495d7df9f34c7c1dbad821a0aef0775ba184ab98f5ecbc8db3dc431ef024ac"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.started",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.started",
+    "bytes": 127,
+    "sha256": "ee38a3fb263a9daddb9f090d11433933c2a35f6282e4ce59d964a4fa0494e219"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.py",
+    "bytes": 544,
+    "sha256": "0c1a7961482438e76ffbec99d4feac935f3a42c96acb5f8d9ce9b3239afb8ebd"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_geometry.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_geometry.json",
+    "bytes": 3453,
+    "sha256": "29d7abd02aab78afe0238a4a5e40606c1b77f0b0faa02ffc2779eaf3809819dd"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/AGENTS.md",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/AGENTS.md",
+    "bytes": 145,
+    "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.receipt.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.receipt.json",
+    "bytes": 3407,
+    "sha256": "63f95dbdcda4bc1e8933eaa2742f5eb505d3276bb3a5e392754ea611a67bfb35"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.py",
+    "bytes": 862,
+    "sha256": "872bd1c6bf233a2ca066081c825fe7006994b0ee96a19fcc68a4a5b0dec4d5ab"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/ROBOT_RESOURCES.md",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/ROBOT_RESOURCES.md",
+    "bytes": 10844,
+    "sha256": "5784aa41d4b968fa3f460db5b2be809bc21c280ae1b9f227943ebb54c3ae431e"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.started",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.started",
+    "bytes": 127,
+    "sha256": "e8df19d98b7f10ffa28516622a1f447864016f52a2b12d731e038f9405f538cf"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration-evidence.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration-evidence.json",
+    "bytes": 12272,
+    "sha256": "fef4e35fd1f064a276814c01d3967acfff53d116447e1c71871e2641a6e71580"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_collision.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_collision.py",
+    "bytes": 22360,
+    "sha256": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/so101_collision_geometry.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/so101_collision_geometry.json",
+    "bytes": 326689,
+    "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.receipt.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.receipt.json",
+    "bytes": 4378,
+    "sha256": "b6090e17941fe5353eac8c3da5982301ab2a60c5568c680a65b2a25882d903b9"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.py",
+    "bytes": 417,
+    "sha256": "12fb7556a9fe7233765381a3e749252a583503d5ae31ab6418192afe34268136"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/TOOLS.md",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/TOOLS.md",
+    "bytes": 4563,
+    "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_resources.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_resources.py",
+    "bytes": 37172,
+    "sha256": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/instructions.example.md",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/instructions.example.md",
+    "bytes": 145,
+    "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.log",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.log",
+    "bytes": 806,
+    "sha256": "a0c97f78008f1d41ba3b7c587a8cce17f0c93cc95ad238c0d35f78087a170056"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.started",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.started",
+    "bytes": 127,
+    "sha256": "43dc3b882b331434649500c600f5267591cac15ca8f1a42afee9cdb4caa2c84d"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/SORTING_TOOLS.md",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/SORTING_TOOLS.md",
+    "bytes": 4563,
+    "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.log",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.log",
+    "bytes": 2881,
+    "sha256": "1ccc37d7074e9adff559b3177c477c3e0ce274abbfdddd7a11d3a8ef6c5d8790"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.log",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.log",
+    "bytes": 2816,
+    "sha256": "450e3eaba70dd996ec20fafc8b500ee5aea0c9ec55e41b54339c927f4fe04e02"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.log",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.log",
+    "bytes": 1924,
+    "sha256": "0165671be16e029177201d60a4654c33ba394e107e2fa11e23a9afeec222bfd9"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.receipt.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.receipt.json",
+    "bytes": 5033,
+    "sha256": "31e1b614ade42cce7533e4470a725eea43d1426f288a984e8b4858009290ad5d"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/jaw-axis-evidence.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/jaw-axis-evidence.json",
+    "bytes": 2043,
+    "sha256": "8d25e5ee60a3051814602b22127d861d557cec69d7a8a971ec4d4a7b38d0cf64"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/home_pose.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/home_pose.json",
+    "bytes": 340,
+    "sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.log",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.log",
+    "bytes": 3721,
+    "sha256": "b419ee32832a4fe20fb3ae54afca8284a4563ca8cbe5755804e1fb4dde0b420b"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/trajectory_execution.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/trajectory_execution.py",
+    "bytes": 25319,
+    "sha256": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.py",
+    "bytes": 373,
+    "sha256": "c9a10056e1dd9eb85d1f2c22e8c2d117ae6e23bd0b853bce4bfb94b8eef8e4ba"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/capabilities.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/capabilities.json",
+    "bytes": 889,
+    "sha256": "01cfa27781d0bfcb1092b147d55254d88a940f366d46bbd6c97723c223da9419"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/README.md",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/README.md",
+    "bytes": 4563,
+    "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.started",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.started",
+    "bytes": 126,
+    "sha256": "ed5af208fe70e4671a18ef4a145160bc1ea2d13ed1030b88c674dddeed657c07"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.log",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.log",
+    "bytes": 3532,
+    "sha256": "6a3735117579a844cae49bb8e7d2b3cd8aa5bab5498880352418d140c7f6684a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.receipt.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.receipt.json",
+    "bytes": 2278,
+    "sha256": "23c930870764696f8cf24b6d264c123fba67d0e99c5e6a5cea45ad4af34ae17a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/camera-coordinate-reference.png",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/camera-coordinate-reference.png",
+    "bytes": 177816,
+    "sha256": "66e9f1c7fff97b568538d50616e0448237939fc76738d254d26d2a084e5559b6"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot.py",
+    "bytes": 6021,
+    "sha256": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.started",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.started",
+    "bytes": 127,
+    "sha256": "0a2fdf4696c61253d2533d03efa0b6bf1cce5cf4071324925fbe8e0bbdf105a6"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/connection.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/connection.json",
+    "bytes": 49,
+    "sha256": "42eab4a1fd0d379ca12b1cc7d0d586987e7eee4b4272377fa0e227750c47a0b2"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_geometry.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_geometry.py",
+    "bytes": 18363,
+    "sha256": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_camera.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_camera.py",
+    "bytes": 5535,
+    "sha256": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.started",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.started",
+    "bytes": 127,
+    "sha256": "b8d9b899bd935a61699409e9caf35088a30e5b0e1d4f299fa6d53e9b7adbaae8"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.receipt.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.receipt.json",
+    "bytes": 5236,
+    "sha256": "b2f5f08b92bbddd3f4e340b745f1283f5de586f3af7310dfd9a7c164c7f2740c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.started",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.started",
+    "bytes": 125,
+    "sha256": "3991d49fe18a0bb719e29a8e00e26ea515b21aef714f32d2e6b28067e59dc010"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.receipt.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.receipt.json",
+    "bytes": 5141,
+    "sha256": "3729e2320431b9c40406dae15207d74cf3c7edf3b8a305ee8a8ba109ed1e920a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_planning.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_planning.py",
+    "bytes": 12537,
+    "sha256": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.py",
+    "bytes": 600,
+    "sha256": "6201faa96d56fb1ea15d8d50a884f49b74f91f1b9816cf3bf02c27df347f4445"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.log",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.log",
+    "bytes": 3654,
+    "sha256": "1c4e2686afdce4d148c781ebd74ef5108deb6469965406b49c229593b1734a4b"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_motion.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_motion.py",
+    "bytes": 5348,
+    "sha256": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/__pycache__/trajectory_execution.cpython-313.pyc",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/__pycache__/trajectory_execution.cpython-313.pyc",
+    "bytes": 37020,
+    "sha256": "431a416bfbda836ba5774cecb50d7ef076ba7f0675a73d8b7b3f2d8a6024c226"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/__pycache__/robot_resources.cpython-313.pyc",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/__pycache__/robot_resources.cpython-313.pyc",
+    "bytes": 57818,
+    "sha256": "63eaa3239ab6d9a69ddd415fd0895745d22a1685e6c8d2398588c5b3c9638eb5"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/calibrate_workspace.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/calibrate_workspace.py",
+    "bytes": 230468,
+    "sha256": "d319c32a1275769910233fd55adfb1579185d641fecbcfb03b312f935c10bcda"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_plan_store.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_plan_store.py",
+    "bytes": 2651,
+    "sha256": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/motion_commands.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/motion_commands.py",
+    "bytes": 5571,
+    "sha256": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_geometry.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_geometry.json",
+    "bytes": 3453,
+    "sha256": "29d7abd02aab78afe0238a4a5e40606c1b77f0b0faa02ffc2779eaf3809819dd"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_collision.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_collision.py",
+    "bytes": 22360,
+    "sha256": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/so101_collision_geometry.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/so101_collision_geometry.json",
+    "bytes": 326689,
+    "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_resources.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_resources.py",
+    "bytes": 37172,
+    "sha256": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/provenance.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/provenance.json",
+    "bytes": 745,
+    "sha256": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/grasp_coverage.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/grasp_coverage.py",
+    "bytes": 2530,
+    "sha256": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/trajectory_execution.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/trajectory_execution.py",
+    "bytes": 25319,
+    "sha256": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/ik.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/ik.py",
+    "bytes": 11347,
+    "sha256": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/fk.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/fk.py",
+    "bytes": 11646,
+    "sha256": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/recording.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/recording.py",
+    "bytes": 2197,
+    "sha256": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_geometry.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_geometry.py",
+    "bytes": 18363,
+    "sha256": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/camd_client.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/camd_client.py",
+    "bytes": 4416,
+    "sha256": "9ab32bf1c30df1cda6dfe85938093ed1a739a16f1eb1205bc3aed6e260b522a7"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_camera.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_camera.py",
+    "bytes": 5535,
+    "sha256": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_planning.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_planning.py",
+    "bytes": 12537,
+    "sha256": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_motion.py",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_motion.py",
+    "bytes": 5348,
+    "sha256": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/60-wrist.jpg",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/60-wrist.jpg",
+    "bytes": 78096,
+    "sha256": "cdf829e9770a95a0e88bd20c8d2fdc8718a0d9179138a973c58abeade59c1ad6"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/0-wrist.jpg",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/0-wrist.jpg",
+    "bytes": 79720,
+    "sha256": "1e09805a9bf38dec2c5e6e03c54c4a101e909eef24e3465c8cef2abbdfd6c93b"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/30-wrist.jpg",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/30-wrist.jpg",
+    "bytes": 79328,
+    "sha256": "f0971efe57e8bc12658a607c7811190ff79512a74e2e37f1ab6edcb41b7ea23d"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/README.md",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/README.md",
+    "bytes": 145,
+    "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/15-wrist.jpg",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/15-wrist.jpg",
+    "bytes": 79488,
+    "sha256": "b8f90843466fadc1cdc03d24ce17fc777fcb224f6431b4f7e024b58f8b32dad9"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/ready.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/ready.json",
+    "bytes": 4268,
+    "sha256": "1574db738930b129c92390876c40840bd9866a8249a0535a9f80234d19410bd3"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/config/motors/arm-008.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/config/motors/arm-008.json",
+    "bytes": 769,
+    "sha256": "007c202629e617d1a6f94864c4403175f5ff67f0c2ce457e8dada6eed1019277"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_map.npz",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_map.npz",
+    "bytes": 6700903,
+    "sha256": "5085b1260e86b6aaa24d07e53666dc82758cda65ba7e166000dd36bda46fcea5"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/report.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/report.json",
+    "bytes": 5060,
+    "sha256": "93a2f950d529cb747b2a58665650423ece731604939bce116293362c43f8f969"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_undistorted.png",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_undistorted.png",
+    "bytes": 663839,
+    "sha256": "294c2bcec4342e6b8584549411c891eb4cd5fe28e56e0335c56d2c7528503bf6"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_map.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_map.json",
+    "bytes": 1455,
+    "sha256": "bca36fa06610f5e4d4fb560eb26e1f279b6cb349de033c6b5c65d6119bb8ef2b"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/intrinsics.json",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/intrinsics.json",
+    "bytes": 2107,
+    "sha256": "50e4f6b93e68e198b824ba8c29b6ee355689d20f8f9ad27d37f7047627486da2"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/recording.cpython-313.pyc",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/recording.cpython-313.pyc",
+    "bytes": 4516,
+    "sha256": "10bd0c564ed8f95aa34e5e60a0ed8cec283a578a6f996439f66045cbf14936a9"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/calibrate_workspace.cpython-313.pyc",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/calibrate_workspace.cpython-313.pyc",
+    "bytes": 274237,
+    "sha256": "bfcc1f69fdc995cf2cb3968c53720efe02f4df20936998b2a5ca04c3edc44d4c"
+  },
+  {
+    "source_path": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/fk.cpython-313.pyc",
+    "package_path": "workspaces/arm-008/a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/fk.cpython-313.pyc",
+    "bytes": 15030,
+    "sha256": "ad019bef3af6fa4bcbc83551b83cb1f2b10b2f294368541529bc102524670161"
+  }
+]

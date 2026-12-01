@@ -1,0 +1,733 @@
+
+ARM arm-003
+
+
+ARM arm-004
+080dd406-f02b-4adb-a561-db335c6b3608.py
+import robot_resources as r, recording, json
+recording.start_recording('Cube4 bounded approach to 60mm reference height')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':1.5964815,'shoulder_lift':-11.672675,'elbow_flex':33.139526,'wrist_flex':28.597208,'wrist_roll':16},3,precision=True)
+ print(json.dumps(out))
+recording.stop_recording(False,'Approach only; no grasp yet')
+08b48d2c-754f-4a1e-aee9-54bd30706af1.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 third retention lift55mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-61.200332,'shoulder_lift':9.334124,'elbow_flex':21.533250,'wrist_flex':-10.859191,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Lift only; visual verification pending')
+1068ba11-6efa-45b6-9d67-e2e613bacc0b.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 second grasp for rear-right restaging')
+with r.hardware() as bus:
+ o=r.grip(bus)
+ print(json.dumps({'feedback':o['feedback'],'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Closure complete; visual retention check pending')
+1553e7d1-4927-4d7b-b0c0-64215912921e.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 third grasp for materially rearward handoff')
+with r.hardware() as bus:
+ o=r.grip(bus)
+ print(json.dumps({'feedback':o['feedback'],'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Closure only; retention pending lift')
+1edb89a9-f86c-4073-ab1f-14a32930f17f.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 third restaging bounded descent to45mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-59.895216,'shoulder_lift':26.325426,'elbow_flex':24.724638,'wrist_flex':-31.025092,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Approach only')
+249faa0d-1f66-4d99-a425-1bd428cd489e.py
+import robot_resources as r, recording, json
+recording.start_recording('Move cube 4 rightward for ascending left-to-right ordering')
+with r.hardware() as bus:
+ print(json.dumps(r.move(bus, {'shoulder_pan':1.59644,'shoulder_lift':-14.21618,'elbow_flex':5.58806,'wrist_flex':58.69217,'wrist_roll':16,'gripper':60}, 10, precision=True)))
+2dfeaf28-664a-48f0-b305-0bd0f2a5fd5a.py
+import robot_resources as r,recording,json
+recording.start_recording('Empty retraction55mm from cube4 handoff')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-63.252702,'shoulder_lift':-8.566119,'elbow_flex':36.342895,'wrist_flex':5.673774,'wrist_roll':15.956044},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Empty recovery retraction')
+391e5c6c-1918-4190-8cdc-5ed9f98d0471.py
+import robot_resources as r, recording, json
+recording.start_recording('Cube4 bounded approach from 130mm to 90mm reference height')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':1.5964645,'shoulder_lift':-15.0138635,'elbow_flex':23.431132,'wrist_flex':41.64679,'wrist_roll':16},3,precision=True)
+ print(json.dumps(out))
+recording.stop_recording(False,'Approach segment only; no grasp attempted, visual check follows')
+3ffc2b8f-edf7-4427-8e5e-5bd4a623bb9d.py
+import robot_resources as r,recording,json
+recording.start_recording('Lower cube4 50mm above clear staging table')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':-51.588406,'shoulder_lift':17.482282,'elbow_flex':-12.038322,'wrist_flex':44.598314,'wrist_roll':16},4,precision=True)
+ print(json.dumps({'precision':out['precision'],'state':out['state']}))
+recording.stop_recording(False,'Placement approach only')
+4e08b3f8-b08f-45f4-87b7-01ce9c015dad.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 6mm lateral visual alignment toward near side')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-50.518554,'shoulder_lift':14.032525,'elbow_flex':32.688426,'wrist_flex':-16.703206,'wrist_roll':16},2,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Alignment only')
+4f12dfc5-5611-4909-ab4d-a0b65ea6b89f.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 third restaging approach to80mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-59.895223,'shoulder_lift':14.471988,'elbow_flex':24.163468,'wrist_flex':-18.610483,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Approach only')
+54bf0845-774a-425e-88d8-ed7c64004bec.py
+import robot_resources as r,recording,json
+recording.start_recording('Recovery set down cube4 at visibly near-table staging after tracking stop')
+with r.hardware() as bus:
+ out=r.move(bus,{'gripper':60},2,precision=True)
+ print(json.dumps({'precision':out['precision'],'state':out['state']}))
+recording.stop_recording(False,'Recovery release only; incomplete sorting, placement verification follows')
+57f667fb-bad1-4462-8b4e-86a858a98f15.py
+import robot_resources as r,recording,json
+recording.start_recording('Release cube4 onto clear revised handoff tabletop')
+with r.hardware() as bus:
+ o=r.move(bus,{'gripper':60},2)
+ print(json.dumps({'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Released; camera verification pending')
+593d1542-a8de-47d5-9994-fc016257a51f.py
+import robot_resources as r,recording,json
+recording.start_recording('Return empty arm004 to accepted five-joint parking pose')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':13.05,'shoulder_lift':-92.66,'elbow_flex':80,'wrist_flex':25.23,'wrist_roll':39.43,'gripper':50},9,precision=True)
+ print(json.dumps({'precision':out['precision'],'state':out['state']}))
+recording.stop_recording(False,'Recovery parking; cube4 staged, sorting not verified complete')
+62bb7afe-f9e5-4c1e-93ad-5b4a989f86f5.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 55mm vertical retention lift')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':1.5964645,'shoulder_lift':-15.0138635,'elbow_flex':23.431132,'wrist_flex':41.64679,'wrist_roll':16},4,precision=True)
+ print(json.dumps(out))
+recording.stop_recording(False,'Lift performed; verdict requires next camera observation')
+6e6c520a-a2ae-4edc-87b7-0c9273de63aa.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 short materially rearward transfer to closer009 handoff')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-74.507774,'shoulder_lift':17.825647,'elbow_flex':9.246904,'wrist_flex':-7.050087,'wrist_roll':16},6,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Transfer only, placement pending')
+707dd463-b16e-4dd9-b9aa-9f0f916294af.py
+import robot_resources as r, recording,json
+recording.start_recording('Cube4 effort-regulated grasp at visually aligned sides')
+with r.hardware() as bus:
+ print(json.dumps(r.grip(bus)))
+recording.stop_recording(False,'Closure complete; retention not yet verified, no lift yet')
+76e224c5-49f3-4650-a816-f717cf8515cc.py
+import robot_resources as r,recording,json
+recording.start_recording('Transfer retained cube4 to clear right staging above table')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':-51.588420,'shoulder_lift':22.673604,'elbow_flex':-41.411911,'wrist_flex':68.780580,'wrist_roll':16},8,precision=True)
+ print(json.dumps({'precision':out['precision'],'state':out['state']}))
+recording.stop_recording(False,'Transport segment only; placement pending')
+779c1cd8-f0e4-4140-abc3-14359506c765.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 final small near-table shoulder setdown step')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_lift':16.5},3,precision=False)
+ print(json.dumps({'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Near-table placement check follows')
+79678adb-f210-4fc6-b644-11ad72b0aa94.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 revised bounded approach to75mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-49.465489,'shoulder_lift':2.968431,'elbow_flex':29.553378,'wrist_flex':-2.482920,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Approach only')
+7c6652b8-7170-4d17-a3cb-e183639de437.py
+import robot_resources as r,recording,json
+recording.start_recording('Retract empty jaw 55mm along negative tool axis away from placed cube4')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':-51.560394,'shoulder_lift':6.556136,'elbow_flex':-6.256301,'wrist_flex':58.117748,'wrist_roll':15.86813},4,precision=True)
+ print(json.dumps({'precision':out['precision'],'state':out['state']}))
+recording.stop_recording(False,'Recovery retraction only; sorting incomplete')
+7c96ab14-e821-4294-9579-d97d7d5e2fb6.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 revised bounded approach to40mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-49.465478,'shoulder_lift':13.869208,'elbow_flex':32.912698,'wrist_flex':-16.743016,'wrist_roll':16},4,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Approach only')
+7eb32e26-854e-435d-9b63-88c8448131b3.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 small shoulder-only near-table setdown step')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_lift':23.5},3,precision=False)
+ print(json.dumps({'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Setdown check follows')
+8d602f2e-f2e7-4015-ba1f-11b99d660c9c.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 final2degree shoulder-only supported-placement step')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_lift':25.5},3,precision=False)
+ print(json.dumps({'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Placement visual check before opening')
+94ad0774-f923-46cf-a8ac-5e2a67a15e47.py
+import robot_resources as r,recording,json
+recording.start_recording('Fold empty004 inward before final parking')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-74.505448,'shoulder_lift':-40,'elbow_flex':40,'wrist_flex':40,'wrist_roll':15.956044},8,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Recovery only')
+a0209c66-eb0d-4a02-a9aa-70b9baf23a9d.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 third restaging revised70degree elevated approach')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-59.895232,'shoulder_lift':4.968087,'elbow_flex':18.015170,'wrist_flex':-2.958285,'wrist_roll':16,'gripper':60},13,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Approach only')
+aa611ce1-f6a7-47d9-9d1a-b790cb110959.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 bounded30mm handoff placement descent')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-63.254748,'shoulder_lift':15.690807,'elbow_flex':14.329053,'wrist_flex':0.013502,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Placement approach only')
+aa829286-3d06-4ea7-9c80-fe880fe32a31.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 bounded8mm lateral visual side alignment')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-61.200321,'shoulder_lift':26.501052,'elbow_flex':24.429821,'wrist_flex':-30.922691,'wrist_roll':16},3,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Alignment only')
+bed35ca0-0019-455c-ac82-e4f2a8ae6057.py
+import robot_resources as r,recording,json
+recording.start_recording('Retract empty arm inward before parking')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':-51.56,'shoulder_lift':-40,'elbow_flex':40,'wrist_flex':40,'wrist_roll':15.87},7,precision=True)
+ print(json.dumps({'precision':out['precision'],'state':out['state']}))
+recording.stop_recording(False,'Recovery inward retraction only')
+c3d23290-07ea-4f0f-982a-2fc1622c82ac.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 small shoulder-only setdown adjustment accounting for observed static lag')
+with r.hardware() as bus:
+ s=r.state(bus)
+ print('before',json.dumps({'q':s['joints'],'goals':s['goals']}))
+ o=r.move(bus,{'shoulder_lift':14},3,precision=False)
+ print(json.dumps({'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Recovery setdown adjustment; visual check before release')
+cb2afed5-3530-41cd-beff-e7abed66f7e8.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 short rear-right transfer to arm009 overlap at100mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-63.254754,'shoulder_lift':10.093565,'elbow_flex':8.50943,'wrist_flex':11.430367,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Transfer only; placement pending')
+d27883d0-473b-4781-823e-6645ec74397e.py
+import robot_resources as r,recording,json
+recording.start_recording('Return empty004 to accepted parking after successful cube4 restaging')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':13.05,'shoulder_lift':-92.66,'elbow_flex':80,'wrist_flex':25.23,'wrist_roll':39.43,'gripper':50},10,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Parking only; global order still pending009')
+d56f8aea-7f8c-44fd-9c60-6d80b2de81e8.py
+import robot_resources as r,recording,json
+recording.start_recording('Lift retained cube4 to transit clearance')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':1.59644,'shoulder_lift':-14.21618,'elbow_flex':5.58806,'wrist_flex':58.69217,'wrist_roll':16},3,precision=True)
+ print(json.dumps({'precision':out['precision'],'state':out['state']}))
+recording.stop_recording(False,'Transit segment only, placement pending')
+d9abbd47-11d5-4168-90bd-e59b9e5c229d.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 revised handoff bounded30mm descent')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-74.507770,'shoulder_lift':25.290759,'elbow_flex':12.205496,'wrist_flex':-17.473790,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Placement approach only')
+e69cab40-842b-4539-909f-da47501e569d.py
+import robot_resources as r, recording, json
+recording.start_recording('Cube4 final bounded descent 25mm')
+with r.hardware() as bus:
+ out=r.move(bus,{'shoulder_pan':1.596496,'shoulder_lift':-6.146767,'elbow_flex':38.866756,'wrist_flex':17.344071,'wrist_roll':16},3,precision=True)
+ print(json.dumps(out))
+recording.stop_recording(False,'Alignment segment only; no closure yet')
+ec34d7b7-0831-4db2-b3b8-aeaf3f13c779.py
+import robot_resources as r,recording,json
+recording.start_recording('Release cube4 on materially closer rear handoff')
+with r.hardware() as bus:
+ o=r.move(bus,{'gripper':60},2)
+ print(json.dumps({'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Release only; global sorting pending009')
+ef8b478e-3a1a-4af3-8938-0c3fad27f478.py
+import robot_resources as r,recording,json
+recording.start_recording('Return empty004 to accepted parking')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':13.05,'shoulder_lift':-92.66,'elbow_flex':80,'wrist_flex':25.23,'wrist_roll':39.43,'gripper':50},12,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Parking only; global order pending009')
+f26437b9-dd38-470f-9a5e-8f92de7b8fec.py
+import robot_resources as r,recording,json
+recording.start_recording('Empty staged retraction before parking')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-63.252702,'shoulder_lift':-40,'elbow_flex':40,'wrist_flex':40,'wrist_roll':15.956044},6,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Recovery only')
+f6dbce1c-8728-4be4-bb2f-88f3ddd16233.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 second grasp retention lift55mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-50.518570,'shoulder_lift':-1.277572,'elbow_flex':25.401897,'wrist_flex':5.893419,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Lift complete, camera verdict next')
+f899ad66-307d-40e0-9604-7c8737512b17.py
+import robot_resources as r,recording,json
+recording.start_recording('Empty60mm retraction from final cube4 handoff')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-74.505448,'shoulder_lift':-.167611,'elbow_flex':43.500167,'wrist_flex':-19.903985,'wrist_roll':15.956044},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Recovery only')
+fec667c4-79e7-4a7e-9f20-58a633af561c.py
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 revised 60degree approach for short rear-right restaging')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-49.465502,'shoulder_lift':-5.03463,'elbow_flex':18.677003,'wrist_flex':16.396516,'wrist_roll':16,'gripper':60},12,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Approach only, no grasp yet')
+
+ARM arm-008
+1ba0d2fb-b773-4deb-b61b-553ec6f91fdc.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Carry retained cube2 toward elevated left staging waypoint'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.22,-.21,.14],s['joints'],s['limits'],tilt=50,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],6,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Elevated transport segment reached; no release'))
+20cf913b-2ad9-4d39-a763-cec540736e0f.py
+import robot_resources as r,recording,json,numpy as np
+print(recording.start_recording('Empty gripper vertical retreat from released cube2'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan(np.array(s['tip_xyz_m'])+[0,0,.08],s['joints'],s['limits'],axis=s['tip_axis_base']);m=r.move(bus,p['joints'],5,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Empty vertical retreat, no grasp'))
+2c5ec3d1-29fb-43aa-8532-46c5eba9cb0c.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 pregrasp descent to clearance .075m; no closure'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.253,-.082,.075],s['joints'],s['limits'],tilt=30,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],6,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Pregrasp descent completed only; closure not attempted'))
+56faa813-ed23-4947-987b-2d3262ebef44.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 elevated final lateral staging approach'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.19,-.32,.12],s['joints'],s['limits'],tilt=50,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],6,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Elevated staging arrival; retained cube not released'))
+64e05fff-e553-4a24-b217-40f718f479c4.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 relocation: elevated pregrasp approach only'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.253,-.082,.15],s['joints'],s['limits'],tilt=30,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],10,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Elevated pregrasp approach only; no grasp yet'))
+669639ba-d40e-4463-8ac3-0d851980a0a6.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 bounded alignment descent; no closure'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.253,-.082,.04],s['joints'],s['limits'],tilt=30,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],4,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Bounded descent only, no closure yet'))
+6cbe931b-1cd7-4d2f-a24d-114ec4e4a070.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Reduce extension and change posture after precision-bound arrival'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.18,-.31,.09],s['joints'],s['limits'],tilt=60,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],6,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Changed posture/retracted 10mm radial components, not retry of extended target'))
+7521b769-dda5-4a20-891a-899b578e2ef7.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 corrected alignment 9mm forward and15mm lower; no closure'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.262,-.084,.025],s['joints'],s['limits'],tilt=30,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],4,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Bounded visually guided correction; closure pending'))
+929dd7e0-b149-4888-aec9-275cf67c916f.py
+import robot_resources as r,recording,json,numpy as np
+print(recording.start_recording('Cube2 short10mm recovery lowering from measured pose, not target retry'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan(np.array(s['tip_xyz_m'])+[0,0,-.01],s['joints'],s['limits'],axis=s['tip_axis_base']);m=r.move(bus,p['joints'],3,precision=False);print(json.dumps({'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'error':m['tracking_error_deg_or_percent'],'faults':m['state']['faults']}))
+print(recording.stop_recording(True,'Bounded10mm recovery lowering completed; exact target not pursued'))
+9f92f1de-8019-4b21-b215-14f35fb94d35.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 second grasp after corrected visual side alignment'))
+with r.hardware() as bus:
+ g=r.grip(bus);print(json.dumps(g))
+print(recording.stop_recording(False,'Closure only; visual retention pending'))
+a8bc2c79-fb43-4575-a085-48472544ec2f.py
+import robot_resources as r,recording,json,numpy as np
+print(recording.start_recording('Cube2 bounded vertical lift for retention verification'))
+with r.hardware() as bus:
+ s=r.state(bus);xyz=np.array(s['tip_xyz_m'])+[0,0,.08];p=r.cartesian_plan(xyz,s['joints'],s['limits'],axis=s['tip_axis_base']);m=r.move(bus,p['joints'],6,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(False,'Lift completed; awaiting camera verification before grasp verdict'))
+b0b9869c-a3a3-4887-9fe3-c91afeb80021.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Release cube2 at visually near-table handoff'))
+with r.hardware() as bus:
+ m=r.move(bus,{'gripper':50},3,precision=False);print(json.dumps({'joints':m['state']['joints'],'faults':m['state']['faults']}))
+print(recording.stop_recording(True,'Gripper opened at near-table handoff; verify resting cube by cameras'))
+d1ba2f24-f714-46fc-abd5-9c3b98de4fc8.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Return empty arm008 to accepted five-joint parking'))
+with r.hardware() as bus:
+ m=r.move(bus,{'shoulder_pan':13.05,'shoulder_lift':-92.66,'elbow_flex':80,'wrist_flex':25.23,'wrist_roll':.22,'gripper':50},13,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Empty parking after cube2 handoff; grasp verdict previously reported'))
+d3a219ad-df91-42c8-9947-8427420307a0.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 effort regulated grasp at visually aligned side contacts'))
+with r.hardware() as bus:
+ g=r.grip(bus);print(json.dumps(g))
+print(recording.stop_recording(False,'Closure performed; retention not yet verified, requires lift and images'))
+d5bc786c-af3d-4fba-86c0-91e06aa88c1c.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Elevated empty-gripper rightward camera survey; no grasp'))
+with r.hardware() as bus:
+ print(json.dumps(r.move(bus,{'shoulder_pan':-25},9,precision=True)))
+print(recording.stop_recording(True,'Diagnostic pan reached; no grasp attempted'))
+e44a57c8-3da2-4431-a0d2-be9c516958b2.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Elevated empty-gripper camera survey of station neighbors; no grasp'))
+with r.hardware() as bus:
+ print(json.dumps(r.move(bus,{'shoulder_pan':40},4,precision=True)))
+ebfac3fe-57af-4343-bb7d-2c47736e326e.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Reopen after visually empty cube2 grasp'))
+with r.hardware() as bus:
+ m=r.move(bus,{'gripper':45},3,precision=True);print(json.dumps({'joints':m['state']['joints'],'faults':m['state']['faults']}))
+print(recording.stop_recording(True,'Opened empty jaws after reported miss'))
+eecd2e31-b00d-483e-969a-af518ab18d5f.py
+import robot_resources as r,recording,json
+print(recording.start_recording('Cube2 visually checked staging descent 25mm'))
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.18,-.31,.065],s['joints'],s['limits'],tilt=60,roll=0,offset=[0,-.025,0]);m=r.move(bus,p['joints'],4,precision=True);print(json.dumps({'precision':m['precision'],'joints':m['state']['joints'],'tip':m['state']['tip_xyz_m'],'faults':m['state']['faults']}))
+print(recording.stop_recording(bool(m['precision']['reached']),'Staging descent segment; release pending visual clearance'))
+
+ARM arm-009
+022469ec-e2d4-4992-8b94-a5147f6ade16.py
+import robot_resources as r,recording
+recording.start_recording('Cube4 final lateral side clearance1.5deg pan')
+with r.hardware() as bus:
+ s=r.state(bus);m=r.move(bus,{'shoulder_pan':s['joints']['shoulder_pan']+1.5},2,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Final lateral alignment no closure')
+0c28070c-cb8a-44a4-83b7-3d2d05eef446.py
+import robot_resources as r, recording
+recording.start_recording('Cube2 visual lateral alignment away from fixed jaw and 15mm descent')
+with r.hardware() as bus:
+ s=r.state(bus);ik=r.solve([.1889,.1664,.045],[.44468,.54132,-.71361],s['joints'],s['limits'],roll=0,offset=[0,-.03,0]);assert ik['usable_kinematically'];print(ik['joints']);m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Alignment segment; no closure')
+13b60182-649a-4187-b420-ecae521011e5.py
+import robot_resources as r,recording
+print(recording.start_recording('Cube4 effort-regulated grasp from visual side alignment'))
+with r.hardware() as bus:
+ g=r.grip(bus);print(g['feedback']);print(g['state']['joints']);print(g['contact_hold'])
+recording.stop_recording(False,'Closure completed; retention awaits lift/camera verification')
+1c89447f-41a4-48a8-8071-c7004a490b71.py
+import robot_resources as r,recording
+print(recording.start_recording('Cube2 first effort-regulated grasp at corrected side alignment'))
+with r.hardware() as bus:
+ g=r.grip(bus);print(g)
+recording.stop_recording(False,'Closure performed; retention awaits visual lift verification')
+2a860b77-ed70-4fe5-94fd-b0e74513d709.py
+import robot_resources as r, recording
+recording.start_recording('Cube2 approach to upper side contact height')
+with r.hardware() as bus:
+ s=r.state(bus);ik=r.solve([.1949,.1611,.060],[.44468,.54132,-.71361],s['joints'],s['limits'],roll=0,offset=[0,-.03,0]);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['joints']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Approach only; no closure')
+2c2fba4a-4fd7-4171-8819-af0ad4f5bd41.py
+import robot_resources as r,recording
+recording.start_recording('Cube4 revised forward tabletop insertion with higher fingertip and65deg tilt')
+with r.hardware() as bus:
+ r.move(bus,{'gripper':50},2,precision=True)
+ m=r.move(bus,{'shoulder_pan':69.406662,'shoulder_lift':57.279235,'elbow_flex':-37.300144,'wrist_flex':5.021291,'wrist_roll':0},4,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Revised approach only no closure')
+2e33256a-4939-4716-b5e3-1fb50fe0708e.py
+import robot_resources as r, recording
+print(recording.start_recording("Approach restaged cube4 at safe height; no grasp"))
+with r.hardware() as bus:
+ m=r.move(bus,{"shoulder_pan":69.3427,"shoulder_lift":15.3412,"elbow_flex":-18.4676,"wrist_flex":38.1444,"wrist_roll":0.0,"gripper":50},15,precision=True)
+ print(m)
+print(recording.stop_recording(False,"Approach segment only; inspect alignment before descent"))
+
+301ac063-3271-49a5-86d1-850a54f63144.py
+import robot_resources as r,recording,numpy as np
+recording.start_recording('Cube2 recovery tilted shorter-reach placement')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[0]-=.01;p[1]+=.005;p[2]-=.018;a=T[:3,2].copy();a[:2]=a[:2]/np.linalg.norm(a[:2])*.8660254;a[2]=-.5;ik=r.solve(p,a,s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Small recovery descent; support to inspect')
+377f4a62-5f04-4dcf-a7c3-0170458d6789.py
+import robot_resources as r, recording, numpy as np
+print(recording.start_recording("Cube4 final forward alignment 12mm at fixed height"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); d=T[:2,2]; p[:2]+=.012*d/np.linalg.norm(d)
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],3,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(False,"No grip; final insertion alignment"))
+
+4119f346-f069-49aa-a5f5-9462220a0ad8.py
+import robot_resources as r,recording
+recording.start_recording('Transfer retained cube2 above table to left of3')
+with r.hardware() as bus:
+ m=r.move(bus,{'shoulder_pan':39.206865,'shoulder_lift':-2.630851,'elbow_flex':-3.695289,'wrist_flex':51.331815,'wrist_roll':0},13,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(True,'Transfer segment with previously visually verified retained2; final placement pending')
+4163d624-b3ef-4b59-b72a-20a7708fe39d.py
+import robot_resources as r, recording, numpy as np
+print(recording.start_recording("Cube4 shorter-radius tilted alignment; no grip"))
+with r.hardware() as bus:
+ s=r.state(bus); p=np.array([.134,-.322,.07]); a=np.r_[p[:2]/np.linalg.norm(p[:2])*np.sin(np.deg2rad(65)),-np.cos(np.deg2rad(65))]
+ k=r.solve(p,a,s["joints"],s["limits"],roll=0,offset=[0,-.035,0])
+ k=r.solve(p,k["tip_axis_base"],s["joints"],s["limits"],roll=0,offset=[0,-.035,0])
+ assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],4,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(False,"Changed posture and shorter reach; inspect before grasp"))
+
+48625127-c251-4da1-9e75-9c8aefd235ed.py
+import robot_resources as r, recording
+print(recording.start_recording("Release cube4 at final sorted position right of3"))
+with r.hardware() as bus:
+ m=r.move(bus,{"gripper":50},2,precision=True);print(m["precision"]);print(m["state"]["joints"])
+print(recording.stop_recording(False,"Opened at near-table placement; visual settled verdict pending"))
+
+512663b9-c6a2-4cda-aeb1-7b22065e5e73.py
+import robot_resources as r, recording
+print(recording.start_recording("Transfer retained cube4 high above sorted row to right of3"))
+with r.hardware() as bus:
+ m=r.move(bus,{"shoulder_pan":-28.415188,"shoulder_lift":-43.938367,"elbow_flex":33.848948,"wrist_flex":45.393078,"wrist_roll":0},15,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(bool(m["precision"]["reached"]),"High transfer segment only; placement still pending"))
+
+54a619a1-5c54-4908-8c6d-78f8b3fab405.py
+import robot_resources as r, recording
+print(recording.start_recording("Grasp cube4 at materially restaged handoff"))
+with r.hardware() as bus:
+ print(r.grip(bus))
+print(recording.stop_recording(False,"Closure only; retention verdict pending camera and lift"))
+
+5e3ca42c-4a80-4042-adfa-e5dd32f4d1ba.py
+import robot_resources as r, recording
+print(recording.start_recording("Lower cube4 toward clear final location right of3"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]-=.06
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],5,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(bool(m["precision"]["reached"]),"Partial placement descent; retained cube pending final support"))
+
+5feec050-4b7a-4c0e-8c00-ec5379e99153.py
+import robot_resources as r,recording
+recording.start_recording('Cube4 bounded18mm forward-axis side approach from observed gap')
+with r.hardware() as bus:
+ m=r.move(bus,{'shoulder_pan':67.73617,'shoulder_lift':50.503805,'elbow_flex':-34.604528,'wrist_flex':20.891932,'wrist_roll':0},4,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Alignment only; no closure')
+61a5f852-def1-4ccd-b1dc-7bf860f90dc9.py
+import robot_resources as r,recording
+recording.start_recording('Cube2 corrected side descent 25mm')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[2]-=.025;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Alignment no closure')
+639d2711-9a3a-43e8-83d9-2f5194144371.py
+import robot_resources as r, recording
+print(recording.start_recording("Cube4 staged descent 40mm"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]-=.04
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0)
+ assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],4,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(False,"No grasp yet; inspect"))
+
+69aabad0-2548-4eba-b13a-5785fbd524c4.py
+import robot_resources as r,recording
+recording.start_recording('Cube2 elevated outward fixed-jaw clearance correction')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p+=T[:3,1]*.020;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Alignment only no grasp')
+6c41d96b-0ec3-4e74-b042-db77dbfbeeac.py
+import robot_resources as r,recording
+recording.start_recording('Cube4 bounded wrist-only8deg lower/shorten visual alignment')
+with r.hardware() as bus:
+ s=r.state(bus);m=r.move(bus,{'wrist_flex':s['joints']['wrist_flex']+8},3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Visual alignment only; no closure')
+6ccc7469-f569-469f-8977-3935bf9fe47d.py
+import robot_resources as r, recording
+print(recording.start_recording("Shorten reach and raise retained cube4 after tracking stop"))
+with r.hardware() as bus:
+ m=r.move(bus,{"shoulder_pan":70.72537,"shoulder_lift":-8.13859,"elbow_flex":23.85063,"wrist_flex":21.52341,"wrist_roll":0},5,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(False,"Recovery motion executed; visual retention pending"))
+
+7bc3880a-b982-4c7b-8bee-f2215b04d05d.py
+import robot_resources as r,recording
+recording.start_recording('Final accepted empty parking after cube4 approach stopped')
+with r.hardware() as bus:
+ m=r.move(bus,{'shoulder_pan':13.05,'shoulder_lift':-92.66,'elbow_flex':80,'wrist_flex':25.23,'wrist_roll':.22,'gripper':50},8,precision=True);print(m['precision']);print(m['state']['joints']);print(m['state']['faults'])
+recording.stop_recording(True,'Returned to accepted five-joint empty parking')
+7cd653a3-b057-49cb-b3f8-6510afa1d471.py
+import robot_resources as r,recording
+recording.start_recording('Approach cube4 from above at75deg tilt, open jaws')
+with r.hardware() as bus:
+ m=r.move(bus,{'shoulder_pan':65.158975,'shoulder_lift':36.122849,'elbow_flex':-26.002081,'wrist_flex':4.88158,'wrist_roll':0},6,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Approach only; no grasp yet')
+7ee38c09-bbaf-4561-9c36-ddbe25f1756f.py
+import robot_resources as r,recording,numpy as np
+recording.start_recording('Cube4 visually checked shorter70deg approach')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[:2]*=.985;p[2]-=.035;a=T[:3,2].copy();a[:2]=a[:2]/np.linalg.norm(a[:2])*np.sin(np.deg2rad(70));a[2]=-np.cos(np.deg2rad(70));ik=r.solve(p,a,s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],4,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Approach only, no closure')
+80718ca5-4cbd-4fa0-9745-449a1472922c.py
+import robot_resources as r,recording
+recording.start_recording('Cube4 visual lateral approach3deg pan toward cube')
+with r.hardware() as bus:
+ s=r.state(bus);m=r.move(bus,{'shoulder_pan':s['joints']['shoulder_pan']+3},3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Alignment only no closure')
+86ca36cd-9d58-4e51-9f8b-536d455c656f.py
+import robot_resources as r,recording
+recording.start_recording('Lift empty jaws clear after observed cube2 contact')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[2]+=.04;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(True,'Empty retreat segment; no grasp claimed')
+8a7abce2-384d-4cd1-9426-b356fcabbc2f.py
+import robot_resources as r, recording
+recording.start_recording('Cube2 approach, no grasp yet')
+with r.hardware() as bus:
+ m=r.move(bus,{'shoulder_pan':-50.59734,'shoulder_lift':-36.86957,'elbow_flex':27.15507,'wrist_flex':55.24423,'wrist_roll':0},4,precision=True)
+ print(m)
+recording.stop_recording(False,'Approach segment only; grasp not attempted yet')
+8be0d5de-5f6c-4b8a-8ba2-82d11149e83d.py
+import robot_resources as r,recording
+recording.start_recording('Release cube2 at visually near-supported left slot')
+with r.hardware() as bus:
+ m=r.move(bus,{'gripper':50},2,precision=True);print(m['state']['joints'])
+recording.stop_recording(False,'Release done; final stable placement awaits camera confirmation')
+8ea038de-be7a-461f-81c8-c6907dc913fb.py
+import robot_resources as r,recording
+recording.start_recording('Cube2 corrected final20mm side descent')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[2]-=.020;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Alignment no closure')
+9c970d6f-ae69-4648-aaae-3fad8bf38c70.py
+import robot_resources as r, recording
+recording.start_recording('Cube2 visually checked descent above cube')
+with r.hardware() as bus:
+ m=r.move(bus,{'shoulder_pan':-50.59749,'shoulder_lift':-36.96446,'elbow_flex':50.72475,'wrist_flex':31.76955,'wrist_roll':0},4,precision=True)
+ print({k:m[k] for k in ['precision','nominal_tip_error_m']});print(m['state'])
+recording.stop_recording(False,'Approach only; awaiting near-field visual alignment')
+a0ad3b32-00a8-4644-9c63-6f0701832bac.py
+import robot_resources as r, recording
+print(recording.start_recording("Cube4 controlled final placement descent35mm"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]-=.035
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],4,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(bool(m["precision"]["reached"]),"Final descent segment; inspect table proximity before opening"))
+
+a36569c4-b4ad-4b90-9306-5e75d6df8732.py
+import robot_resources as r,recording
+recording.start_recording('Empty upward recovery after cube4 approach tracking stop')
+with r.hardware() as bus:
+ s=r.state(bus);m=r.move(bus,{'shoulder_lift':s['joints']['shoulder_lift']-8},4,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(True,'Upward empty retreat; no grasp')
+a9773602-4015-4c90-9acb-d6a062457841.py
+import robot_resources as r, recording
+print(recording.start_recording("Cube4 retention verification lift 80mm"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]+=.08
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],5,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(False,"Lift executed, visual retention verdict pending"))
+
+b71cd724-4bc4-4bd2-8039-da728cc4fd6b.py
+import robot_resources as r, recording
+print(recording.start_recording("Raise retained cube4 to transfer clearance"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]+=.05
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],4,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(True,"Declared clearance lift reached; previous retention confirmed"))
+
+b71e9415-82b0-45ad-b2dd-77f82c8e63c1.py
+import robot_resources as r,recording
+recording.start_recording('Cube2 retention test lift80mm')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[2]+=.08;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],5,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Lift completed, retention awaits camera verification')
+b78fa599-d460-44cb-be81-e198c6a94c6a.py
+import robot_resources as r,recording
+recording.start_recording('Cube2 placement descent55mm above clear left slot')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[2]-=.055;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],4,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Placement descent; final support not verified yet')
+baf7dcf0-f88d-4a04-bcb4-a331dd09ba47.py
+import robot_resources as r,recording
+recording.start_recording('Fold inward and upward to unload extended recovery pose')
+with r.hardware() as bus:
+ s=r.state(bus);m=r.move(bus,{'shoulder_pan':s['joints']['shoulder_pan'],'shoulder_lift':15,'elbow_flex':5,'wrist_flex':15,'wrist_roll':0},6,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Recovery path segment; parking pending')
+c16f02a9-be1c-4845-a71f-cad5dbebd7ed.py
+import robot_resources as r, recording
+print(recording.start_recording("Cube4 final supported placement alignment10mm"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]-=.01
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],2,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(bool(m["precision"]["reached"]),"Final10mm descent; ready to inspect and open"))
+
+d32c83d8-42d2-4dd6-8928-8665f3422a59.py
+import robot_resources as r,recording
+recording.start_recording('Empty clearance retreat from placed cube2')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[2]+=.08;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],4,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(True,'Empty retreat segment completed')
+d429f3e8-e814-4782-8bc6-3f7854978c73.py
+import robot_resources as r, recording
+print(recording.start_recording("Empty upward retreat after completed cube4 placement"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]+=.09
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],5,precision=True)
+ print(m["precision"]);print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(bool(m["precision"]["reached"]),"Empty retreat; no cube moved"))
+
+e66294c3-5245-4a4f-a42c-df27330d58e2.py
+import robot_resources as r, recording
+print(recording.start_recording('Move cube 2 from right handoff to left of cube 3'))
+with r.hardware() as bus:
+ print(r.state(bus))
+ print(r.move(bus,{'shoulder_pan':-50.05248,'shoulder_lift':-59.86186,'elbow_flex':34.348,'wrist_flex':56.07384,'wrist_roll':0},6,precision=True))
+e6b1f2a7-4d27-484e-ba91-7b5681b8cfbd.py
+import robot_resources as r, recording
+print(recording.start_recording("Accepted five-joint parking empty after sorting"))
+with r.hardware() as bus:
+ m=r.move(bus,{"shoulder_pan":13.05,"shoulder_lift":-92.66,"elbow_flex":80,"wrist_flex":25.23,"wrist_roll":0.22,"gripper":50},8,precision=True)
+ print(m["precision"]);print(m["state"]["joints"]);print(m["state"]["faults"])
+print(recording.stop_recording(bool(m["precision"]["reached"]),"Empty accepted parking after verified2,3,4 local order"))
+
+ec1b9f90-4fe3-4421-91e0-22f0ec45cbad.py
+import robot_resources as r,recording
+recording.start_recording('Cube4 wrist-only8deg final side-height alignment')
+with r.hardware() as bus:
+ s=r.state(bus);m=r.move(bus,{'wrist_flex':s['joints']['wrist_flex']+8},3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Alignment only no closure')
+ed4d226f-7a50-4be4-99d5-3fca95182270.py
+import robot_resources as r,recording
+recording.start_recording('Second folded inward recovery to clear workspace')
+with r.hardware() as bus:
+ s=r.state(bus);m=r.move(bus,{'shoulder_pan':s['joints']['shoulder_pan'],'shoulder_lift':-45,'elbow_flex':60,'wrist_flex':25,'wrist_roll':0},8,precision=True);print(m['precision']);print(m['state']['tip_xyz_m']);print(m['state']['joints'])
+recording.stop_recording(False,'Recovery staged retreat; final parking pending')
+ef9cd9fb-ee8f-43dc-8fb8-227e60c08f9f.py
+import robot_resources as r,recording
+recording.start_recording('Shorten loaded reach20mm for cube2 recovery placement')
+with r.hardware() as bus:
+ s=r.state(bus);T=r.tool_pose(s['joints']);p=T[:3,3].copy();p[0]-=.02;p[1]+=.01;p[2]-=.015;ik=r.solve(p,T[:3,2],s['joints'],s['limits'],roll=0);assert ik['usable_kinematically'];m=r.move(bus,ik['joints'],3,precision=True);print(m['precision']);print(m['state']['tip_xyz_m'])
+recording.stop_recording(False,'Recovery placement ongoing; support not yet verified')
+ff530098-6da3-4c62-99d9-44a1a6297d36.py
+import robot_resources as r, recording
+print(recording.start_recording("Cube4 visual final descent 22mm"))
+with r.hardware() as bus:
+ s=r.state(bus); T=r.tool_pose(s["joints"]); p=T[:3,3].copy(); p[2]-=.022
+ k=r.solve(p,T[:3,2],s["joints"],s["limits"],roll=0); assert k["usable_kinematically"]
+ m=r.move(bus,k["joints"],3,precision=True)
+ print(m["precision"]); print(m["state"]["tip_xyz_m"]);print(m["state"]["joints"])
+print(recording.stop_recording(False,"No grasp yet"))

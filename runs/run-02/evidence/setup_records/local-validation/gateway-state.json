@@ -1,0 +1,14 @@
+{
+  "active": [],
+  "old": "completed",
+  "shared_area": {
+    "owner": null,
+    "released_at": 1795046562.2598205,
+    "previous_owner": {
+      "run": "67267e7b-8de7-49ee-b66e-2df28ec0558c",
+      "agent": "29d59b43-87c4-48d4-98b9-2b468288351e",
+      "arm": "arm-009"
+    },
+    "area": "sorting-table"
+  }
+}

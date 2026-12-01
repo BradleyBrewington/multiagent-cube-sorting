@@ -1,0 +1,38 @@
+{
+  "time": 1795141080.8384318,
+  "files": [
+    {
+      "path": "3ea71ae7-82e2-4cb6-926a-92c1cca9b45b/00c387f1-7410-49b2-aef1-f904635b2961.stderr",
+      "bytes": 0,
+      "modified": 1795137384.6024752
+    },
+    {
+      "path": "3f1c900a-2f2e-4d18-b602-b21eb3d542cb/feefa9f4-303a-4e05-99b6-09570686ffd9.stderr",
+      "bytes": 0,
+      "modified": 1795137384.6024752
+    },
+    {
+      "path": "76ea6a5d-b60e-4f2b-9711-74e222fe4814/b664896a-16b4-4588-b245-fcc6cafa6bf8.stderr",
+      "bytes": 0,
+      "modified": 1795137384.6024752
+    },
+    {
+      "path": "04cf7625-85c6-40f9-a79e-b27ed7110496/4278ea7b-cda7-4a3c-a5ae-25dababf0e15.stderr",
+      "bytes": 0,
+      "modified": 1795137384.6024752
+    }
+  ],
+  "services": {
+    "code": 0,
+    "output": "active\nactive\nactive\n"
+  },
+  "memory": {
+    "code": 0,
+    "output": "               total        used        free      shared  buff/cache   available\nMem:            3795        2122          81         639        2299        1673\nSwap:           2047          48        1999\n"
+  },
+  "load": "13.12 8.90 7.22 6/454 544257\n",
+  "processes": {
+    "code": 0,
+    "output": "it\nnginx           S    do_epoll_wait\nnginx           S    do_epoll_wait\nnginx           Ss   sigsuspend.isra.0\nnm-dispatcher   Ssl  poll_schedule_timeout.constprop.0\noom_reaper      S    oom_reaper\npool_workqueue_ S    kthread_worker_fn\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ds   folio_wait_bit_common\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   futex_do_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ss   do_epoll_wait\npostgres        Ds   folio_wait_bit_common\nps              R    -\npython          Ssl  poll_schedule_timeout.constprop.0\npython          Ssl  poll_schedule_timeout.constprop.0\npython          Ssl  poll_schedule_timeout.constprop.0\npython          Ss   do_epoll_wait\npython          SNsl hrtimer_nanosleep\npython          Ssl  poll_schedule_timeout.constprop.0\npython          Ssl  futex_do_wait\npython          Ssl  futex_do_wait\npython          Ssl  futex_do_wait\npython          Ssl  futex_do_wait\npython          Ssl  futex_do_wait\npython          S    poll_schedule_timeout.constprop.0\npython          Ssl  poll_schedule_timeout.constprop.0\npython3         Ss   futex_do_wait\npython3         Ssl  futex_do_wait\npython3         Ds   jbd2_log_wait_commit\npython3         Ss   hrtimer_nanosleep\npython3         Ssl  poll_schedule_timeout.constprop.0\npython3         Ss   futex_do_wait\npython3         Ss   poll_schedule_timeout.constprop.0\npython3         Ss   hrtimer_nanosleep\npython3         DNs  jbd2_log_wait_commit\npython3         S    poll_schedule_timeout.constprop.0\npython3         Ssl  poll_schedule_timeout.constprop.0\npython3         Ssl  poll_schedule_timeout.constprop.0\nrcu_exp_gp_kthr S    kthread_worker_fn\nrcu_exp_par_gp_ S    kthread_worker_fn\nrcu_preempt     I    rcu_gp_fqs_loop\nrcu_tasks_kthre I    rcu_tasks_one_gp\nrcu_tasks_rude_ I    rcu_tasks_one_gp\nrcu_tasks_trace I    rcu_tasks_one_gp\nscsi_eh_0       S    scsi_error_handler\nscsi_eh_1       S    scsi_error_handler\nscsi_eh_2       S    scsi_error_handler\nscsi_eh_3       S    scsi_error_handler\n(sd-pam)        S    do_sigtimedwait.isra.0\nSMIO            S<   vc_sm_cma_vchi_videocore_io\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nssh             Ss   poll_schedule_timeout.constprop.0\nsshd            Ss   poll_schedule_timeout.constprop.0\nsshd            Ss   poll_schedule_timeout.constprop.0\nsshd            Ss   poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsshd-session    Ss   poll_schedule_timeout.constprop.0\nsshd-session    S    poll_schedule_timeout.constprop.0\nsudo            Ss   poll_schedule_timeout.constprop.0\nsystemd         Ss   do_epoll_wait\nsystemd         Ss   do_epoll_wait\nsystemd-journal Ss   do_epoll_wait\nsystemd-logind  Ss   do_epoll_wait\nsystemd-timesyn Ssl  do_epoll_wait\nsystemd-udevd   Ss   do_epoll_wait\ntailscaled      Ssl  futex_do_wait\nusb-storage     S    usb_stor_control_thread\nusb-storage     D    usb_sg_wait\nusb-storage     S    usb_stor_control_thread\nusb-storage     S    usb_stor_control_thread\nvchiq-keep/0    S    vchiq_keepalive_thread_func\nvchiq-recy/0    S<   recycle_func\nvchiq-slot/0    S<   slot_handler_func\nvchiq-sync/0    S<   sync_func\nwatchdogd       S    kthread_worker_fn\nwpa_supplicant  Ss   poll_schedule_timeout.constprop.0\n"
+  }
+}

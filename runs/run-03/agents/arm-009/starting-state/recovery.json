@@ -1,0 +1,282 @@
+{
+  "method": "Exact SHA-256 matching against launch inventory or preflight input hashes. No unmatched file is asserted to be launch state.",
+  "recovered": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\AGENTS.md"
+    },
+    {
+      "path": "README.md",
+      "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\README.md"
+    },
+    {
+      "path": "ROBOT_RESOURCES.md",
+      "sha256": "5784aa41d4b968fa3f460db5b2be809bc21c280ae1b9f227943ebb54c3ae431e",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\ROBOT_RESOURCES.md"
+    },
+    {
+      "path": "SORTING_TOOLS.md",
+      "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\README.md"
+    },
+    {
+      "path": "TOOLS.md",
+      "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\README.md"
+    },
+    {
+      "path": "calibration/20261012T180239_888325133/intrinsics.json",
+      "sha256": "fd598f1ca8b9402ab8342f08eb138eb86d6c4fb6045e884e35f8a6c9d6e5084c",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\calibration\\20261012T180239_888325133\\intrinsics.json"
+    },
+    {
+      "path": "calibration/20261012T180239_888325133/report.json",
+      "sha256": "32044f433e6c6322e1ee408d27e014265c95d07b37b71c42a57718f0925ce0ae",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\calibration\\20261012T180239_888325133\\report.json"
+    },
+    {
+      "path": "calibration/20261012T180239_888325133/workspace_map.json",
+      "sha256": "d4d78766f203fddd7e63bb3343ebf0ec7f98b707d7ef6ad32b46d7e3e8b5f90d",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\calibration\\20261012T180239_888325133\\workspace_map.json"
+    },
+    {
+      "path": "calibration/20261012T180239_888325133/workspace_map.npz",
+      "sha256": "d02d2b929b8b9858146686f70ec57ea2753d31080e9de2aee8ae205906b6ae40",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\calibration\\20261012T180239_888325133\\workspace_map.npz"
+    },
+    {
+      "path": "calibration/20261012T180239_888325133/workspace_undistorted.png",
+      "sha256": "2dcd7a15d7fb5364404a6b7c9eaabb4b693a93103fc554143e6ac2111c407d12",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\calibration\\20261012T180239_888325133\\workspace_undistorted.png"
+    },
+    {
+      "path": "calibration/ready.json",
+      "sha256": "7c782ff1cdc3680e847aacde537ef0cc1e7e3c56c0fd4ab7ac4feb147ca648f4",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\calibration\\ready.json"
+    },
+    {
+      "path": "calibration-evidence.json",
+      "sha256": "87c765bc329ca4aa1b0cd8e049e23495001f5d0a6f663d0fc273ba4f7681bcda",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\calibration-evidence.json"
+    },
+    {
+      "path": "camera-coordinate-reference.png",
+      "sha256": "42b383c12e0464d700bdc37bd37d05430a1fff9239cb804be4f50a603f3002d4",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\camera-coordinate-reference.png"
+    },
+    {
+      "path": "capabilities.json",
+      "sha256": "ae129c71b6c1f01ce513d1d574e0e1b680f6fc4d33067a3d5822c05ca26869b4",
+      "source": "raw\\run-03\\workspaces\\arm-009\\7c050c73-0c98-4e31-9b21-3551f85c48e6\\capabilities.json"
+    },
+    {
+      "path": "config/motors/arm-009.json",
+      "sha256": "5b1cd40fb963bbc4b7e3a2e0eb620016481451fac37231a6db143112da6151ce",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\config\\motors\\arm-009.json"
+    },
+    {
+      "path": "connection.json",
+      "sha256": "39bd083330758eca51b0c122994155997ec247ab202f8591d9802676bcf7e06d",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\connection.json"
+    },
+    {
+      "path": "gripper/0-wrist.jpg",
+      "sha256": "10c3e4a020ff27afef43c1f2f6f468bed686b6fca439eb7e8455c126ceb17317",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\gripper\\0-wrist.jpg"
+    },
+    {
+      "path": "gripper/15-wrist.jpg",
+      "sha256": "9cf5680535b3b686b48d88cf0ead644a830c41e6688e5d2dd1e8d0344ffac639",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\gripper\\15-wrist.jpg"
+    },
+    {
+      "path": "gripper/30-wrist.jpg",
+      "sha256": "4c0850d580775529bb88bb95531562e54f7f58271d816a933086d98cac72e653",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\gripper\\30-wrist.jpg"
+    },
+    {
+      "path": "gripper/60-wrist.jpg",
+      "sha256": "ee3e8b639859312271e62205fc574887ece50d86f492dafd5ab7e55aff873a7c",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\gripper\\60-wrist.jpg"
+    },
+    {
+      "path": "gripper/README.md",
+      "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\AGENTS.md"
+    },
+    {
+      "path": "home_pose.json",
+      "sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\home_pose.json"
+    },
+    {
+      "path": "instructions.example.md",
+      "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\AGENTS.md"
+    },
+    {
+      "path": "jaw-axis-evidence.json",
+      "sha256": "0ed345ae6833b9c46d1375562378c43c2e8e2f2ff978aa654d282ebdd4acd8c4",
+      "source": "raw\\run-01\\workspaces\\arm-009\\29d59b43-87c4-48d4-98b9-2b468288351e\\jaw-axis-evidence.json"
+    },
+    {
+      "path": "motion_commands.py",
+      "sha256": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\motion_commands.py"
+    },
+    {
+      "path": "robot.py",
+      "sha256": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\robot.py"
+    },
+    {
+      "path": "robot_camera.py",
+      "sha256": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_camera.py"
+    },
+    {
+      "path": "robot_collision.py",
+      "sha256": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_collision.py"
+    },
+    {
+      "path": "robot_geometry.json",
+      "sha256": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+      "source": "raw\\run-03\\workspaces\\arm-009\\7c050c73-0c98-4e31-9b21-3551f85c48e6\\robot_geometry.json"
+    },
+    {
+      "path": "robot_geometry.py",
+      "sha256": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_geometry.py"
+    },
+    {
+      "path": "robot_motion.py",
+      "sha256": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_motion.py"
+    },
+    {
+      "path": "robot_plan_store.py",
+      "sha256": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_plan_store.py"
+    },
+    {
+      "path": "robot_planning.py",
+      "sha256": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_planning.py"
+    },
+    {
+      "path": "robot_resources.py",
+      "sha256": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_resources.py"
+    },
+    {
+      "path": "so101_collision_geometry.json",
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\so101_collision_geometry.json"
+    },
+    {
+      "path": "sorting-acceptance-evidence.json",
+      "sha256": "c9842ebcb7ee5783b561f422b547565833d5f9faec69e0cfd62a701e3bf7e7c5",
+      "source": "raw\\run-03\\workspaces\\arm-009\\7c050c73-0c98-4e31-9b21-3551f85c48e6\\sorting-acceptance-evidence.json"
+    },
+    {
+      "path": "tools/calibrate_workspace.py",
+      "sha256": "d319c32a1275769910233fd55adfb1579185d641fecbcfb03b312f935c10bcda",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\tools\\calibrate_workspace.py"
+    },
+    {
+      "path": "tools/camd_client.py",
+      "sha256": "9ab32bf1c30df1cda6dfe85938093ed1a739a16f1eb1205bc3aed6e260b522a7",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\tools\\camd_client.py"
+    },
+    {
+      "path": "tools/fk.py",
+      "sha256": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\tools\\fk.py"
+    },
+    {
+      "path": "tools/grasp_coverage.py",
+      "sha256": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\tools\\grasp_coverage.py"
+    },
+    {
+      "path": "tools/ik.py",
+      "sha256": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\tools\\ik.py"
+    },
+    {
+      "path": "tools/motion_commands.py",
+      "sha256": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\motion_commands.py"
+    },
+    {
+      "path": "tools/provenance.json",
+      "sha256": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\tools\\provenance.json"
+    },
+    {
+      "path": "tools/recording.py",
+      "sha256": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\tools\\recording.py"
+    },
+    {
+      "path": "tools/robot_camera.py",
+      "sha256": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_camera.py"
+    },
+    {
+      "path": "tools/robot_collision.py",
+      "sha256": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_collision.py"
+    },
+    {
+      "path": "tools/robot_geometry.json",
+      "sha256": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+      "source": "raw\\run-03\\workspaces\\arm-009\\7c050c73-0c98-4e31-9b21-3551f85c48e6\\robot_geometry.json"
+    },
+    {
+      "path": "tools/robot_geometry.py",
+      "sha256": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_geometry.py"
+    },
+    {
+      "path": "tools/robot_motion.py",
+      "sha256": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_motion.py"
+    },
+    {
+      "path": "tools/robot_plan_store.py",
+      "sha256": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_plan_store.py"
+    },
+    {
+      "path": "tools/robot_planning.py",
+      "sha256": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_planning.py"
+    },
+    {
+      "path": "tools/robot_resources.py",
+      "sha256": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\robot_resources.py"
+    },
+    {
+      "path": "tools/so101_collision_geometry.json",
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "source": "raw\\run-01\\workspaces\\arm-003\\c01a4df2-794c-4273-99d5-9667d42a331e\\so101_collision_geometry.json"
+    },
+    {
+      "path": "tools/trajectory_execution.py",
+      "sha256": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\trajectory_execution.py"
+    },
+    {
+      "path": "trajectory_execution.py",
+      "sha256": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e",
+      "source": "raw\\run-03\\workspaces\\arm-003\\82fd3547-bfb1-4a4b-a08e-81728d9975fd\\trajectory_execution.py"
+    }
+  ],
+  "unavailable": [],
+  "has_launch_inventory": true
+}

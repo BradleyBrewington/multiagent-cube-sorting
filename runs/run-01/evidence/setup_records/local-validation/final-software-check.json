@@ -1,0 +1,406 @@
+{
+  "checked_at_unix": 1795027093.6840522,
+  "arms": {
+    "arm-003": {
+      "observation_error": null,
+      "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 117389,
+          "t_wall": 1795027090.9022164,
+          "t_mono": 4347.172549804,
+          "w": 1280,
+          "h": 720,
+          "fps": 27.2,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 127258,
+          "t_wall": 1795027092.2662969,
+          "t_mono": 4348.536630307,
+          "w": 1280,
+          "h": 720,
+          "fps": 29.5,
+          "raw": true
+        }
+      },
+      "status": {
+        "arm": "arm-003",
+        "time_unix": 1795027093.6076107,
+        "joints": {
+          "shoulder_pan": 12.747252747252746,
+          "shoulder_lift": -91.95604395604396,
+          "elbow_flex": 82.94505494505495,
+          "wrist_flex": 24.923076923076923,
+          "wrist_roll": -43.20879120879121,
+          "gripper": 25.678496868475992
+        },
+        "limits": {
+          "shoulder_pan": [
+            -108.92307692307692,
+            108.92307692307692
+          ],
+          "shoulder_lift": [
+            -104.79120879120879,
+            104.79120879120879
+          ],
+          "elbow_flex": [
+            -96.65934065934066,
+            96.65934065934066
+          ],
+          "wrist_flex": [
+            -102.54945054945055,
+            102.54945054945055
+          ],
+          "wrist_roll": [
+            -45,
+            12
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "physical_readiness": {
+        "physical_validated": false,
+        "error": "Awaiting clear workspace, parking and geometry acceptance",
+        "arm": "arm-003"
+      }
+    },
+    "arm-004": {
+      "observation_error": null,
+      "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 10546232,
+          "t_wall": 1795027090.8388748,
+          "t_mono": 387472.645853621,
+          "w": 1280,
+          "h": 720,
+          "fps": 27.2,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 11429098,
+          "t_wall": 1795027092.1845214,
+          "t_mono": 387473.991500428,
+          "w": 1280,
+          "h": 720,
+          "fps": 29.5,
+          "raw": true
+        }
+      },
+      "status": {
+        "arm": "arm-004",
+        "time_unix": 1795027093.5128129,
+        "joints": {
+          "shoulder_pan": 68.61538461538461,
+          "shoulder_lift": 63.42857142857143,
+          "elbow_flex": -46.37362637362637,
+          "wrist_flex": 25.626373626373628,
+          "wrist_roll": 39.42857142857143,
+          "gripper": 0.8885850991114149
+        },
+        "limits": {
+          "shoulder_pan": [
+            -113.53846153846153,
+            113.53846153846153
+          ],
+          "shoulder_lift": [
+            -117.49450549450549,
+            117.49450549450549
+          ],
+          "elbow_flex": [
+            -98.32967032967034,
+            98.32967032967034
+          ],
+          "wrist_flex": [
+            -103.6043956043956,
+            103.6043956043956
+          ],
+          "wrist_roll": [
+            0,
+            80
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "physical_readiness": {
+        "physical_validated": false,
+        "error": "Awaiting clear workspace, parking and geometry acceptance",
+        "arm": "arm-004"
+      }
+    },
+    "arm-008": {
+      "observation_error": null,
+      "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 93161,
+          "t_wall": 1795027090.7910178,
+          "t_mono": 4429.079946785,
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 93282,
+          "t_wall": 1795027092.21439,
+          "t_mono": 4430.50331906,
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "raw": true
+        }
+      },
+      "status": {
+        "arm": "arm-008",
+        "time_unix": 1795027093.5198312,
+        "joints": {
+          "shoulder_pan": 14.637362637362637,
+          "shoulder_lift": -100.74725274725274,
+          "elbow_flex": 96.3076923076923,
+          "wrist_flex": 17.054945054945055,
+          "wrist_roll": 0.21978021978021978,
+          "gripper": 0.7387508394895903
+        },
+        "limits": {
+          "shoulder_pan": [
+            -93.58241758241758,
+            93.58241758241758
+          ],
+          "shoulder_lift": [
+            -104.17582417582418,
+            104.17582417582418
+          ],
+          "elbow_flex": [
+            -97.18681318681318,
+            97.18681318681318
+          ],
+          "wrist_flex": [
+            -101.71428571428571,
+            101.71428571428571
+          ],
+          "wrist_roll": [
+            -180.0,
+            180.0
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "physical_readiness": {
+        "physical_validated": false,
+        "error": "Awaiting clear workspace, parking and geometry acceptance",
+        "arm": "arm-008"
+      }
+    },
+    "arm-009": {
+      "observation_error": null,
+      "guide_sha256": "2b81a1bdc940e0e3f6a912fa378bef7267f4432b6fce777e2c2e69a0ea347520",
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 10546900,
+          "t_wall": 1795027090.868302,
+          "t_mono": 387472.180175259,
+          "w": 1280,
+          "h": 720,
+          "fps": 27.2,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 11632996,
+          "t_wall": 1795027092.2002068,
+          "t_mono": 387473.512080033,
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "raw": true
+        }
+      },
+      "status": {
+        "arm": "arm-009",
+        "time_unix": 1795027093.52838,
+        "joints": {
+          "shoulder_pan": 13.494505494505495,
+          "shoulder_lift": -91.42857142857143,
+          "elbow_flex": 80.57142857142857,
+          "wrist_flex": 26.373626373626372,
+          "wrist_roll": 149.3186813186813,
+          "gripper": 98.11447811447812
+        },
+        "limits": {
+          "shoulder_pan": [
+            -91.73626373626374,
+            91.73626373626374
+          ],
+          "shoulder_lift": [
+            -104.17582417582418,
+            104.17582417582418
+          ],
+          "elbow_flex": [
+            -98.24175824175825,
+            98.24175824175825
+          ],
+          "wrist_flex": [
+            -101.53846153846153,
+            101.53846153846153
+          ],
+          "wrist_roll": [
+            -180.0,
+            180.0
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "physical_readiness": {
+        "physical_validated": false,
+        "error": "Awaiting clear workspace, parking and geometry acceptance",
+        "arm": "arm-009"
+      }
+    }
+  },
+  "shared_areas": {
+    "sorting-table": {
+      "owner": null
+    }
+  }
+}

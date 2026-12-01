@@ -1,0 +1,16 @@
+{
+  "observed_left_to_right": [
+    3,
+    4,
+    1,
+    2
+  ],
+  "stations_left_to_right": [
+    "arm-003",
+    "arm-004",
+    "arm-009",
+    "arm-008"
+  ],
+  "source": "observations",
+  "agent_feedback_sent": false
+}

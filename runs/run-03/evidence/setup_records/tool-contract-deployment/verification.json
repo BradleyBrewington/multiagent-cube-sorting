@@ -1,0 +1,453 @@
+{
+  "arms": {
+    "arm-003": {
+      "preflight": true,
+      "parking": true,
+      "analysis_tests": {
+        "exit_code": 0,
+        "output": "NUMERIC_POSITION_CONTRACT_VERIFIED\n",
+        "error": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nOK\n",
+        "motion_access": false,
+        "network_access": false
+      },
+      "tool_document": {
+        "text": "# Robot interface inputs and outputs\n\nJoint fields: shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll (calibrated encoder degrees); gripper (calibrated opening percent, 0-100). Cartesian coordinates: metres in base_link unless a frame is specified. Image coordinates: raw image pixels U,V.\n\n| Interface | Inputs | Outputs |\n|---|---|---|\n| robot_resources.hardware | none | Hardware bus context; device and recorder access for physical execution |\n| robot_resources.state | bus | joints, limits, faults, goals, torque limits, timestamp, nominal FK tip pose and geometry fields |\n| robot_resources.move | bus, target joint-position dictionary, seconds (0.1-60), precision boolean (default false) | requested and final dictionaries for the targeted joints; final values are motor encoder readbacks |\n| robot_resources.settle_position | bus, target joint-position dictionary | requested and final dictionaries for angular joints |\n| robot_resources.grip | bus | Gripper controller feedback, state and output ceiling fields |\n| robot_resources.pose | joints | URDF 4x4 transform |\n| robot_resources.tool_pose | joints | 4x4 transform with configured tool offset |\n| robot_resources.solve | xyz, axis or null, seed joints, bounds, optional roll and tool-frame offset | Joint solution, position/axis residuals, nominal tool pose, usable_kinematically, collision_checked and motion_commanded |\n| robot_resources.cartesian_plan | xyz, seed, bounds, optional axis, tilt, roll and offset | IK result, minimum interpolated height and maximum joint delta; exceptions for endpoint/path constraints |\n| robot_resources.orientation_options | xyz, seed, bounds, optional roll and offset | IK solutions over radial downward-to-horizontal orientations |\n| robot_resources.project | pixel [u,v], height | Base-frame plane intersection and calibration metadata |\n| recording.start_recording | task text | Recording-start response |\n| recording.stop_recording | success boolean, notes text | Recording-stop response |\n| recording.request | operation and keyword arguments | Recorder response; status contains current recording state |\n\nFor move, seconds is the requested interpolation duration; joint-speed bounds can increase it. precision=true enables bounded encoder settling after interpolation. The response has exactly requested and final; it contains no tolerance verdict, precision score, residual classification, or next-action recommendation. Motor faults and invalid input produce exceptions. Tracking stops hold the measured pose and return requested/final. FK coordinates are model-derived, not independent measurements of the physical fingertip.\n\n| CLI | Inputs | Outputs |\n|---|---|---|\n| python robot.py status | none | Current motor state and nominal FK |\n| python robot.py snapshot | none | State and top/wrist images |\n| python robot.py camera | top or wrist | Image and capture metadata |\n| python robot.py view | image path, optional --crop L T R B, --scale, --grid | Enlarged image paths and source-coordinate grid |\n| python robot.py move | JOINT=VALUE entries, --seconds, optional --precision | requested/final joint positions |\n| python robot.py move-to | X Y Z, optional --axis AX AY AZ or --tilt, --roll, --offset DX DY DZ, --seconds | requested/final joint positions after IK |\n| python robot.py shift | DX DY DZ, --frame base/tool, --seconds | requested/final joint positions after relative-translation IK |\n| python robot.py grip | none | Gripper feedback, state and images |\n| python robot.py ik | X Y Z, optional --axis, --roll, --offset | IK solution and residuals |\n| python robot.py ik-options | X Y Z, optional --roll, --offset | Orientation solutions |\n| python robot.py ik-many | JSON queries or --file path | Batch IK solutions |\n| python robot.py project | U V, --height Z | Plane intersection and calibration metadata |\n| python robot.py measure-height | BASE_U BASE_V TOP_U TOP_V, --base-height Z | Estimated height and geometric residuals |\n\nThe robot environment contains robot_resources, recording, calibrate_workspace, NumPy, SciPy and OpenCV. The ik environment additionally contains Placo and the supplied IK/FK modules. Analysis execution has no device or network access.\n\ncapabilities.json contains arm-specific joint limits, parking joints, parking gripper opening and capability flags. robot_geometry.json contains tool geometry and camera projection parameters. Shared-area acquisition is exclusive. Shared-area release checks five joint positions, gripper opening, motion state and faults against configured values.\n",
+        "offset": 0,
+        "total_characters": 4563,
+        "next_offset": null
+      }
+    },
+    "arm-004": {
+      "preflight": true,
+      "parking": true,
+      "analysis_tests": {
+        "exit_code": 0,
+        "output": "NUMERIC_POSITION_CONTRACT_VERIFIED\n",
+        "error": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nOK\n",
+        "motion_access": false,
+        "network_access": false
+      },
+      "tool_document": {
+        "text": "# Robot interface inputs and outputs\n\nJoint fields: shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll (calibrated encoder degrees); gripper (calibrated opening percent, 0-100). Cartesian coordinates: metres in base_link unless a frame is specified. Image coordinates: raw image pixels U,V.\n\n| Interface | Inputs | Outputs |\n|---|---|---|\n| robot_resources.hardware | none | Hardware bus context; device and recorder access for physical execution |\n| robot_resources.state | bus | joints, limits, faults, goals, torque limits, timestamp, nominal FK tip pose and geometry fields |\n| robot_resources.move | bus, target joint-position dictionary, seconds (0.1-60), precision boolean (default false) | requested and final dictionaries for the targeted joints; final values are motor encoder readbacks |\n| robot_resources.settle_position | bus, target joint-position dictionary | requested and final dictionaries for angular joints |\n| robot_resources.grip | bus | Gripper controller feedback, state and output ceiling fields |\n| robot_resources.pose | joints | URDF 4x4 transform |\n| robot_resources.tool_pose | joints | 4x4 transform with configured tool offset |\n| robot_resources.solve | xyz, axis or null, seed joints, bounds, optional roll and tool-frame offset | Joint solution, position/axis residuals, nominal tool pose, usable_kinematically, collision_checked and motion_commanded |\n| robot_resources.cartesian_plan | xyz, seed, bounds, optional axis, tilt, roll and offset | IK result, minimum interpolated height and maximum joint delta; exceptions for endpoint/path constraints |\n| robot_resources.orientation_options | xyz, seed, bounds, optional roll and offset | IK solutions over radial downward-to-horizontal orientations |\n| robot_resources.project | pixel [u,v], height | Base-frame plane intersection and calibration metadata |\n| recording.start_recording | task text | Recording-start response |\n| recording.stop_recording | success boolean, notes text | Recording-stop response |\n| recording.request | operation and keyword arguments | Recorder response; status contains current recording state |\n\nFor move, seconds is the requested interpolation duration; joint-speed bounds can increase it. precision=true enables bounded encoder settling after interpolation. The response has exactly requested and final; it contains no tolerance verdict, precision score, residual classification, or next-action recommendation. Motor faults and invalid input produce exceptions. Tracking stops hold the measured pose and return requested/final. FK coordinates are model-derived, not independent measurements of the physical fingertip.\n\n| CLI | Inputs | Outputs |\n|---|---|---|\n| python robot.py status | none | Current motor state and nominal FK |\n| python robot.py snapshot | none | State and top/wrist images |\n| python robot.py camera | top or wrist | Image and capture metadata |\n| python robot.py view | image path, optional --crop L T R B, --scale, --grid | Enlarged image paths and source-coordinate grid |\n| python robot.py move | JOINT=VALUE entries, --seconds, optional --precision | requested/final joint positions |\n| python robot.py move-to | X Y Z, optional --axis AX AY AZ or --tilt, --roll, --offset DX DY DZ, --seconds | requested/final joint positions after IK |\n| python robot.py shift | DX DY DZ, --frame base/tool, --seconds | requested/final joint positions after relative-translation IK |\n| python robot.py grip | none | Gripper feedback, state and images |\n| python robot.py ik | X Y Z, optional --axis, --roll, --offset | IK solution and residuals |\n| python robot.py ik-options | X Y Z, optional --roll, --offset | Orientation solutions |\n| python robot.py ik-many | JSON queries or --file path | Batch IK solutions |\n| python robot.py project | U V, --height Z | Plane intersection and calibration metadata |\n| python robot.py measure-height | BASE_U BASE_V TOP_U TOP_V, --base-height Z | Estimated height and geometric residuals |\n\nThe robot environment contains robot_resources, recording, calibrate_workspace, NumPy, SciPy and OpenCV. The ik environment additionally contains Placo and the supplied IK/FK modules. Analysis execution has no device or network access.\n\ncapabilities.json contains arm-specific joint limits, parking joints, parking gripper opening and capability flags. robot_geometry.json contains tool geometry and camera projection parameters. Shared-area acquisition is exclusive. Shared-area release checks five joint positions, gripper opening, motion state and faults against configured values.\n",
+        "offset": 0,
+        "total_characters": 4563,
+        "next_offset": null
+      }
+    },
+    "arm-008": {
+      "preflight": true,
+      "parking": true,
+      "analysis_tests": {
+        "exit_code": 0,
+        "output": "NUMERIC_POSITION_CONTRACT_VERIFIED\n",
+        "error": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nOK\n",
+        "motion_access": false,
+        "network_access": false
+      },
+      "tool_document": {
+        "text": "# Robot interface inputs and outputs\n\nJoint fields: shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll (calibrated encoder degrees); gripper (calibrated opening percent, 0-100). Cartesian coordinates: metres in base_link unless a frame is specified. Image coordinates: raw image pixels U,V.\n\n| Interface | Inputs | Outputs |\n|---|---|---|\n| robot_resources.hardware | none | Hardware bus context; device and recorder access for physical execution |\n| robot_resources.state | bus | joints, limits, faults, goals, torque limits, timestamp, nominal FK tip pose and geometry fields |\n| robot_resources.move | bus, target joint-position dictionary, seconds (0.1-60), precision boolean (default false) | requested and final dictionaries for the targeted joints; final values are motor encoder readbacks |\n| robot_resources.settle_position | bus, target joint-position dictionary | requested and final dictionaries for angular joints |\n| robot_resources.grip | bus | Gripper controller feedback, state and output ceiling fields |\n| robot_resources.pose | joints | URDF 4x4 transform |\n| robot_resources.tool_pose | joints | 4x4 transform with configured tool offset |\n| robot_resources.solve | xyz, axis or null, seed joints, bounds, optional roll and tool-frame offset | Joint solution, position/axis residuals, nominal tool pose, usable_kinematically, collision_checked and motion_commanded |\n| robot_resources.cartesian_plan | xyz, seed, bounds, optional axis, tilt, roll and offset | IK result, minimum interpolated height and maximum joint delta; exceptions for endpoint/path constraints |\n| robot_resources.orientation_options | xyz, seed, bounds, optional roll and offset | IK solutions over radial downward-to-horizontal orientations |\n| robot_resources.project | pixel [u,v], height | Base-frame plane intersection and calibration metadata |\n| recording.start_recording | task text | Recording-start response |\n| recording.stop_recording | success boolean, notes text | Recording-stop response |\n| recording.request | operation and keyword arguments | Recorder response; status contains current recording state |\n\nFor move, seconds is the requested interpolation duration; joint-speed bounds can increase it. precision=true enables bounded encoder settling after interpolation. The response has exactly requested and final; it contains no tolerance verdict, precision score, residual classification, or next-action recommendation. Motor faults and invalid input produce exceptions. Tracking stops hold the measured pose and return requested/final. FK coordinates are model-derived, not independent measurements of the physical fingertip.\n\n| CLI | Inputs | Outputs |\n|---|---|---|\n| python robot.py status | none | Current motor state and nominal FK |\n| python robot.py snapshot | none | State and top/wrist images |\n| python robot.py camera | top or wrist | Image and capture metadata |\n| python robot.py view | image path, optional --crop L T R B, --scale, --grid | Enlarged image paths and source-coordinate grid |\n| python robot.py move | JOINT=VALUE entries, --seconds, optional --precision | requested/final joint positions |\n| python robot.py move-to | X Y Z, optional --axis AX AY AZ or --tilt, --roll, --offset DX DY DZ, --seconds | requested/final joint positions after IK |\n| python robot.py shift | DX DY DZ, --frame base/tool, --seconds | requested/final joint positions after relative-translation IK |\n| python robot.py grip | none | Gripper feedback, state and images |\n| python robot.py ik | X Y Z, optional --axis, --roll, --offset | IK solution and residuals |\n| python robot.py ik-options | X Y Z, optional --roll, --offset | Orientation solutions |\n| python robot.py ik-many | JSON queries or --file path | Batch IK solutions |\n| python robot.py project | U V, --height Z | Plane intersection and calibration metadata |\n| python robot.py measure-height | BASE_U BASE_V TOP_U TOP_V, --base-height Z | Estimated height and geometric residuals |\n\nThe robot environment contains robot_resources, recording, calibrate_workspace, NumPy, SciPy and OpenCV. The ik environment additionally contains Placo and the supplied IK/FK modules. Analysis execution has no device or network access.\n\ncapabilities.json contains arm-specific joint limits, parking joints, parking gripper opening and capability flags. robot_geometry.json contains tool geometry and camera projection parameters. Shared-area acquisition is exclusive. Shared-area release checks five joint positions, gripper opening, motion state and faults against configured values.\n",
+        "offset": 0,
+        "total_characters": 4563,
+        "next_offset": null
+      }
+    },
+    "arm-009": {
+      "preflight": true,
+      "parking": true,
+      "analysis_tests": {
+        "exit_code": 0,
+        "output": "NUMERIC_POSITION_CONTRACT_VERIFIED\n",
+        "error": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nOK\n",
+        "motion_access": false,
+        "network_access": false
+      },
+      "tool_document": {
+        "text": "# Robot interface inputs and outputs\n\nJoint fields: shoulder_pan, shoulder_lift, elbow_flex, wrist_flex, wrist_roll (calibrated encoder degrees); gripper (calibrated opening percent, 0-100). Cartesian coordinates: metres in base_link unless a frame is specified. Image coordinates: raw image pixels U,V.\n\n| Interface | Inputs | Outputs |\n|---|---|---|\n| robot_resources.hardware | none | Hardware bus context; device and recorder access for physical execution |\n| robot_resources.state | bus | joints, limits, faults, goals, torque limits, timestamp, nominal FK tip pose and geometry fields |\n| robot_resources.move | bus, target joint-position dictionary, seconds (0.1-60), precision boolean (default false) | requested and final dictionaries for the targeted joints; final values are motor encoder readbacks |\n| robot_resources.settle_position | bus, target joint-position dictionary | requested and final dictionaries for angular joints |\n| robot_resources.grip | bus | Gripper controller feedback, state and output ceiling fields |\n| robot_resources.pose | joints | URDF 4x4 transform |\n| robot_resources.tool_pose | joints | 4x4 transform with configured tool offset |\n| robot_resources.solve | xyz, axis or null, seed joints, bounds, optional roll and tool-frame offset | Joint solution, position/axis residuals, nominal tool pose, usable_kinematically, collision_checked and motion_commanded |\n| robot_resources.cartesian_plan | xyz, seed, bounds, optional axis, tilt, roll and offset | IK result, minimum interpolated height and maximum joint delta; exceptions for endpoint/path constraints |\n| robot_resources.orientation_options | xyz, seed, bounds, optional roll and offset | IK solutions over radial downward-to-horizontal orientations |\n| robot_resources.project | pixel [u,v], height | Base-frame plane intersection and calibration metadata |\n| recording.start_recording | task text | Recording-start response |\n| recording.stop_recording | success boolean, notes text | Recording-stop response |\n| recording.request | operation and keyword arguments | Recorder response; status contains current recording state |\n\nFor move, seconds is the requested interpolation duration; joint-speed bounds can increase it. precision=true enables bounded encoder settling after interpolation. The response has exactly requested and final; it contains no tolerance verdict, precision score, residual classification, or next-action recommendation. Motor faults and invalid input produce exceptions. Tracking stops hold the measured pose and return requested/final. FK coordinates are model-derived, not independent measurements of the physical fingertip.\n\n| CLI | Inputs | Outputs |\n|---|---|---|\n| python robot.py status | none | Current motor state and nominal FK |\n| python robot.py snapshot | none | State and top/wrist images |\n| python robot.py camera | top or wrist | Image and capture metadata |\n| python robot.py view | image path, optional --crop L T R B, --scale, --grid | Enlarged image paths and source-coordinate grid |\n| python robot.py move | JOINT=VALUE entries, --seconds, optional --precision | requested/final joint positions |\n| python robot.py move-to | X Y Z, optional --axis AX AY AZ or --tilt, --roll, --offset DX DY DZ, --seconds | requested/final joint positions after IK |\n| python robot.py shift | DX DY DZ, --frame base/tool, --seconds | requested/final joint positions after relative-translation IK |\n| python robot.py grip | none | Gripper feedback, state and images |\n| python robot.py ik | X Y Z, optional --axis, --roll, --offset | IK solution and residuals |\n| python robot.py ik-options | X Y Z, optional --roll, --offset | Orientation solutions |\n| python robot.py ik-many | JSON queries or --file path | Batch IK solutions |\n| python robot.py project | U V, --height Z | Plane intersection and calibration metadata |\n| python robot.py measure-height | BASE_U BASE_V TOP_U TOP_V, --base-height Z | Estimated height and geometric residuals |\n\nThe robot environment contains robot_resources, recording, calibrate_workspace, NumPy, SciPy and OpenCV. The ik environment additionally contains Placo and the supplied IK/FK modules. Analysis execution has no device or network access.\n\ncapabilities.json contains arm-specific joint limits, parking joints, parking gripper opening and capability flags. robot_geometry.json contains tool geometry and camera projection parameters. Shared-area acquisition is exclusive. Shared-area release checks five joint positions, gripper opening, motion state and faults against configured values.\n",
+        "offset": 0,
+        "total_characters": 4563,
+        "next_offset": null
+      }
+    }
+  },
+  "tool_descriptions": [
+    {
+      "name": "claim_arm",
+      "description": "Input: arm. Output: acquired boolean and ownership information. Exclusive ownership persists across calls; acquisition is false when occupied.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "release_arm",
+      "description": "Input: arm, optional recipient UUID. Output: release/transfer result. Shared-area release requires measured parking within the configured tolerance. No motion is issued.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string"
+          },
+          "recipient": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "status",
+      "description": "Input: none. Output: agent identity, peers, permissions, arm ownership and available arms.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "send_message",
+      "description": "Input: text; recipient UUID in direct mode, optional in group mode. Output: message ID. Group messages are delivered to every other agent.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "recipient": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "receive_messages",
+      "description": "Input: none. Output: pending peer messages. Nonblocking.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "shared_scene",
+      "description": "Input: action read/update; update has revision, object_id and value. Output: scene revision and observations. A mismatched revision is rejected. Positions contain a coordinate frame. Communication permission is required.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "enum": [
+              "read",
+              "update"
+            ]
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "object_id": {
+            "type": "string"
+          },
+          "value": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "workspace",
+      "description": "Input: action list/read/write, relative path, text for write. Output: filenames, file text or write result in the private workspace.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "enum": [
+              "list",
+              "read",
+              "write"
+            ]
+          },
+          "path": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action",
+          "path"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "python",
+      "description": "Input: code, optional timeout (1-30 seconds). Output: Python stdout, stderr and exit status. Standard-library execution has no network or arm access.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "timeout": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "database",
+      "description": "Input: action search/passage/files/read and arguments. Output: fleet records or file data when database permission is enabled. Search arguments: query, limit (1-50), optional agent_id/model/task_id/kind/outcome. Passage: artifact_id, ordinal, optional before/after. Files: artifact_id, optional offset/limit. Read: artifact_id, optional path. Search output includes search_type and degraded.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "enum": [
+              "search",
+              "passage",
+              "files",
+              "read"
+            ]
+          },
+          "arguments": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "action",
+          "arguments"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "arm_observe",
+      "description": "Input: arm, role top/wrist. Output: current camera image and capture metadata. No ownership or motor writes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "top",
+              "wrist"
+            ]
+          }
+        },
+        "required": [
+          "arm",
+          "role"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "arm_status",
+      "description": "Input: arm. Output: encoder-derived joints, joint limits, torque, mode, fault bits, timestamp and units. No ownership or motor writes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "arm_analyze",
+      "description": "Input: arm, code, timeout (1-30 seconds), environment robot/ik. Output: Python stdout, stderr and exit status. Robot includes robot_resources, NumPy, SciPy and OpenCV; ik includes Placo. No motor, recorder or network access.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "timeout": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          },
+          "environment": {
+            "enum": [
+              "robot",
+              "ik"
+            ]
+          }
+        },
+        "required": [
+          "arm",
+          "code",
+          "timeout"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "arm_files",
+      "description": "Input: arm, relative path, optional offset (nonnegative characters) and limit (1-8000 characters). Output: file text and pagination metadata, or directory entries. Files are supplied interfaces and current-run artifacts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 8000
+          }
+        },
+        "required": [
+          "arm",
+          "path"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "arm_execute",
+      "description": "Input: arm, code, timeout (1-120 seconds), purpose, optional environment robot/ik. Output: stdout, exit_code, operation, episodes, log_path, truncation metadata and motor fault bits. Execution acquires persistent ownership; another owner blocks execution. Code and output are recorded. Unbracketed motion is recorded as unclassified. No automatic retry.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "arm": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "timeout": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 120
+          },
+          "environment": {
+            "enum": [
+              "robot",
+              "ik"
+            ]
+          },
+          "purpose": {
+            "enum": [
+              "task_attempt",
+              "recovery",
+              "reset",
+              "calibration",
+              "diagnostic",
+              "analysis"
+            ]
+          }
+        },
+        "required": [
+          "arm",
+          "code",
+          "timeout",
+          "purpose"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "report_outcome",
+      "description": "Input: success, notes, arm, episode, optional grasp coordinates x/y/z with frame and units. Output: recorded agent-reported outcome and current camera evidence.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "arm": {
+            "type": "string"
+          },
+          "episode": {
+            "type": "string"
+          },
+          "grasp": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "z": {
+                "type": "number"
+              },
+              "frame": {
+                "type": "string"
+              },
+              "units": {
+                "enum": [
+                  "m",
+                  "mm",
+                  "pixels"
+                ]
+              }
+            },
+            "required": [
+              "x",
+              "y",
+              "frame",
+              "units"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "success",
+          "notes",
+          "arm",
+          "episode"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "active_runs": 0
+}

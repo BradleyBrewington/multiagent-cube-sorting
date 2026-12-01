@@ -1,0 +1,21 @@
+{
+  "before": {
+    "owner": {
+      "run": "8a81c106-1115-4339-bf10-8fc6af2a313f",
+      "agent": "f25bfef8-0fe8-4c5c-8c5d-73655dca586c",
+      "arm": "arm-009"
+    },
+    "acquired_at": 1795191684.2858784,
+    "area": "sorting-table"
+  },
+  "after": {
+    "owner": null,
+    "released_at": 1795191951.821545,
+    "previous_owner": {
+      "run": "8a81c106-1115-4339-bf10-8fc6af2a313f",
+      "agent": "f25bfef8-0fe8-4c5c-8c5d-73655dca586c",
+      "arm": "arm-009"
+    },
+    "area": "sorting-table"
+  }
+}

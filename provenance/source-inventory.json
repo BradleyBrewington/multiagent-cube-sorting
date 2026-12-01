@@ -1,0 +1,32 @@
+[
+  {
+    "run": 1,
+    "source": "ArmFarm-experiment-2026-11-18-raw.zip",
+    "sha256": "ed473151e2029e878d1e8955353fbce7e741807e9418f2d70ac78061e79d4c79"
+  },
+  {
+    "run": 2,
+    "source": "ArmFarm-experiment-2026-11-19-repeat2-raw.zip",
+    "sha256": "01f72cb3dc46d2c7fbd04f1fa92cde2ae14d41cf9ece859fb5e0466a91dc17ba"
+  },
+  {
+    "run": 3,
+    "source": "ArmFarm-experiment-2026-11-19-repeat3-raw.zip",
+    "sha256": "ac5e953f3721b91f10760f677b5d0a3b7b3eb77d2bd68e099f4e59c3279e2d37"
+  },
+  {
+    "run": 4,
+    "source": "C:\\Users\\bmbre\\Downloads\\ArmFarm-repeat4-2026-11-19",
+    "snapshot_source": "C:\\dev\\ArmFarm_init\\validation\\repeat4-sorting-20261119"
+  },
+  {
+    "run": 5,
+    "source": "ArmFarm-experiment-2026-11-20-repeat5-raw.zip",
+    "sha256": "16f219fd7a10a866be66aed3a50df5a31f122e6dd81efdfd5bd7598fbabf0276"
+  },
+  {
+    "run": 6,
+    "source": "C:\\Users\\bmbre\\Downloads\\ArmFarm-repeat6-2026-11-20",
+    "snapshot_source": "C:\\dev\\ArmFarm_init\\validation\\repeat6-sorting-20261120"
+  }
+]

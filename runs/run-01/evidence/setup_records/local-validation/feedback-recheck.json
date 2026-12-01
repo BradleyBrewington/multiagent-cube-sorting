@@ -1,0 +1,582 @@
+{
+  "arm-003": {
+    "samples": [
+      {
+        "age": 0.00414276123046875,
+        "read_s": 0.0009175119998872105,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.006106853485107422,
+        "read_s": 0.0008513829998264555,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.007239818572998047,
+        "read_s": 0.0010738619998846843,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.008274078369140625,
+        "read_s": 0.0009801599999264,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.009339332580566406,
+        "read_s": 0.001011473999824375,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.01040792465209961,
+        "read_s": 0.0009963630000129342,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.011500835418701172,
+        "read_s": 0.0010265289997732907,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.012538433074951172,
+        "read_s": 0.0009768439999788825,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.01355886459350586,
+        "read_s": 0.0009602710001672676,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.014612674713134766,
+        "read_s": 0.0009999179997066676,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "load": "0.08 0.12 0.09 1/181 7485\n",
+    "mem": [
+      "MemTotal:        2058384 kB",
+      "MemAvailable:    1526720 kB",
+      "SwapFree:        2058224 kB"
+    ],
+    "failed": "UNIT                           LOAD   ACTIVE SUB    DESCRIPTION\narmfarm-benchmark-sync.service loaded failed failed Sync the canonical ArmFarm policy benchmark\n\nLegend: LOAD   \u2192 Reflects whether the unit definition was properly loaded.\n        ACTIVE \u2192 The high-level unit activation state, i.e. generalization of SUB.\n        SUB    \u2192 The low-level unit activation state, values depend on unit type.\n\n1 loaded units listed.\n",
+    "recorder": {
+      "recording": false,
+      "freshness_version": 2
+    }
+  },
+  "arm-004": {
+    "samples": [
+      {
+        "age": 0.019530296325683594,
+        "read_s": 0.0009465490002185106,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.020467519760131836,
+        "read_s": 0.0008456060313619673,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.021474599838256836,
+        "read_s": 0.0009547160007059574,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.02248072624206543,
+        "read_s": 0.0009380489937029779,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.023462533950805664,
+        "read_s": 0.0009294750052504241,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.024472713470458984,
+        "read_s": 0.0009468079661019146,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.025438547134399414,
+        "read_s": 0.0008962909923866391,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.02655196189880371,
+        "read_s": 0.001059751957654953,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.027544736862182617,
+        "read_s": 0.0009225119720213115,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.028575897216796875,
+        "read_s": 0.0009534190176054835,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "load": "0.10 0.08 0.27 2/190 487776\n",
+    "mem": [
+      "MemTotal:        2058384 kB",
+      "MemAvailable:    1449728 kB",
+      "SwapFree:        2058224 kB"
+    ],
+    "failed": "UNIT                           LOAD   ACTIVE SUB    DESCRIPTION\narmfarm-benchmark-sync.service loaded failed failed Sync the canonical ArmFarm policy benchmark\n\nLegend: LOAD   \u2192 Reflects whether the unit definition was properly loaded.\n        ACTIVE \u2192 The high-level unit activation state, i.e. generalization of SUB.\n        SUB    \u2192 The low-level unit activation state, values depend on unit type.\n\n1 loaded units listed.\n",
+    "recorder": {
+      "recording": false,
+      "freshness_version": 2
+    }
+  },
+  "arm-008": {
+    "samples": [
+      {
+        "age": 0.01640915870666504,
+        "read_s": 0.0014679460000479594,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.018349409103393555,
+        "read_s": 0.0008269850004580803,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.019406557083129883,
+        "read_s": 0.001019934999931138,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.019867897033691406,
+        "read_s": 0.0014000929995745537,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.021824359893798828,
+        "read_s": 0.0009470429995417362,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.02283787727355957,
+        "read_s": 0.0009107280002353946,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.0238797664642334,
+        "read_s": 0.0009776739998414996,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.024878978729248047,
+        "read_s": 0.0009499329999016481,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.025890111923217773,
+        "read_s": 0.0009534320006423513,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.026943445205688477,
+        "read_s": 0.000991562999843154,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "load": "0.21 0.14 0.10 1/184 14324\n",
+    "mem": [
+      "MemTotal:        2058384 kB",
+      "MemAvailable:    1525856 kB",
+      "SwapFree:        2058224 kB"
+    ],
+    "failed": "UNIT LOAD ACTIVE SUB DESCRIPTION\n\n0 loaded units listed.\n",
+    "recorder": {
+      "recording": false,
+      "freshness_version": 2
+    }
+  },
+  "arm-009": {
+    "samples": [
+      {
+        "age": 0.023650407791137695,
+        "read_s": 0.0010177679941989481,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.025654315948486328,
+        "read_s": 0.0009424539748579264,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.026796340942382812,
+        "read_s": 0.0010423039784654975,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.027822494506835938,
+        "read_s": 0.0010118790087290108,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.02887725830078125,
+        "read_s": 0.0009836010285653174,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.030113935470581055,
+        "read_s": 0.0011238210136070848,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.03138327598571777,
+        "read_s": 0.0012128769885748625,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.03244280815124512,
+        "read_s": 0.0010349149815738201,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.033592939376831055,
+        "read_s": 0.0010752850212156773,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "age": 0.001729726791381836,
+        "read_s": 0.0010110090370289981,
+        "missing": [],
+        "faults": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "load": "0.27 0.13 0.22 1/214 315416\n",
+    "mem": [
+      "MemTotal:        2058384 kB",
+      "MemAvailable:    1282160 kB",
+      "SwapFree:        2058224 kB"
+    ],
+    "failed": "UNIT LOAD ACTIVE SUB DESCRIPTION\n\n0 loaded units listed.\n",
+    "recorder": {
+      "recording": false,
+      "freshness_version": 2
+    }
+  }
+}

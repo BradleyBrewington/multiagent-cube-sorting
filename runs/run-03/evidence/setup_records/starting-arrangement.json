@@ -1,0 +1,17 @@
+{
+  "left_to_right": [
+    4,
+    2,
+    3,
+    1
+  ],
+  "arms_left_to_right": [
+    "arm-003",
+    "arm-004",
+    "arm-009",
+    "arm-008"
+  ],
+  "source": "operator-requested shuffle, observed in prelaunch camera images",
+  "previous_run_id": "6f0725c6-61ed-43bd-8559-c5729cc4b1a5",
+  "tool_interface_change_record": "C:/dev/ArmFarm_init/validation/tool-contracts-20261119/verification.json"
+}

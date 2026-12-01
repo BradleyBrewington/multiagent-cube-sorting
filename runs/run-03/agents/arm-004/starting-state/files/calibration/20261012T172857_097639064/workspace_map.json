@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "type": "table_plane_2d",
+  "coordinate_frame": "checkerboard_table",
+  "units": "metres",
+  "image_size": [
+    1280,
+    720
+  ],
+  "camera": "top",
+  "origin": "first detected inner corner in saved workspace image",
+  "axes": {
+    "x": "checkerboard columns",
+    "y": "checkerboard rows"
+  },
+  "board": {
+    "inner_corners": [
+      9,
+      7
+    ],
+    "square_m": 0.02
+  },
+  "robot_alignment": "not_calibrated",
+  "height": "not_measured",
+  "homography_undistorted_pixel_to_table_m": [
+    [
+      0.0006732286282048005,
+      -0.0001238228921501171,
+      -0.4377357997809793
+    ],
+    [
+      0.00011042610449899317,
+      0.0007237499982378318,
+      -0.29774121051470137
+    ],
+    [
+      -5.228875874723514e-05,
+      0.0003627206639398795,
+      1.0
+    ]
+  ],
+  "camera_matrix": [
+    [
+      987.4585356406302,
+      0.0,
+      781.2857394004319
+    ],
+    [
+      0.0,
+      983.345421440176,
+      375.1755832268699
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    -0.24078604576920523,
+    -0.04182516150686579,
+    -0.0016861930069415948,
+    -0.013842278062081468,
+    -0.16091855300628533
+  ],
+  "map": "workspace_map.npz",
+  "pixel_space": "raw",
+  "array_indexing": "[y, x]",
+  "source_image": "captures/workspace_top.png",
+  "undistorted_reference": "workspace_undistorted.png",
+  "reprojection_rms_px": 0.3707214896217237,
+  "reprojection_max_px": 1.9182775714303795
+}

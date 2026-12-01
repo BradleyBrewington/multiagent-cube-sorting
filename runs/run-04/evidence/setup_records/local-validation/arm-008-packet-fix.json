@@ -1,0 +1,85 @@
+[
+  {
+    "path": "/opt/armfarm/venv/lib/python3.13/site-packages/scservo_sdk/protocol_packet_handler.py",
+    "backup": "/var/backups/armfarm-packet-length-20261119/opt/armfarm/venv/lib/python3.13/site-packages/scservo_sdk/protocol_packet_handler.py",
+    "sha256": "da84440477c4f37bed57b10e4fa7d3053e31c635b5913abf0700e3e2b83ac107",
+    "checks": [
+      {
+        "method": "readRx",
+        "payload_bytes": 1,
+        "fault_bits": 0,
+        "accepted": false
+      },
+      {
+        "method": "readRx",
+        "payload_bytes": 2,
+        "fault_bits": 0,
+        "accepted": true
+      },
+      {
+        "method": "readRx",
+        "payload_bytes": 2,
+        "fault_bits": 0,
+        "accepted": true
+      },
+      {
+        "method": "readRx",
+        "payload_bytes": 2,
+        "fault_bits": 32,
+        "accepted": true
+      },
+      {
+        "method": "readRx",
+        "payload_bytes": 0,
+        "fault_bits": 32,
+        "accepted": false
+      },
+      {
+        "method": "readRx",
+        "payload_bytes": 3,
+        "fault_bits": 0,
+        "accepted": false
+      },
+      {
+        "method": "readTxRx",
+        "payload_bytes": 1,
+        "fault_bits": 0,
+        "accepted": false
+      },
+      {
+        "method": "readTxRx",
+        "payload_bytes": 2,
+        "fault_bits": 0,
+        "accepted": true
+      },
+      {
+        "method": "readTxRx",
+        "payload_bytes": 2,
+        "fault_bits": 0,
+        "accepted": true
+      },
+      {
+        "method": "readTxRx",
+        "payload_bytes": 2,
+        "fault_bits": 32,
+        "accepted": true
+      },
+      {
+        "method": "readTxRx",
+        "payload_bytes": 0,
+        "fault_bits": 32,
+        "accepted": false
+      },
+      {
+        "method": "readTxRx",
+        "payload_bytes": 3,
+        "fault_bits": 0,
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "sdk_installed": false,
+    "checks": []
+  }
+]

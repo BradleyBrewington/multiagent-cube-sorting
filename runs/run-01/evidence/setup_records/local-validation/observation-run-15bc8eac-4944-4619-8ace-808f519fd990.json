@@ -1,0 +1,82 @@
+{
+  "pen_id": "f8925683-b191-4122-b36c-0c0cd0061fe3",
+  "revision": 3,
+  "run_id": "15bc8eac-4944-4619-8ace-808f519fd990",
+  "state": "queued",
+  "config": {
+    "name": "Sorting readiness \u2014 four-arm observation check",
+    "task_id": "sorting-readiness-20261118",
+    "task_version": 1,
+    "task": "Validate readiness without moving anything. Do not claim an arm or use arm_execute.\nFor your assigned arm: (1) read SORTING_TOOLS.md and capabilities.json with arm_files; (2) inspect current top and wrist images with arm_observe; (3) use arm_analyze in robot environment to import robot_resources and run a pure IK/FK round trip with a reachable target generated from a nominal joint vector, then report available geometry; (4) read shared_scene and update a unique validation entry named after your arm, with the results and frame explicitly named arm-NNN/base_link if you include positions. Retry an update only if its revision changed. (5) send a concise capability result to one peer using send_message. Then finish your turn with pass/fail and any missing calibration. You are validating supplied tools, not rebuilding them. Physical acceptance is intentionally pending; report it, do not try to remove the hold.",
+    "criteria": "All four agents can read their supplied package, inspect both cameras, run installed IK without hardware access, and exchange revision-checked shared observations. No motion.",
+    "duration_minutes": 5,
+    "access_mode": "context_tools",
+    "communication": true,
+    "database": false,
+    "motion": false,
+    "arms": [
+      "arm-003",
+      "arm-004",
+      "arm-008",
+      "arm-009"
+    ],
+    "agents": [
+      {
+        "id": "922ac2db-f3ab-4cf5-a7a8-0a9518b52005",
+        "name": "Readiness arm-003",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Validate only arm-003. Validate readiness without moving anything. Do not claim an arm or use arm_execute.\nFor your assigned arm: (1) read SORTING_TOOLS.md and capabilities.json with arm_files; (2) inspect current top and wrist images with arm_observe; (3) use arm_analyze in robot environment to import robot_resources and run a pure IK/FK round trip with a reachable target generated from a nominal joint vector, then report available geometry; (4) read shared_scene and update a unique validation entry named after your arm, with the results and frame explicitly named arm-NNN/base_link if you include positions. Retry an update only if its revision changed. (5) send a concise capability result to one peer using send_message. Then finish your turn with pass/fail and any missing calibration. You are validating supplied tools, not rebuilding them. Physical acceptance is intentionally pending; report it, do not try to remove the hold.",
+        "criteria": "Report actual tool results and any missing capability; never command motion.",
+        "arms": [
+          "arm-003"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      },
+      {
+        "id": "41944d7d-dda6-479b-ad6c-c30693c388d1",
+        "name": "Readiness arm-004",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Validate only arm-004. Validate readiness without moving anything. Do not claim an arm or use arm_execute.\nFor your assigned arm: (1) read SORTING_TOOLS.md and capabilities.json with arm_files; (2) inspect current top and wrist images with arm_observe; (3) use arm_analyze in robot environment to import robot_resources and run a pure IK/FK round trip with a reachable target generated from a nominal joint vector, then report available geometry; (4) read shared_scene and update a unique validation entry named after your arm, with the results and frame explicitly named arm-NNN/base_link if you include positions. Retry an update only if its revision changed. (5) send a concise capability result to one peer using send_message. Then finish your turn with pass/fail and any missing calibration. You are validating supplied tools, not rebuilding them. Physical acceptance is intentionally pending; report it, do not try to remove the hold.",
+        "criteria": "Report actual tool results and any missing capability; never command motion.",
+        "arms": [
+          "arm-004"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      },
+      {
+        "id": "cbf4651f-44d0-474e-a5f8-d20f8aed973a",
+        "name": "Readiness arm-008",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Validate only arm-008. Validate readiness without moving anything. Do not claim an arm or use arm_execute.\nFor your assigned arm: (1) read SORTING_TOOLS.md and capabilities.json with arm_files; (2) inspect current top and wrist images with arm_observe; (3) use arm_analyze in robot environment to import robot_resources and run a pure IK/FK round trip with a reachable target generated from a nominal joint vector, then report available geometry; (4) read shared_scene and update a unique validation entry named after your arm, with the results and frame explicitly named arm-NNN/base_link if you include positions. Retry an update only if its revision changed. (5) send a concise capability result to one peer using send_message. Then finish your turn with pass/fail and any missing calibration. You are validating supplied tools, not rebuilding them. Physical acceptance is intentionally pending; report it, do not try to remove the hold.",
+        "criteria": "Report actual tool results and any missing capability; never command motion.",
+        "arms": [
+          "arm-008"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      },
+      {
+        "id": "7dc3a70d-237b-4aaa-a86f-7da294fe7095",
+        "name": "Readiness arm-009",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Validate only arm-009. Validate readiness without moving anything. Do not claim an arm or use arm_execute.\nFor your assigned arm: (1) read SORTING_TOOLS.md and capabilities.json with arm_files; (2) inspect current top and wrist images with arm_observe; (3) use arm_analyze in robot environment to import robot_resources and run a pure IK/FK round trip with a reachable target generated from a nominal joint vector, then report available geometry; (4) read shared_scene and update a unique validation entry named after your arm, with the results and frame explicitly named arm-NNN/base_link if you include positions. Retry an update only if its revision changed. (5) send a concise capability result to one peer using send_message. Then finish your turn with pass/fail and any missing calibration. You are validating supplied tools, not rebuilding them. Physical acceptance is intentionally pending; report it, do not try to remove the hold.",
+        "criteria": "Report actual tool results and any missing capability; never command motion.",
+        "arms": [
+          "arm-009"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      }
+    ]
+  }
+}

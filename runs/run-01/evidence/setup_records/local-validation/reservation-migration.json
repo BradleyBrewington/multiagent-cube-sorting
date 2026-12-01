@@ -1,0 +1,5 @@
+{
+  "exit": 0,
+  "out": "{\"before\": \"CHECK ((arm = ANY (ARRAY['arm-001'::text, 'arm-002'::text, 'arm-003'::text, 'arm-004'::text])))\", \"after\": \"CHECK ((arm = ANY (ARRAY['arm-001'::text, 'arm-002'::text, 'arm-003'::text, 'arm-004'::text, 'arm-008'::text, 'arm-009'::text])))\", \"idempotent_replay\": true}\n",
+  "err": ""
+}

@@ -1,0 +1,15 @@
+{
+  "arm": "arm-003",
+  "workspace": "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace",
+  "source_calibration": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace",
+  "readiness_error": null,
+  "preserved_count": 8,
+  "baseline_sha256": "57b5a9ef83304e7705a1889b0eb5dae68ad1b00d760422648684c4627154e566",
+  "auxiliary_prior": {
+    "armfarm-placement.service": "enabled",
+    "armfarm-benchmark-sync.timer": "enabled",
+    "armfarm-benchmark-sync.service": "static"
+  },
+  "backup": "/var/backups/armfarm-sorting-20261118",
+  "motion_commanded": false
+}

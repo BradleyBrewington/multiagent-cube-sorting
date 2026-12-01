@@ -1,0 +1,146 @@
+{
+  "source_workspace": "/var/lib/armfarm/stations/armfarm/fresh-starts/d330d165-a26d-4713-acf2-b0c4011a4d40/workspace",
+  "source_manifest": {
+    "status": "calibration_complete",
+    "coordinate_frame": "checkerboard_table",
+    "robot_alignment": "not_calibrated",
+    "height": "not_measured",
+    "hostname": "arm-009",
+    "calibration_accepted": true,
+    "home_reached": true,
+    "home_error_degrees": {
+      "shoulder_pan": 0.3516483516483522,
+      "shoulder_lift": 0.2637362637362628,
+      "elbow_flex": 3.120879120879124,
+      "wrist_flex": 0.3516483516483504
+    },
+    "warnings": [],
+    "files": {
+      "calibration/20261012T180239_888325133/intrinsics.json": "fd598f1ca8b9402ab8342f08eb138eb86d6c4fb6045e884e35f8a6c9d6e5084c",
+      "calibration/20261012T180239_888325133/workspace_map.json": "d4d78766f203fddd7e63bb3343ebf0ec7f98b707d7ef6ad32b46d7e3e8b5f90d",
+      "calibration/20261012T180239_888325133/workspace_map.npz": "d02d2b929b8b9858146686f70ec57ea2753d31080e9de2aee8ae205906b6ae40",
+      "calibration/20261012T180239_888325133/workspace_undistorted.png": "2dcd7a15d7fb5364404a6b7c9eaabb4b693a93103fc554143e6ac2111c407d12",
+      "calibration/20261012T180239_888325133/report.json": "32044f433e6c6322e1ee408d27e014265c95d07b37b71c42a57718f0925ce0ae"
+    },
+    "schema_version": 2,
+    "provenance": {
+      "pi": {
+        "serial": "9e927e5d1be3fb05",
+        "hostname": "arm-009"
+      },
+      "motor_sha256": "5b1cd40fb963bbc4b7e3a2e0eb620016481451fac37231a6db143112da6151ce",
+      "home_sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+      "procedure_sha256": "fde19f07d4c65ab2046f8e5da2fa907c1485ab6e3efc6f96a373732966a3c390",
+      "cameras": {
+        "top": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+        "wrist": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0"
+      },
+      "recording": {
+        "device": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79018301-if00",
+        "image_size": [
+          640,
+          360
+        ],
+        "fps": 30
+      },
+      "robot_id": "arm-009",
+      "pose_offsets_sha256": "11a38b81ac86db4b991ba9f3e8093132877e9e6a41a7e7e69a371a6a99eb1db4",
+      "fingerprint": "b25793ebd1ad9c440e2d4c19f8d52429e55221e90db062b1707c207124589ec3"
+    },
+    "observed_hardware": {
+      "cameras": {
+        "top": {
+          "status": "estimated",
+          "model": "opencv_pinhole",
+          "camera_matrix": [
+            [
+              1063.6372258397087,
+              0.0,
+              746.2024602650093
+            ],
+            [
+              0.0,
+              1068.1930108631348,
+              340.3564357672993
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "dist_coeffs": [
+            -0.19200254055496027,
+            -1.1523760996607233,
+            -0.002685819077041492,
+            -0.008510399683463132,
+            2.3771072349640145
+          ],
+          "dist_coeff_order": [
+            "k1",
+            "k2",
+            "p1",
+            "p2",
+            "k3"
+          ],
+          "fitted_distortion_terms": [
+            "k1",
+            "k2",
+            "p1",
+            "p2",
+            "k3"
+          ],
+          "fixed_zero_terms": [],
+          "image_size": [
+            1280,
+            720
+          ],
+          "rms_px": 0.7482164641168055,
+          "per_view_rms_px": [
+            0.8195210099220276,
+            0.60099196434021,
+            1.1539692878723145,
+            0.36716407537460327,
+            0.61133873462677,
+            0.6511878371238708,
+            0.8287481665611267,
+            0.8964419960975647,
+            0.6229618787765503,
+            0.6716684103012085,
+            1.3215949535369873,
+            0.906723141670227,
+            0.8212489485740662,
+            0.7723956108093262,
+            0.5399978756904602,
+            0.5476917028427124,
+            0.5412954688072205,
+            0.4066418409347534,
+            0.34688064455986023
+          ],
+          "board_normal_span_deg": 76.94265542710893,
+          "views": 19,
+          "board": {
+            "inner_corners": [
+              9,
+              7
+            ],
+            "square_m": 0.02
+          },
+          "validation": "Estimated from this run's photos; reprojection error is not independent accuracy validation.",
+          "camera": "top",
+          "device": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+          "calibrated_at_utc": "2026-10-12T23:59:38.426748+00:00",
+          "optical_controls": {
+            "before": {},
+            "during_capture": {}
+          }
+        }
+      }
+    }
+  },
+  "auth_pen_lines": [],
+  "sources": {
+    "/opt/armfarm/runner/commissioning.py": "\"\"\"Durable first-boot commissioning and explicit activation. No motor commands.\"\"\"\nimport argparse\nimport getpass\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport platform\nimport socket\nimport ssl\nimport struct\nimport time\nimport urllib.error\nimport urllib.request\nfrom urllib.parse import urlsplit\n\ntry:\n    from .station_config import task_text, validate, write_json\nexcept ImportError:\n    from station_config import task_text, validate, write_json\n\n\ndef enabled(config):\n    return config.get('commissioning', {}).get('require_activation') is True\n\n\ndef read(path, default=None):\n    try:\n        return json.loads(Path(path).read_text())\n    except FileNotFoundError:\n        return {} if default is None else default\n\n\ndef initialize(settings, config=None):\n    settings = Path(settings)\n    config = config or read(settings)\n    if not enabled(config):\n        return {}\n    state = settings.parent/'state'\n    state.mkdir(parents=True, exist_ok=True)\n    path = state/'commissioning.json'\n    if not path.exists():\n        # This marker MUST precede state publication and service startup.\n        write_json(state/'ACTIVATION_REQUIRED', {'reason': 'New station requires dashboard activation'})\n        write_json(path, {'schema_version': 1, 'phase': 'pending', 'updated_at': time.time()})\n    return read(path)\n\n\ndef held(settings, config=None):\n    config = config or read(settings)\n    return enabled(config) and ((Path(settings).parent/'state/ACTIVATION_REQUIRED').exists()\n                               or not (Path(settings).parent/'state/commissioning.json').exists())\n\n\ndef hold(settings, reason):\n    config = read(settings)\n    if enabled(config):\n        initialize(settings, config)\n        write_json(Path(settings).parent/'state/ACTIVATION_REQUIRED', {'reason': reason, 'time': time.time()})\n\n\ndef update(settings, phase, **details):\n    state = Path(settings).parent/'state'\n    write_json(state/'commissioning.json', {'schema_version': 1, 'phase': phase,\n                                           'updated_at': time.time(), **details})\n\n\ndef readiness_error(settings, config=None):\n    config = config or read(settings)\n    workspace = (Path(settings).parent/config['workspace']).resolve()\n    calibration = config['calibration']\n    try:\n        files = calibration['files']\n        if not files or any(not (workspace/name).is_file() or not (workspace/name).stat().st_size for name in files):\n            return 'Workspace calibration has not completed'\n        if calibration.get('manifest'):\n            manifest = read(workspace/calibration['manifest'])\n            if manifest.get('status') not in ('calibration_complete', 'user_selected_prototype'):\n                return 'Calibration readiness is not accepted'\n            if manifest.get('hostname', platform.node()) != platform.node():\n                return 'This Pi must run its own workspace calibration'\n            if not manifest.get('files'):\n                return 'Calibration manifest contains no inputs'\n            for name, expected in manifest['files'].items():\n                path = (workspace/name).resolve()\n                if not path.is_relative_to(workspace):\n                    return 'Calibration input escapes workspace'\n                if hashlib.sha256(path.read_bytes()).hexdigest() != expected:\n                    return 'Calibration input changed: '+name\n            if enabled(config):\n                try:\n                    from .calibration_readiness import readiness_error as provenance_error\n                except ImportError:\n                    from calibration_readiness import readiness_error as provenance_error\n                return provenance_error(Path(settings), config, manifest)\n        elif enabled(config):\n            return 'Commissioning requires a calibration readiness manifest'\n    except (OSError, ValueError, KeyError, TypeError) as error:\n        return 'Calibration readiness unavailable: '+str(error)\n    return None\n\n\ndef hardware_error(settings, config=None, adopt_motors=False, refresh_motors=False):\n    \"\"\"Inspect existing camera slots and recorder telemetry; never open USB hardware.\"\"\"\n    config = config or read(settings)\n    recording = config.get('recording', {})\n    try:\n        manifest = {}\n        if read(Path(settings).parent/'state/commissioning.json').get('phase') == 'ready' and config.get('calibration', {}).get('manifest'):\n            manifest = read(Path(settings).parent/config['workspace']/config['calibration']['manifest'])\n        for role in ('top', 'wrist'):\n            raw = (Path(recording.get('cameras', '/dev/shm/so101_camd'))/(role+'.frame')).read_bytes()\n            if raw[:4] != b'CMD1' or len(raw) < 8:\n                return role.title()+' camera has no valid frame'\n            length = struct.unpack('<I', raw[4:8])[0]\n            if length > 4096:\n                return role.title()+' camera has no valid frame'\n            header = json.loads(raw[8:8+length])\n            if header.get('cam') != role or not raw[8+length:].startswith(b'\\xff\\xd8'):\n                return role.title()+' camera has no valid JPEG frame'\n            if any(type(header.get(key)) is not int or header[key] <= 0 for key in ('w','h')):\n                return role.title()+' camera dimensions are unavailable'\n            if not -.05 <= time.monotonic()-header['t_mono'] <= 3:\n                return role.title()+' camera frames are stale'\n            expected = manifest.get('observed_hardware', {}).get('cameras', {}).get(role, {}).get('image_size')\n            if expected and expected != [header['w'],header['h']]:\n                return role.title()+' camera dimensions changed; recalibration required'\n        runtime = recording.get('runtime', '/run/armfarm-recording-{user}').replace('{user}', getpass.getuser())\n        with socket.socket(socket.AF_UNIX, socket.SOCK_STREAM) as conn:\n            conn.settimeout(2)\n            conn.connect(runtime+'/control.sock')\n            conn.sendall(b'{\"op\":\"status\"}\\n')\n            with conn.makefile('rb') as stream:\n                status = json.loads(stream.readline(65537))\n        if status.get('failure') or status.get('error'):\n            return 'Arm recorder reports a failure'\n        latest = status.get('latest')\n        if not latest or not -.05 <= time.monotonic()-latest['t_mono'] <= 3:\n            return 'Waiting for current arm feedback'\n        faults = latest.get('fault_bits', [])\n        if len(faults) == 6 and any(faults):\n            names = ('shoulder_pan', 'shoulder_lift', 'elbow_flex', 'wrist_flex', 'wrist_roll', 'gripper')\n            return 'Motor fault: ' + ', '.join(f'{name} overload (32)' if bits == 32 else f'{name} status bits {bits}'\n                                             for name, bits in zip(names, faults) if bits)\n        if refresh_motors:\n            for motor in status.get('motor_health', {}).get('motors', []):\n                # A retried packet is not a hardware outage when the complete\n                # telemetry above is fresh. Actual fault flags get a cooldown.\n                if motor.get('last_fault_at') and time.time() - motor['last_fault_at'] < 5:\n                    return 'Waiting for stable motor feedback: ' + str(motor.get('name', motor.get('id')))\n        if enabled(config):\n            try:\n                from .calibration_readiness import live_calibration_error\n            except ImportError:\n                from calibration_readiness import live_calibration_error\n            error = live_calibration_error(Path(settings), config, latest,\n                adopt_motors=adopt_motors, refresh_motors=refresh_motors)\n            if error:\n                return 'Motor state requires attention: '+error\n    except (OSError, ValueError, KeyError, TypeError) as error:\n        return 'Waiting for cameras and arm recorder: '+str(error)\n    return None\n\n\nclass NoRedirect(urllib.request.HTTPRedirectHandler):\n    def redirect_request(self, *args, **kwargs):\n        raise ValueError('Authentication redirect rejected')\n\n\ndef provider_error(settings, config=None):\n    \"\"\"Check credentials without creating a provider session or paid model request.\"\"\"\n    config = config or read(settings)\n    station = Path(settings).parent\n    executable = config.get('executable') or '/opt/armfarm/bin/'+config['provider']\n    if not Path(executable).is_file() or not os.access(executable, os.X_OK):\n        return 'Provider executable is not installed'\n    if config['provider'] == 'claude':\n        source = station/'credentials.env'\n        lines = source.read_text().splitlines() if source.exists() else []\n        names = ('CLAUDE_CODE_OAUTH_TOKEN', 'ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN')\n        if not any(line.split('=', 1)[0].strip() in names and line.split('=', 1)[1].strip().strip('\"\\'')\n                   for line in lines if '=' in line):\n            return 'Claude credentials are not installed'\n        return None\n    if config['provider'] != 'codex':\n        return 'Unknown provider'\n    try:\n        base = config.get('dashboard', {}).get('url', '').rstrip('/')\n        url = urlsplit(base)\n        if url.scheme != 'https' or not url.hostname or url.username or url.password or url.query or url.fragment:\n            return 'Codex requires dashboard HTTPS authentication'\n        credential = read(station/'enrollment.json')\n        if credential.get('agent_id') != config['agent_id']:\n            return 'Waiting for dashboard enrollment identity to update'\n        ca = station/'dashboard-ca.crt'\n        context = ssl.create_default_context(cafile=str(ca) if ca.exists() else None)\n        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect(),\n                                             urllib.request.HTTPSHandler(context=context))\n        request = urllib.request.Request(base+'/access/station/token', data=b'{}', headers={\n            'Content-Type': 'application/json', 'X-Agent-ID': credential['agent_id'],\n            'Authorization': 'Bearer '+credential['token']})\n        with opener.open(request, timeout=8) as response:\n            value = json.load(response)\n        if not value.get('accessToken') or not value.get('chatgptAccountId') or value.get('expiresAt', 0) <= time.time()+15:\n            return 'Connect Codex from dashboard Model access'\n    except urllib.error.HTTPError as error:\n        if error.code == 503:\n            try:\n                capacity = json.load(error).get('code') == 'waiting_for_capacity'\n            except (ValueError, AttributeError, OSError):\n                capacity = False\n            if capacity:\n                return ('Codex capacity unavailable. Check account usage limits in Model access, '\n                        'connect an account with available capacity, or choose another provider.')\n        return 'Codex access unavailable; check dashboard Model access and station enrollment'\n    except Exception:\n        # Authentication exceptions must never expose a credential or response body.\n        return 'Codex access unavailable; check dashboard Model access and station enrollment'\n    return None\n\n\ndef activation_errors(settings, config=None, check_provider=True):\n    config = config or read(settings)\n    errors = []\n    if task_text(config) == '':\n        errors.append('Assign a task and success criteria before activation')\n    for check in (readiness_error, hardware_error):\n        error = check(settings, config)\n        if error:\n            errors.append(error)\n    if check_provider:\n        error = provider_error(settings, config)\n        if error:\n            errors.append(error)\n    if (Path(settings).parent/'state/calibration-pending').exists():\n        errors.append('Calibration is incomplete; retry calibration first')\n    return errors\n\n\ndef activate(settings, request_id):\n    settings = Path(settings)\n    config = validate(read(settings))\n    if not enabled(config):\n        raise ValueError('This station uses legacy resume')\n    document = initialize(settings, config)\n    if document.get('phase') != 'ready':\n        raise ValueError('Complete calibration before activation')\n    phase = read(settings.parent/'state/status.json').get('phase')\n    if phase not in ('paused', 'awaiting_activation'):\n        raise ValueError('Station must be paused or awaiting activation')\n    errors = activation_errors(settings, config)\n    if errors:\n        raise ValueError('; '.join(errors))\n    state = settings.parent/'state'\n    # Runner includes this ID only once it reaches the eligible agent-start path.\n    write_json(state/'activation.json', {'id': request_id, 'time': time.time(), 'assignment': assignment(config)})\n    (state/'ACTIVATION_REQUIRED').unlink(missing_ok=True)\n    (state/'PAUSED').unlink(missing_ok=True)\n    sync(state)\n\n\ndef sync(path):\n    if os.name == 'posix':\n        fd = os.open(path, os.O_DIRECTORY)\n        try:\n            os.fsync(fd)\n        finally:\n            os.close(fd)\n\n\ndef assignment(config):\n    value = {key: config.get(key) for key in ('task','provider','model')}\n    return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()\n\n\ndef retry_calibration(settings, request_id):\n    config = read(settings)\n    if not enabled(config):\n        raise ValueError('Calibration retry is available for commissioned stations')\n    state = Path(settings).parent/'state'\n    phase = read(state/'status.json').get('phase')\n    if phase not in ('paused', 'calibration_failed', 'waiting_for_hardware', 'awaiting_activation', 'waiting_for_calibration'):\n        raise ValueError('Pause the station before restarting calibration')\n    hold(settings, 'Calibration retry requires activation after completion')\n    write_json(state/'calibration-pending', {'request_id': request_id})\n    update(settings, 'pending', request_id=request_id)\n    (state/'PAUSED').unlink(missing_ok=True)\n    sync(state)\n\n\ndef summary(settings, config=None):\n    config = config or read(settings)\n    if not enabled(config):\n        return {}\n    state = Path(settings).parent/'state'\n    return {**read(state/'commissioning.json'), 'enabled': True, 'activation_required': held(settings, config),\n            'progress': read(state/'calibration-progress.json'),\n            'setup': read('/var/lib/armfarm/setup.json'),\n            'devices': read(state/'devices.json')}\n\n\nif __name__ == '__main__':\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument('action', choices=['initialize'])\n    parser.add_argument('settings', type=Path)\n    args = parser.parse_args()\n    print(json.dumps(initialize(args.settings)))\n",
+    "/opt/armfarm/runner/calibration_readiness.py": "\"\"\"Bind commissioning readiness to hardware and calibration inputs, never task/model.\"\"\"\nimport hashlib\nimport json\nfrom copy import deepcopy\nfrom pathlib import Path\nimport platform\n\ntry:\n    from .station_config import read_motor_calibration, validate_motor_calibration, write_json\nexcept ImportError:\n    from station_config import read_motor_calibration, validate_motor_calibration, write_json\n\n\ndef contained(root, relative):\n    root = Path(root).resolve()\n    if not isinstance(relative, str) or not relative or Path(relative).is_absolute():\n        raise ValueError('Calibration input must be a relative path')\n    path = (root / relative).resolve()\n    if not path.is_relative_to(root):\n        raise ValueError('Calibration input escapes the station directory')\n    return path\n\n\ndef digest(path):\n    return hashlib.sha256(Path(path).read_bytes()).hexdigest()\n\n\ndef required(config):\n    policy = config.get('commissioning', {})\n    return policy.get('auto_calibrate') is True or policy.get('require_activation') is True\n\n\ndef pi_identity():\n    path = Path('/sys/firmware/devicetree/base/serial-number')\n    return {'serial': path.read_text().strip('\\x00\\n ') if path.is_file() else None,\n            'hostname': platform.node()}\n\n\ndef live_calibration_error(settings, config, latest, adopt_motors=False, refresh_motors=False):\n    \"\"\"Use fresh recorder telemetry supplied by the caller; never write motors.\"\"\"\n    if not required(config):\n        return None\n    try:\n        motor = config['motor_calibration']\n        path = contained(Path(settings).parent, motor['file'])\n        live = validate_motor_calibration(latest.get('calibration'))\n        modes = latest.get('mode')\n        if not isinstance(modes, list) or len(modes) != 6 or any(type(mode) is not int or mode != 0 for mode in modes):\n            return 'All six motors must report position mode before activation'\n        if motor.get('source') == 'motors' or refresh_motors:\n            faults = latest.get('fault_bits')\n            if not isinstance(faults, list) or len(faults) != 6 or any(type(fault) is not int or fault != 0 for fault in faults):\n                return 'Waiting for fault-free feedback from all six motors'\n        if motor.get('source') == 'motors':\n            state = Path(settings).parent / 'state'\n            if (adopt_motors and refresh_motors and (state/'ACTIVATION_REQUIRED').exists()\n                    and (state/'calibration-pending').exists()\n                    and (not path.exists() or read_motor_calibration(path) != live)):\n                # The motors are authoritative during recovery. Preserve the old\n                # snapshot and invalidate camera readiness before replacing it.\n                history = state/'motor-calibration-history'\n                history.mkdir(parents=True, exist_ok=True)\n                if path.exists():\n                    write_json(history/(digest(path)+'.json'), read_motor_calibration(path))\n                manifest = contained(Path(settings).parent / config['workspace'], config['calibration']['manifest'])\n                if manifest.exists():\n                    manifest.replace(history/('camera-'+digest(manifest)+'.json'))\n                write_json(path, live)\n            if not path.exists():\n                manifest = contained(Path(settings).parent / config['workspace'], config['calibration']['manifest'])\n                if manifest.exists():\n                    return 'Saved motor snapshot is missing; restore it before retrying calibration'\n                if not adopt_motors:\n                    return 'Waiting for the Pi to read the saved motor ranges'\n                # Only the commissioning runner adopts; monitor/activation checks never write.\n                write_json(path, live)\n        exported = read_motor_calibration(path)\n        fields = ('id', 'drive_mode', 'homing_offset', 'range_min', 'range_max')\n        for joint, expected in exported.items():\n            if any(live.get(joint, {}).get(field) != expected[field] for field in fields):\n                return f'{joint}: live motor calibration differs from the saved motor snapshot; inspect the attached arm'\n    except (OSError, ValueError, TypeError, KeyError) as exc:\n        return str(exc)\n    return None\n\n\ndef provenance(settings, config, *, include_procedure=True):\n    motor = contained(Path(settings).parent, config['motor_calibration']['file'])\n    read_motor_calibration(motor)\n    workspace = contained(Path(settings).parent, config.get('workspace', 'workspace'))\n    home = contained(workspace, config.get('assets', {}).get('home', 'home_pose.json'))\n    # Device discovery updates these configured paths before commissioning.\n    recording = config.get('recording', {})\n    value = {'pi': pi_identity(), 'motor_sha256': digest(motor), 'home_sha256': digest(home),\n             'cameras': deepcopy(config.get('cameras', {})),\n             'recording': {key: recording.get(key) for key in ('device', 'image_size', 'fps')},\n             'robot_id': config['motor_calibration']['robot_id']}\n    if include_procedure:\n        script = contained(workspace, config.get('assets', {}).get('calibration_script', 'tools/calibrate_workspace.py'))\n        value['procedure_sha256'] = digest(script)\n    offsets = Path(settings).parent / 'calibration_pose_offsets.json'\n    if offsets.exists():\n        value['pose_offsets_sha256'] = digest(offsets)\n    value['fingerprint'] = hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':')).encode()).hexdigest()\n    return value\n\n\ndef readiness_error(settings, config, manifest=None):\n    \"\"\"Additional checks for opted-in stations; legacy manifests retain old policy.\"\"\"\n    if not required(config):\n        return None\n    try:\n        if manifest is None:\n            workspace = contained(Path(settings).parent, config.get('workspace', 'workspace'))\n            path = contained(workspace, config['calibration']['manifest'])\n            manifest = json.loads(path.read_text())\n        accepted = manifest.get('calibration_accepted', manifest.get('home_reached') is True)\n        if manifest.get('schema_version') != 2:\n            return 'Legacy calibration record needs evidence-verified migration; camera calibration may already be complete'\n        if accepted is not True:\n            return 'Accepted camera/workspace calibration is required'\n        saved = manifest.get('provenance')\n        if not isinstance(saved, dict):\n            return 'Calibration provenance is missing or invalid'\n        # The procedure identifies how the accepted artifacts were produced.\n        # It is audit history, not a physical input to those saved artifacts.\n        # Agent diagnostics or a new release must not force another board run.\n        # publish_ready still compares FULL provenance during a new attempt.\n        binding = lambda value: {k: v for k, v in value.items()\n                                 if k not in ('procedure_sha256', 'fingerprint')}\n        if binding(saved) != binding(provenance(settings, config, include_procedure=False)):\n            return 'Pi, motor calibration, camera settings, home or pose offsets changed; recalibration required'\n    except (OSError, ValueError, KeyError, TypeError) as exc:\n        return f'Calibration readiness invalid: {exc}'\n    return None\n"
+  }
+}

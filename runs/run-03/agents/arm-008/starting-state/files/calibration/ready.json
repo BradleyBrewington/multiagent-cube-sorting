@@ -1,0 +1,131 @@
+{
+  "status": "calibration_complete",
+  "coordinate_frame": "checkerboard_table",
+  "robot_alignment": "not_calibrated",
+  "height": "not_measured",
+  "hostname": "arm-008",
+  "calibration_accepted": true,
+  "home_reached": true,
+  "home_error_degrees": {
+    "shoulder_pan": 0.0879120879120876,
+    "shoulder_lift": 0.0,
+    "elbow_flex": 4.0,
+    "wrist_flex": 0.7032967032967044
+  },
+  "warnings": [],
+  "files": {
+    "calibration/saved-photo-recovery-1791850452851873731/intrinsics.json": "50e4f6b93e68e198b824ba8c29b6ee355689d20f8f9ad27d37f7047627486da2",
+    "calibration/saved-photo-recovery-1791850452851873731/workspace_map.json": "bca36fa06610f5e4d4fb560eb26e1f279b6cb349de033c6b5c65d6119bb8ef2b",
+    "calibration/saved-photo-recovery-1791850452851873731/workspace_map.npz": "5085b1260e86b6aaa24d07e53666dc82758cda65ba7e166000dd36bda46fcea5",
+    "calibration/saved-photo-recovery-1791850452851873731/workspace_undistorted.png": "294c2bcec4342e6b8584549411c891eb4cd5fe28e56e0335c56d2c7528503bf6",
+    "calibration/saved-photo-recovery-1791850452851873731/report.json": "93a2f950d529cb747b2a58665650423ece731604939bce116293362c43f8f969"
+  },
+  "schema_version": 2,
+  "provenance": {
+    "pi": {
+      "serial": "21d05291b14307a8",
+      "hostname": "arm-008"
+    },
+    "motor_sha256": "007c202629e617d1a6f94864c4403175f5ff67f0c2ce457e8dada6eed1019277",
+    "home_sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+    "procedure_sha256": "5406851af7ef74d85f3d8d89a63afe6f01d0b269c232703da2455b048769b1e9",
+    "cameras": {
+      "top": "/dev/v4l/by-id/usb-USB_Camera_USB_Camera_20250807114148-video-index0",
+      "wrist": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0"
+    },
+    "recording": {
+      "device": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79015489-if00",
+      "image_size": [
+        640,
+        360
+      ],
+      "fps": 30
+    },
+    "robot_id": "arm-008",
+    "fingerprint": "677b2a5b9060e198fdbd313b96638535fc0701dbbeec01aaf97e0b3f86dbe55a"
+  },
+  "observed_hardware": {
+    "cameras": {
+      "top": {
+        "status": "estimated",
+        "model": "opencv_pinhole",
+        "camera_matrix": [
+          [
+            1101.6771637744612,
+            0.0,
+            624.0061111205425
+          ],
+          [
+            0.0,
+            1103.423198348221,
+            361.0236354515074
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "dist_coeffs": [
+          -0.4554425015402115,
+          0.3557676423815629,
+          -0.001953882305163861,
+          -0.0037359121814987952,
+          -0.17497190557065623
+        ],
+        "dist_coeff_order": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3"
+        ],
+        "fitted_distortion_terms": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3"
+        ],
+        "fixed_zero_terms": [],
+        "image_size": [
+          1280,
+          720
+        ],
+        "rms_px": 0.3149301563610323,
+        "per_view_rms_px": [
+          0.36340078711509705,
+          0.4666931629180908,
+          0.23031732439994812,
+          0.2858774960041046,
+          0.20814096927642822,
+          0.2228313833475113,
+          0.3480243980884552,
+          0.45901668071746826,
+          0.41356009244918823,
+          0.25424692034721375,
+          0.19444333016872406,
+          0.26095542311668396,
+          0.19579313695430756
+        ],
+        "board_normal_span_deg": 43.25380232174544,
+        "views": 13,
+        "board": {
+          "inner_corners": [
+            9,
+            7
+          ],
+          "square_m": 0.02
+        },
+        "validation": "Estimated from this run's photos; reprojection error is not independent accuracy validation.",
+        "camera": "top",
+        "device": "/dev/v4l/by-id/usb-USB_Camera_USB_Camera_20250807114148-video-index0",
+        "calibrated_at_utc": "2026-10-13T00:14:14.779712+00:00",
+        "optical_controls": {
+          "during_capture": {}
+        },
+        "reused_from": "/var/lib/armfarm/stations/armfarm/fresh-starts/715a127f-3a10-41c7-896b-9ad6a5c14131/workspace/calibration/20261012T190844_687968748/attempts/0001"
+      }
+    }
+  }
+}

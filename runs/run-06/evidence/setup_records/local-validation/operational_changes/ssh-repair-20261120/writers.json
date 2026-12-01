@@ -1,0 +1,27 @@
+{
+  "1736834": {
+    "cgroup": "0::/system.slice/armfarm-auth.service\n",
+    "cmdline": "/usr/bin/python3 -m access.app ",
+    "io": "rchar: 397207219210\nwchar: 2078567123\nsyscr: 29633875\nsyscw: 3005226\nread_bytes: 14675968\nwrite_bytes: 3967021056\ncancelled_write_bytes: 417722368\n"
+  },
+  "1975822": {
+    "cgroup": "0::/system.slice/armfarm-pens.service\n",
+    "cmdline": "/opt/armfarm-storage/venv/bin/python -m pens.service ",
+    "io": "rchar: 49983712\nwchar: 15955235\nsyscr: 32867\nsyscw: 4247\nread_bytes: 59981824\nwrite_bytes: 0\ncancelled_write_bytes: 0\n"
+  },
+  "2119653": {
+    "cgroup": "0::/system.slice/armfarm-pen-worker.service\n",
+    "cmdline": "/opt/armfarm-storage/venv/bin/python -m pens.runtime ",
+    "io": "rchar: 280135746\nwchar: 146220283\nsyscr: 139203\nsyscw: 19275\nread_bytes: 98332672\nwrite_bytes: 107819008\ncancelled_write_bytes: 0\n"
+  },
+  "474543": {
+    "cgroup": "0::/system.slice/armfarm-rental-gateway.service\n",
+    "cmdline": "/usr/bin/python3 -B -m rental.gateway --gateway-host 127.0.0.1 ",
+    "io": "rchar: 7792211950\nwchar: 136632308\nsyscr: 3952056\nsyscw: 583726\nread_bytes: 5337088\nwrite_bytes: 0\ncancelled_write_bytes: 0\n"
+  },
+  "armfarm-site-watchdog.service": "# /etc/systemd/system/armfarm-site-watchdog.service\n[Unit]\nDescription=Check ArmFarm public rental page and recover a failed nginx proxy\nAfter=network-online.target\nWants=network-online.target\n\n[Service]\nType=oneshot\nUser=root\nStateDirectory=armfarm-site-watchdog\nStateDirectoryMode=0700\nExecStart=/usr/bin/python3 /opt/armfarm-site-reliability/site_watchdog.py\nTimeoutStartSec=25s\nUMask=0077\nNice=10\nNoNewPrivileges=yes\nPrivateTmp=yes\nProtectHome=yes\nProtectSystem=strict\nReadWritePaths=/run /var/log/nginx\nRestrictAddressFamilies=AF_UNIX AF_INET AF_INET6\n",
+  "armfarm-site-watchdog.timer": "# /etc/systemd/system/armfarm-site-watchdog.timer\n[Unit]\nDescription=Check ArmFarm public rental page every 30 seconds\n\n[Timer]\nOnBootSec=45s\nOnUnitActiveSec=30s\nAccuracySec=1s\nUnit=armfarm-site-watchdog.service\n\n[Install]\nWantedBy=timers.target\n",
+  "armfarm-rental-audit.service": "# /etc/systemd/system/armfarm-rental-audit.service\n[Unit]\nDescription=Read-only rental Pi change observations\n[Service]\nType=oneshot\nUser=armfarm-rental\nGroup=armfarm-rental\nWorkingDirectory=/opt/armfarm-identity\nLoadCredential=identity-config:/etc/armfarm-rental/identity.json\nEnvironment=RENTAL_IDENTITY_CONFIG=/run/credentials/armfarm-rental-audit.service/identity-config\nExecStart=/opt/armfarm-identity/venv/bin/python -B -m rental.identity.pi_observer\nNice=15\nCPUWeight=10\nIOSchedulingClass=idle\nNoNewPrivileges=true\nProtectSystem=strict\nProtectHome=true\nReadWritePaths=/var/lib/armfarm-rental/identity\nUMask=0077\nMemoryMax=128M\nTimeoutStartSec=180\n\n# /etc/systemd/system/armfarm-rental-audit.service.d/rental-state-mount.conf\n[Unit]\nRequiresMountsFor=/var/lib/armfarm-rental\n",
+  "armfarm-rental-audit.timer": "# /etc/systemd/system/armfarm-rental-audit.timer\n[Unit]\nDescription=Observe rental Pi changes every five minutes\n[Timer]\nOnBootSec=3min\nOnUnitInactiveSec=5min\nRandomizedDelaySec=20\nUnit=armfarm-rental-audit.service\n[Install]\nWantedBy=timers.target\n",
+  "mounts": "NAME         SIZE FSTYPE MOUNTPOINTS\nloop0          2G swap   \nsda          1.9G        \n\u2514\u2500sda1       1.9G vfat   \nsdb          1.9G        \n\u2514\u2500sdb1       1.9G ext4   /var/lib/armfarm-rental\nsdc          1.9G        \n\u2514\u2500sdc1       1.9G vfat   \nsdd          1.9G        \n\u2514\u2500sdd1       1.9G vfat   \nmmcblk0     29.8G        \n\u251c\u2500mmcblk0p1  512M vfat   /boot/firmware\n\u2514\u2500mmcblk0p2 29.3G ext4   /\nzram0          2G swap   [SWAP]\n"
+}

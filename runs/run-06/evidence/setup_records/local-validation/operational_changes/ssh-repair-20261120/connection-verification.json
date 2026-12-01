@@ -1,0 +1,52 @@
+[
+  {
+    "route": "tailscale",
+    "seconds": 0.3440000000409782,
+    "code": 0,
+    "out": "2026-11-20T14:06:48-06:00\n",
+    "err": ""
+  },
+  {
+    "route": "lan",
+    "seconds": 0.31299999996554106,
+    "code": 0,
+    "out": "2026-11-20T14:06:49-06:00\n",
+    "err": ""
+  },
+  {
+    "route": "tailscale",
+    "seconds": 0.5150000000139698,
+    "code": 0,
+    "out": "2026-11-20T14:06:49-06:00\n",
+    "err": ""
+  },
+  {
+    "arm": "arm-003",
+    "seconds": 1.797000000020489,
+    "hostname": "arm-003",
+    "paused": true
+  },
+  {
+    "arm": "arm-004",
+    "seconds": 1.7189999999827705,
+    "hostname": "arm-004",
+    "paused": true
+  },
+  {
+    "arm": "arm-008",
+    "seconds": 1.8589999999967404,
+    "hostname": "arm-008",
+    "paused": true
+  },
+  {
+    "arm": "arm-009",
+    "seconds": 1.9369999999762513,
+    "hostname": "arm-009",
+    "paused": true
+  },
+  {
+    "route": "sftp",
+    "seconds": 0.6410000000032596,
+    "code": 0
+  }
+]

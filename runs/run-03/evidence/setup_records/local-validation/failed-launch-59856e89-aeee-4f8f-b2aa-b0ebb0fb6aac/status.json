@@ -1,0 +1,193 @@
+{
+  "run_id": "59856e89-aeee-4f8f-b2aa-b0ebb0fb6aac",
+  "state": "failed",
+  "error": "One or more agents failed; see their recorded errors",
+  "started_at": "2026-11-19 16:47:26.688532-05:00",
+  "deadline": "2026-11-19 20:47:26.688532-05:00",
+  "initial_prompts_verified": true,
+  "initial_turns": [
+    {
+      "agent_id": "12854151-4a8a-4a8d-a2c5-e6fe38445b14",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "turn_id": "df7c6f7e-df77-4e59-a54d-d295023dc43c"
+      }
+    },
+    {
+      "agent_id": "5fe547cf-ab99-4c12-ab0b-bb697563aec1",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "turn_id": "ca8203ef-862a-4a5e-8f74-e0e52a498f55"
+      }
+    },
+    {
+      "agent_id": "90bcaed2-e6c5-4e8c-a331-3eb22cc9a04e",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "turn_id": "991170db-cc6f-4f0e-bfd2-9bd666ddb709"
+      }
+    },
+    {
+      "agent_id": "a0fb5c98-0850-4833-970d-98d06db4b6cd",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+        "turn_id": "d17404dd-23f8-4824-afab-a232371df54e"
+      }
+    }
+  ],
+  "counts": [
+    {
+      "agent_id": "12854151-4a8a-4a8d-a2c5-e6fe38445b14",
+      "type": "agent.state",
+      "n": 2
+    },
+    {
+      "agent_id": "12854151-4a8a-4a8d-a2c5-e6fe38445b14",
+      "type": "arm.ownership",
+      "n": 1
+    },
+    {
+      "agent_id": "12854151-4a8a-4a8d-a2c5-e6fe38445b14",
+      "type": "turn.finished",
+      "n": 1
+    },
+    {
+      "agent_id": "12854151-4a8a-4a8d-a2c5-e6fe38445b14",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": "5fe547cf-ab99-4c12-ab0b-bb697563aec1",
+      "type": "agent.state",
+      "n": 2
+    },
+    {
+      "agent_id": "5fe547cf-ab99-4c12-ab0b-bb697563aec1",
+      "type": "arm.ownership",
+      "n": 1
+    },
+    {
+      "agent_id": "5fe547cf-ab99-4c12-ab0b-bb697563aec1",
+      "type": "turn.finished",
+      "n": 1
+    },
+    {
+      "agent_id": "5fe547cf-ab99-4c12-ab0b-bb697563aec1",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": "90bcaed2-e6c5-4e8c-a331-3eb22cc9a04e",
+      "type": "agent.state",
+      "n": 2
+    },
+    {
+      "agent_id": "90bcaed2-e6c5-4e8c-a331-3eb22cc9a04e",
+      "type": "arm.ownership",
+      "n": 1
+    },
+    {
+      "agent_id": "90bcaed2-e6c5-4e8c-a331-3eb22cc9a04e",
+      "type": "turn.finished",
+      "n": 1
+    },
+    {
+      "agent_id": "90bcaed2-e6c5-4e8c-a331-3eb22cc9a04e",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": "a0fb5c98-0850-4833-970d-98d06db4b6cd",
+      "type": "agent.state",
+      "n": 2
+    },
+    {
+      "agent_id": "a0fb5c98-0850-4833-970d-98d06db4b6cd",
+      "type": "arm.ownership",
+      "n": 1
+    },
+    {
+      "agent_id": "a0fb5c98-0850-4833-970d-98d06db4b6cd",
+      "type": "turn.finished",
+      "n": 1
+    },
+    {
+      "agent_id": "a0fb5c98-0850-4833-970d-98d06db4b6cd",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": null,
+      "type": "arm.ownership",
+      "n": 1
+    },
+    {
+      "agent_id": null,
+      "type": "arm.preflight",
+      "n": 4
+    },
+    {
+      "agent_id": null,
+      "type": "host.sample",
+      "n": 1
+    },
+    {
+      "agent_id": null,
+      "type": "run.finished",
+      "n": 1
+    },
+    {
+      "agent_id": null,
+      "type": "run.started",
+      "n": 1
+    }
+  ],
+  "errors": [],
+  "agent_states": [
+    {
+      "agent_id": "12854151-4a8a-4a8d-a2c5-e6fe38445b14",
+      "type": "agent.state",
+      "data": {
+        "error": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 149, in <module>\n    raise SystemExit(run(args.model,args.effort,args.prompt,args.session))\n                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 83, in run\n    token = access.fetch()\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 55, in fetch\n    with urllib.request.urlopen(request, timeout=12) as response:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 189, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 495, in open\n    response = meth(req, response)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 604, in http_response\n    response = self.parent.error(\n        'http', request, response, code, msg, hdrs)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 533, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 466, in _call_chain\n    result = func(*args)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 613, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n",
+        "state": "failed"
+      }
+    },
+    {
+      "agent_id": "5fe547cf-ab99-4c12-ab0b-bb697563aec1",
+      "type": "agent.state",
+      "data": {
+        "error": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 149, in <module>\n    raise SystemExit(run(args.model,args.effort,args.prompt,args.session))\n                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 83, in run\n    token = access.fetch()\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 55, in fetch\n    with urllib.request.urlopen(request, timeout=12) as response:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 189, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 495, in open\n    response = meth(req, response)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 604, in http_response\n    response = self.parent.error(\n        'http', request, response, code, msg, hdrs)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 533, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 466, in _call_chain\n    result = func(*args)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 613, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n",
+        "state": "failed"
+      }
+    },
+    {
+      "agent_id": "90bcaed2-e6c5-4e8c-a331-3eb22cc9a04e",
+      "type": "agent.state",
+      "data": {
+        "error": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 149, in <module>\n    raise SystemExit(run(args.model,args.effort,args.prompt,args.session))\n                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 83, in run\n    token = access.fetch()\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 55, in fetch\n    with urllib.request.urlopen(request, timeout=12) as response:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 189, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 495, in open\n    response = meth(req, response)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 604, in http_response\n    response = self.parent.error(\n        'http', request, response, code, msg, hdrs)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 533, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 466, in _call_chain\n    result = func(*args)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 613, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n",
+        "state": "failed"
+      }
+    },
+    {
+      "agent_id": "a0fb5c98-0850-4833-970d-98d06db4b6cd",
+      "type": "agent.state",
+      "data": {
+        "error": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 149, in <module>\n    raise SystemExit(run(args.model,args.effort,args.prompt,args.session))\n                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 83, in run\n    token = access.fetch()\n  File \"/opt/armfarm-server/pens/codex_provider.py\", line 55, in fetch\n    with urllib.request.urlopen(request, timeout=12) as response:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 189, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 495, in open\n    response = meth(req, response)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 604, in http_response\n    response = self.parent.error(\n        'http', request, response, code, msg, hdrs)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 533, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 466, in _call_chain\n    result = func(*args)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 613, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n",
+        "state": "failed"
+      }
+    }
+  ],
+  "posts": []
+}

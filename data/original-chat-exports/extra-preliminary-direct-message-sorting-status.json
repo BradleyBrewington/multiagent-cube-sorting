@@ -1,0 +1,774 @@
+{
+  "state": "running",
+  "error": null,
+  "events": [
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "tool": "send_message",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "agent.state",
+      {
+        "tool": "send_message",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "tool": "send_message",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "agent.state",
+      {
+        "tool": "receive_messages",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "tool": "receive_messages",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "agent.state",
+      {
+        "arm": "arm-009",
+        "tool": "arm_analyze",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "agent.state",
+      {
+        "tool": "arm_analyze",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "arm": "arm-003",
+        "tool": "arm_analyze",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "tool": "arm_analyze",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "arm": "arm-003",
+        "tool": "arm_files",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "tool": "arm_files",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "tool": "send_message",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "agent.state",
+      {
+        "tool": "send_message",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "tool": "shared_scene",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "tool": "send_message",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "state": "requesting_model"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "agent.state",
+      {
+        "tool": "send_message",
+        "state": "executing_tool"
+      }
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "agent.state",
+      {
+        "arm": "arm-004",
+        "tool": "arm_analyze",
+        "state": "executing_tool"
+      }
+    ]
+  ],
+  "counts": [
+    [
+      "agent.state",
+      244
+    ],
+    [
+      "arm.preflight",
+      4
+    ],
+    [
+      "host.sample",
+      9
+    ],
+    [
+      "message.delivered",
+      14
+    ],
+    [
+      "message.sent",
+      17
+    ],
+    [
+      "provider.event",
+      117
+    ],
+    [
+      "run.started",
+      1
+    ],
+    [
+      "tool.failed",
+      2
+    ],
+    [
+      "tool.finished",
+      88
+    ],
+    [
+      "tool.started",
+      91
+    ],
+    [
+      "turn.started",
+      4
+    ]
+  ],
+  "tools": [
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "arm_analyze",
+      1
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "arm_files",
+      9
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "arm_observe",
+      3
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "arm_status",
+      1
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "receive_messages",
+      1
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "send_message",
+      4
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "shared_scene",
+      1
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "status",
+      1
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "arm_analyze",
+      1
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "arm_files",
+      9
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "arm_observe",
+      5
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "arm_status",
+      1
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "receive_messages",
+      1
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "send_message",
+      6
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "shared_scene",
+      1
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "status",
+      1
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "arm_files",
+      6
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "arm_observe",
+      5
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "arm_status",
+      1
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "receive_messages",
+      2
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "send_message",
+      3
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "shared_scene",
+      2
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "status",
+      1
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "arm_analyze",
+      2
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "arm_files",
+      7
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "arm_observe",
+      5
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "arm_status",
+      1
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "receive_messages",
+      2
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "send_message",
+      3
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "shared_scene",
+      1
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "status",
+      1
+    ]
+  ],
+  "evidence": [
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "tool.finished",
+      {
+        "name": "arm_status",
+        "result": {
+          "arm": "arm-003",
+          "mode": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "frame": "base_link",
+          "units": {
+            "arm": "degrees",
+            "gripper": "percent"
+          },
+          "joints": {
+            "gripper": 49.75643702157272,
+            "elbow_flex": 80.3076923076923,
+            "wrist_flex": 25.36263736263736,
+            "wrist_roll": -20.0,
+            "shoulder_pan": 12.923076923076923,
+            "shoulder_lift": -92.65934065934066
+          },
+          "limits": {
+            "gripper": [
+              0,
+              100
+            ],
+            "elbow_flex": [
+              -96.65934065934066,
+              96.65934065934066
+            ],
+            "wrist_flex": [
+              -102.54945054945055,
+              102.54945054945055
+            ],
+            "wrist_roll": [
+              -45,
+              12
+            ],
+            "shoulder_pan": [
+              -108.92307692307692,
+              108.92307692307692
+            ],
+            "shoulder_lift": [
+              -104.79120879120879,
+              104.79120879120879
+            ]
+          },
+          "torque": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "time_unix": 1795040206.1067438,
+          "fault_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "motion_commanded": false
+        },
+        "seconds": 4.421241658972576,
+        "operation": "438647b8-c4f3-459e-87c5-0ffc7f6d70e9"
+      }
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "tool.finished",
+      {
+        "name": "arm_status",
+        "result": {
+          "arm": "arm-004",
+          "mode": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "frame": "base_link",
+          "units": {
+            "arm": "degrees",
+            "gripper": "percent"
+          },
+          "joints": {
+            "gripper": 49.62406015037594,
+            "elbow_flex": 80.3956043956044,
+            "wrist_flex": 25.01098901098901,
+            "wrist_roll": 39.42857142857143,
+            "shoulder_pan": 13.142857142857142,
+            "shoulder_lift": -92.87912087912088
+          },
+          "limits": {
+            "gripper": [
+              0,
+              100
+            ],
+            "elbow_flex": [
+              -98.32967032967034,
+              98.32967032967034
+            ],
+            "wrist_flex": [
+              -103.6043956043956,
+              103.6043956043956
+            ],
+            "wrist_roll": [
+              0,
+              80
+            ],
+            "shoulder_pan": [
+              -113.53846153846153,
+              113.53846153846153
+            ],
+            "shoulder_lift": [
+              -117.49450549450549,
+              117.49450549450549
+            ]
+          },
+          "torque": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "time_unix": 1795040206.1449006,
+          "fault_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "motion_commanded": false
+        },
+        "seconds": 4.494038212986197,
+        "operation": "f4ddf2c2-2f77-4002-b5c0-e60b50c132cf"
+      }
+    ],
+    [
+      "208e3a91-540d-44c6-94e8-2314beae3ff6",
+      "tool.finished",
+      {
+        "name": "arm_status",
+        "result": {
+          "arm": "arm-008",
+          "mode": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "frame": "base_link",
+          "units": {
+            "arm": "degrees",
+            "gripper": "percent"
+          },
+          "joints": {
+            "gripper": 49.76494291470786,
+            "elbow_flex": 80.13186813186813,
+            "wrist_flex": 25.23076923076923,
+            "wrist_roll": 0.21978021978021978,
+            "shoulder_pan": 13.142857142857142,
+            "shoulder_lift": -92.83516483516483
+          },
+          "limits": {
+            "gripper": [
+              0,
+              100
+            ],
+            "elbow_flex": [
+              -97.18681318681318,
+              97.18681318681318
+            ],
+            "wrist_flex": [
+              -101.71428571428571,
+              101.71428571428571
+            ],
+            "wrist_roll": [
+              -180.0,
+              180.0
+            ],
+            "shoulder_pan": [
+              -93.58241758241758,
+              93.58241758241758
+            ],
+            "shoulder_lift": [
+              -104.17582417582418,
+              104.17582417582418
+            ]
+          },
+          "torque": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "time_unix": 1795040245.5249534,
+          "fault_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "motion_commanded": false
+        },
+        "seconds": 38.14316922199214,
+        "operation": "eb392dd7-724e-4375-835a-abd71106ae14"
+      }
+    ],
+    [
+      "dd735f70-6521-4952-90ac-b97c8c810ae2",
+      "tool.finished",
+      {
+        "name": "arm_status",
+        "result": {
+          "arm": "arm-009",
+          "mode": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "frame": "base_link",
+          "units": {
+            "arm": "degrees",
+            "gripper": "percent"
+          },
+          "joints": {
+            "gripper": 50.033670033670035,
+            "elbow_flex": 80.3076923076923,
+            "wrist_flex": 25.23076923076923,
+            "wrist_roll": 0.21978021978021978,
+            "shoulder_pan": 13.406593406593407,
+            "shoulder_lift": -92.74725274725274
+          },
+          "limits": {
+            "gripper": [
+              0,
+              100
+            ],
+            "elbow_flex": [
+              -98.24175824175825,
+              98.24175824175825
+            ],
+            "wrist_flex": [
+              -101.53846153846153,
+              101.53846153846153
+            ],
+            "wrist_roll": [
+              -180.0,
+              180.0
+            ],
+            "shoulder_pan": [
+              -91.73626373626374,
+              91.73626373626374
+            ],
+            "shoulder_lift": [
+              -104.17582417582418,
+              104.17582417582418
+            ]
+          },
+          "torque": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "time_unix": 1795040245.562073,
+          "fault_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "motion_commanded": false
+        },
+        "seconds": 38.169345235975925,
+        "operation": "19641dca-0ed9-42c5-8053-c834822f96ff"
+      }
+    ],
+    [
+      "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+      "tool.failed",
+      {
+        "name": "arm_files",
+        "error": "Use a nonnegative character offset and limit of 1\u00e2\u20ac\u201c8000",
+        "denied": false,
+        "seconds": 2.039213465002831,
+        "operation": "3975aff4-75e2-48d9-b468-8b7c37ae293c",
+        "error_type": "RuntimeError"
+      }
+    ],
+    [
+      "002db28a-9961-453e-a411-58d225b80992",
+      "tool.failed",
+      {
+        "name": "arm_files",
+        "error": "Use a nonnegative character offset and limit of 1\u00e2\u20ac\u201c8000",
+        "denied": false,
+        "seconds": 2.0701668200199492,
+        "operation": "2c37acd3-3272-4703-aee8-f8be610c76ca",
+        "error_type": "RuntimeError"
+      }
+    ]
+  ]
+}

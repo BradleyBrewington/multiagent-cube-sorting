@@ -1,0 +1,18 @@
+[
+  {
+    "source_path": "/var/lib/armfarm-server/pens/0eb4265e-e3c7-4975-988a-55c9e924c731/024c8e41-00fd-48b8-b670-adbac1be18cd/mcp.json",
+    "reason": "runtime_capability_token"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/mcp.json",
+    "reason": "runtime_capability_token"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/0eb4265e-e3c7-4975-988a-55c9e924c731/7c050c73-0c98-4e31-9b21-3551f85c48e6/mcp.json",
+    "reason": "runtime_capability_token"
+  },
+  {
+    "source_path": "/var/lib/armfarm-server/pens/0eb4265e-e3c7-4975-988a-55c9e924c731/82fd3547-bfb1-4a4b-a08e-81728d9975fd/mcp.json",
+    "reason": "runtime_capability_token"
+  }
+]

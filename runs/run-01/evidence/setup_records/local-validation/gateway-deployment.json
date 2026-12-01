@@ -1,0 +1,32 @@
+{
+  "files": {
+    "model.py": "1f4e6974aeebc1f7e98a83867635db6dbe8b1b1f721dbd609badcc967f7b1424",
+    "runtime.py": "75bf066ce03d797d506a3cb5285c1afe8d1235d549c04d13a0f22ddb4287c38f",
+    "mcp.py": "f8ac53cf3ce5d2de0773c2d0b2f6166c151e876ed6248470a7f81f5790af15f0",
+    "shared_area.py": "dfab6eae5f459a66b5784a4a29b204c52852c3d3ec58a941b485058e7135e681",
+    "scene.py": "516abf6c64cf9fdf521b25ee786feaca385fdb30dbd5c9fa025548653ef53253",
+    "station.py": "ff7cf1a3cebdbab27fcfe771f449b04f7e7358a5c79a3bd7fb52c4c2fd475532",
+    "static/app.js": "442022a6be32787d5a51739613df16de75978cddaaa2023db7c8eb0d40f3dcc6",
+    "static/index.html": "73dc3eb573f321a035ee425127d7d5f7365136de635bb4e384928416be7d9f7e"
+  },
+  "routes": {
+    "arm-003": {
+      "host": "127.0.0.1",
+      "port": 22003
+    },
+    "arm-004": {
+      "host": "127.0.0.1",
+      "port": 22004
+    },
+    "arm-008": {
+      "host": "127.0.0.1",
+      "port": 22008
+    },
+    "arm-009": {
+      "host": "127.0.0.1",
+      "port": 22009
+    }
+  },
+  "backup": "/var/backups/armfarm-sorting-20261118",
+  "physical_launch_blocked_until_acceptance": true
+}

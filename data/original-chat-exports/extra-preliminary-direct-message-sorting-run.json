@@ -1,0 +1,85 @@
+{
+  "pen_id": "3f1df165-80ec-463e-ac68-607ba1f81c22",
+  "run_id": "7106bd1b-a2ea-41c6-87d4-01ea6ac1ae8b",
+  "config": {
+    "name": "Astra - sort numbered cubes",
+    "task_id": "sort-numbered-cubes",
+    "task_version": 1,
+    "task": "Sort the cubes in number order",
+    "criteria": "Sort the cubes in number order",
+    "prompt_mode": "task_only",
+    "duration_minutes": 120,
+    "access_mode": "context_tools",
+    "communication": true,
+    "database": false,
+    "motion": true,
+    "arms": [
+      "arm-003",
+      "arm-004",
+      "arm-008",
+      "arm-009"
+    ],
+    "agents": [
+      {
+        "id": "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+        "name": "Astra arm-003",
+        "provider": "codex",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "task": "Sort the cubes in number order",
+        "criteria": "Sort the cubes in number order",
+        "loop": "messages",
+        "communication": true,
+        "database": false,
+        "arms": [
+          "arm-003"
+        ]
+      },
+      {
+        "id": "002db28a-9961-453e-a411-58d225b80992",
+        "name": "Astra arm-004",
+        "provider": "codex",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "task": "Sort the cubes in number order",
+        "criteria": "Sort the cubes in number order",
+        "loop": "messages",
+        "communication": true,
+        "database": false,
+        "arms": [
+          "arm-004"
+        ]
+      },
+      {
+        "id": "208e3a91-540d-44c6-94e8-2314beae3ff6",
+        "name": "Astra arm-008",
+        "provider": "codex",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "task": "Sort the cubes in number order",
+        "criteria": "Sort the cubes in number order",
+        "loop": "messages",
+        "communication": true,
+        "database": false,
+        "arms": [
+          "arm-008"
+        ]
+      },
+      {
+        "id": "dd735f70-6521-4952-90ac-b97c8c810ae2",
+        "name": "Astra arm-009",
+        "provider": "codex",
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "task": "Sort the cubes in number order",
+        "criteria": "Sort the cubes in number order",
+        "loop": "messages",
+        "communication": true,
+        "database": false,
+        "arms": [
+          "arm-009"
+        ]
+      }
+    ]
+  }
+}

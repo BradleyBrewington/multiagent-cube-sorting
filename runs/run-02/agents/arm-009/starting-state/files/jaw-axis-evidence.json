@@ -1,0 +1,66 @@
+{
+  "vector_tool_m": [
+    -0.008288038713347512,
+    -0.08332517164404261,
+    -0.023214503806378295
+  ],
+  "residual_pixels": [
+    4.093072779332886,
+    -7.772463973262745,
+    0.7616027986978224,
+    7.320410048018346
+  ],
+  "samples": [
+    {
+      "name": "jaw-open0",
+      "joints": {
+        "shoulder_pan": 20.791208791208792,
+        "shoulder_lift": -53.362637362637365,
+        "elbow_flex": 55.78021978021978,
+        "wrist_flex": 27.956043956043956,
+        "wrist_roll": -0.13186813186813187,
+        "gripper": 49.696969696969695
+      },
+      "uv": [
+        426,
+        259
+      ]
+    },
+    {
+      "name": "jaw-open90",
+      "joints": {
+        "shoulder_pan": 20.791208791208792,
+        "shoulder_lift": -53.362637362637365,
+        "elbow_flex": 55.78021978021978,
+        "wrist_flex": 27.956043956043956,
+        "wrist_roll": 89.71428571428571,
+        "gripper": 49.696969696969695
+      },
+      "uv": [
+        533,
+        321
+      ]
+    }
+  ],
+  "held_out": {
+    "name": "jaw-open45",
+    "joints": {
+      "shoulder_pan": 20.791208791208792,
+      "shoulder_lift": -53.362637362637365,
+      "elbow_flex": 55.78021978021978,
+      "wrist_flex": 27.956043956043956,
+      "wrist_roll": 44.879120879120876,
+      "gripper": 49.696969696969695
+    },
+    "observed_uv": [
+      430,
+      284
+    ],
+    "predicted_uv": [
+      432.38883550576276,
+      286.0339914593815
+    ],
+    "pixel_error": 3.1374601719272537
+  },
+  "limitations": "Manual fingertip labels, nominal joint kinematics, hinged jaw; not calibrated aperture width or force."
+}

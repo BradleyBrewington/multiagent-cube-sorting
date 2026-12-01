@@ -1,0 +1,81 @@
+{
+  "moving_tip_relative_to_fixed_m": [
+    -0.0027690958443942243,
+    -0.07952663619068606,
+    -0.02673688679655009
+  ],
+  "pixel_residuals": [
+    1.4810222836215416,
+    1.5574534397044317,
+    1.242037194446425,
+    -1.7038702795759946
+  ],
+  "heldout": {
+    "wrist_roll_deg": 44.7032967032967,
+    "observed_uv": [
+      935,
+      608
+    ],
+    "predicted_uv": [
+      939.0340043632393,
+      608.285697806451
+    ],
+    "pixel_error": 4.044108608735032
+  },
+  "method": "Empty moving-fingertip two-view reprojection fit at wrist rolls 0 and 90 degrees; third pose held out.",
+  "gripper_percent": 50,
+  "aperture_axis_tool": [
+    0,
+    -1,
+    0
+  ],
+  "target_object_observations_used": false,
+  "observations": [
+    {
+      "joints": {
+        "shoulder_pan": -23.428571428571427,
+        "shoulder_lift": 10.989010989010989,
+        "elbow_flex": -1.4505494505494505,
+        "wrist_flex": 41.05494505494506,
+        "wrist_roll": 89.97802197802197,
+        "gripper": 49.69778374748153
+      },
+      "moving_tip_pixel_uv": [
+        1068,
+        583
+      ],
+      "heldout": false
+    },
+    {
+      "joints": {
+        "shoulder_pan": -23.428571428571427,
+        "shoulder_lift": 11.516483516483516,
+        "elbow_flex": -1.3626373626373627,
+        "wrist_flex": 41.05494505494506,
+        "wrist_roll": -0.3076923076923077,
+        "gripper": 49.69778374748153
+      },
+      "moving_tip_pixel_uv": [
+        841,
+        557
+      ],
+      "heldout": false
+    },
+    {
+      "joints": {
+        "shoulder_pan": -23.428571428571427,
+        "shoulder_lift": 11.428571428571429,
+        "elbow_flex": -1.3626373626373627,
+        "wrist_flex": 41.05494505494506,
+        "wrist_roll": 44.7032967032967,
+        "gripper": 49.69778374748153
+      },
+      "moving_tip_pixel_uv": [
+        935,
+        608
+      ],
+      "heldout": true
+    }
+  ],
+  "geometry_sha256": "fff554e2af158dc25ba24a066219e546c960808fb639279b3929af94af0cf971"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "e03e6aec-4e4a-4931-9152-f6f1bd10c730",
+  "started_at_utc": "2026-11-20T01:15:41.598908+00:00",
+  "deadline_unix": 1795153541.5989752,
+  "duration_limit_seconds": 16200,
+  "interval_seconds": 2,
+  "output_fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "source": "http://127.0.0.1:8098/frame.jpg",
+  "state": "recording",
+  "frames": 2,
+  "last_frame_at_utc": "2026-11-20T01:15:43.603088+00:00"
+}

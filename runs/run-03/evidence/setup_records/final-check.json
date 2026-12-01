@@ -1,0 +1,535 @@
+{
+  "checked_at_unix": 1795124767.4707844,
+  "arms": {
+    "arm-003": {
+      "errors": {
+        "admission": null,
+        "parking": null
+      },
+      "physical_readiness": {
+        "schema_version": 1,
+        "physical_validated": true,
+        "accepted_at": 1795036331.8327916,
+        "parking_joints_deg": {
+          "shoulder_pan": 13.05,
+          "shoulder_lift": -92.66,
+          "elbow_flex": 80,
+          "wrist_flex": 25.23,
+          "wrist_roll": -20
+        },
+        "parking_gripper_percent": 50,
+        "shared_area": "sorting-table",
+        "acceptance_scope": "Empty movement, current cameras, precise parking, installed kinematics and one-at-a-time visual control. Not arbitrary trajectory or contact-table certification.",
+        "input_hashes": {
+          "/var/lib/armfarm/stations/armfarm/settings.json": "836f69c980665fb390e80904022088213fbf8ba89bd966337b5c72618280439d",
+          "/opt/armfarm/reset-baseline/manifest.json": "8e66f3a4ea328552b166691c8137f6e1b6a7506539314a24b9424e773d980c7b",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/robot_geometry.json": "37d352c5b34beb212ae40c18b2be9eb13f7eef1d26224bb103b8fa5966e5e925",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_geometry.json": "37d352c5b34beb212ae40c18b2be9eb13f7eef1d26224bb103b8fa5966e5e925",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/capabilities.json": "fe870343e0d275c6fb32acd9a685efaa12162dd1bdf28cbe596687e677fd9c83",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/sorting-acceptance-evidence.json": "a67a5c093e95c73c831c212a3099dd2a2d2c69e9714723a145c797650928de5e",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_resources.py": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/config/motors/arm-003.json": "376f936e68985493cbc0a655639598e75186580cf9d19f35b3e0637ad03e5e87",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/home_pose.json": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+          "/opt/armfarm/pens/station.py": "a245aca8923d44788ab8c368cc507024ac3ca23f4e77fcaa09d39c85f204500d"
+        },
+        "interface_update": {
+          "date": "2026-11-19",
+          "change": "Tool documentation and motion response format",
+          "motor_limits_changed": false,
+          "physical_calibration_changed": false,
+          "validation": "Hardware-free controller regression and position response contract tests; previous physical acceptance retained"
+        }
+      },
+      "status": {
+        "arm": "arm-003",
+        "time_unix": 1795124764.5740888,
+        "joints": {
+          "shoulder_pan": 13.098901098901099,
+          "shoulder_lift": -93.0989010989011,
+          "elbow_flex": 80.3076923076923,
+          "wrist_flex": 25.274725274725274,
+          "wrist_roll": -20.0,
+          "gripper": 49.75643702157272
+        },
+        "limits": {
+          "shoulder_pan": [
+            -108.92307692307692,
+            108.92307692307692
+          ],
+          "shoulder_lift": [
+            -104.79120879120879,
+            104.79120879120879
+          ],
+          "elbow_flex": [
+            -96.65934065934066,
+            96.65934065934066
+          ],
+          "wrist_flex": [
+            -102.54945054945055,
+            102.54945054945055
+          ],
+          "wrist_roll": [
+            -45,
+            12
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 2776315,
+          "t_wall": 1795124765.8370268,
+          "t_mono": 102022.107360366,
+          "w": 1280,
+          "h": 720,
+          "fps": 27.2,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 3008748,
+          "t_wall": 1795124767.2650003,
+          "t_mono": 102023.535333985,
+          "w": 1280,
+          "h": 720,
+          "fps": 29.5,
+          "raw": true
+        }
+      }
+    },
+    "arm-004": {
+      "errors": {
+        "admission": null,
+        "parking": null
+      },
+      "physical_readiness": {
+        "schema_version": 1,
+        "physical_validated": true,
+        "accepted_at": 1795036334.3937395,
+        "parking_joints_deg": {
+          "shoulder_pan": 13.05,
+          "shoulder_lift": -92.66,
+          "elbow_flex": 80,
+          "wrist_flex": 25.23,
+          "wrist_roll": 39.43
+        },
+        "parking_gripper_percent": 50,
+        "shared_area": "sorting-table",
+        "acceptance_scope": "Empty movement, current cameras, precise parking, installed kinematics and one-at-a-time visual control. Not arbitrary trajectory or contact-table certification.",
+        "input_hashes": {
+          "/var/lib/armfarm/stations/armfarm/settings.json": "6f988d6f86fbb5e1f31541b7626ab196088f1d6a651576c7a837b25317042543",
+          "/opt/armfarm/reset-baseline/manifest.json": "b08279d4abdf608e75958d2e18a66541c0e304c11bba52b5ca7070dbfe9475aa",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/robot_geometry.json": "582b88cd167d0fb8863bc39b25629c56cbcaaefb2bec6931992cbbc2bef86e3e",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_geometry.json": "582b88cd167d0fb8863bc39b25629c56cbcaaefb2bec6931992cbbc2bef86e3e",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/capabilities.json": "0da071c95eb93aca419cf1670dbe2cfc9c423501a6af9316ccce4ede7a6bbbfa",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/sorting-acceptance-evidence.json": "4bf1749178c89116fc7f6e9b8c01a6b16e38cc342fd70bc208da8306a34cffdc",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_resources.py": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/config/motors/arm-004.json": "0f429a8621f67eba43caf1cd62c9ce003777df41bda2b3e4741fb20990ca1edd",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/home_pose.json": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+          "/opt/armfarm/pens/station.py": "a245aca8923d44788ab8c368cc507024ac3ca23f4e77fcaa09d39c85f204500d"
+        },
+        "interface_update": {
+          "date": "2026-11-19",
+          "change": "Tool documentation and motion response format",
+          "motor_limits_changed": false,
+          "physical_calibration_changed": false,
+          "validation": "Hardware-free controller regression and position response contract tests; previous physical acceptance retained"
+        }
+      },
+      "status": {
+        "arm": "arm-004",
+        "time_unix": 1795124764.6783915,
+        "joints": {
+          "shoulder_pan": 13.142857142857142,
+          "shoulder_lift": -92.87912087912088,
+          "elbow_flex": 80.13186813186813,
+          "wrist_flex": 25.186813186813186,
+          "wrist_roll": 39.51648351648352,
+          "gripper": 49.62406015037594
+        },
+        "limits": {
+          "shoulder_pan": [
+            -113.53846153846153,
+            113.53846153846153
+          ],
+          "shoulder_lift": [
+            -117.49450549450549,
+            117.49450549450549
+          ],
+          "elbow_flex": [
+            -98.32967032967034,
+            98.32967032967034
+          ],
+          "wrist_flex": [
+            -103.6043956043956,
+            103.6043956043956
+          ],
+          "wrist_roll": [
+            0,
+            80
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 13205153,
+          "t_wall": 1795124765.954763,
+          "t_mono": 485147.76174175,
+          "w": 1280,
+          "h": 720,
+          "fps": 27.2,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 14310599,
+          "t_wall": 1795124767.3283584,
+          "t_mono": 485149.135337465,
+          "w": 1280,
+          "h": 720,
+          "fps": 29.5,
+          "raw": true
+        }
+      }
+    },
+    "arm-008": {
+      "errors": {
+        "admission": null,
+        "parking": null
+      },
+      "physical_readiness": {
+        "schema_version": 1,
+        "physical_validated": true,
+        "accepted_at": 1795036337.7096875,
+        "parking_joints_deg": {
+          "shoulder_pan": 13.05,
+          "shoulder_lift": -92.66,
+          "elbow_flex": 80,
+          "wrist_flex": 25.23,
+          "wrist_roll": 0.22
+        },
+        "parking_gripper_percent": 50,
+        "shared_area": "sorting-table",
+        "acceptance_scope": "Empty movement, current cameras, precise parking, installed kinematics and one-at-a-time visual control. Not arbitrary trajectory or contact-table certification.",
+        "input_hashes": {
+          "/var/lib/armfarm/stations/armfarm/settings.json": "cb19c48239ef641bdee074cb17a49b0a8f53e56fe0c645ae5abc26c1cea4b3f8",
+          "/opt/armfarm/reset-baseline/manifest.json": "69ff8875ddb6a342f71807912bde4812e29698981b9eae96627dbbe21fca0360",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/robot_geometry.json": "29d7abd02aab78afe0238a4a5e40606c1b77f0b0faa02ffc2779eaf3809819dd",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_geometry.json": "29d7abd02aab78afe0238a4a5e40606c1b77f0b0faa02ffc2779eaf3809819dd",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/capabilities.json": "01cfa27781d0bfcb1092b147d55254d88a940f366d46bbd6c97723c223da9419",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/sorting-acceptance-evidence.json": "6deb112289843fbbf49d531c00519deba17fbf46dcf029b8deb940e153f7e5c5",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_resources.py": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/config/motors/arm-008.json": "007c202629e617d1a6f94864c4403175f5ff67f0c2ce457e8dada6eed1019277",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/home_pose.json": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+          "/opt/armfarm/pens/station.py": "a245aca8923d44788ab8c368cc507024ac3ca23f4e77fcaa09d39c85f204500d"
+        },
+        "interface_update": {
+          "date": "2026-11-19",
+          "change": "Tool documentation and motion response format",
+          "motor_limits_changed": false,
+          "physical_calibration_changed": false,
+          "validation": "Hardware-free controller regression and position response contract tests; previous physical acceptance retained"
+        }
+      },
+      "status": {
+        "arm": "arm-008",
+        "time_unix": 1795124764.7069159,
+        "joints": {
+          "shoulder_pan": 12.87912087912088,
+          "shoulder_lift": -92.74725274725274,
+          "elbow_flex": 80.3076923076923,
+          "wrist_flex": 25.494505494505493,
+          "wrist_roll": 0.13186813186813187,
+          "gripper": 49.76494291470786
+        },
+        "limits": {
+          "shoulder_pan": [
+            -93.58241758241758,
+            93.58241758241758
+          ],
+          "shoulder_lift": [
+            -104.17582417582418,
+            104.17582417582418
+          ],
+          "elbow_flex": [
+            -97.18681318681318,
+            97.18681318681318
+          ],
+          "wrist_flex": [
+            -101.71428571428571,
+            101.71428571428571
+          ],
+          "wrist_roll": [
+            -180.0,
+            180.0
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 3023238,
+          "t_wall": 1795124765.9624302,
+          "t_mono": 102104.25135945,
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 3025982,
+          "t_wall": 1795124767.2657478,
+          "t_mono": 102105.554676878,
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "raw": true
+        }
+      }
+    },
+    "arm-009": {
+      "errors": {
+        "admission": null,
+        "parking": null
+      },
+      "physical_readiness": {
+        "schema_version": 1,
+        "physical_validated": true,
+        "accepted_at": 1795036340.3473277,
+        "parking_joints_deg": {
+          "shoulder_pan": 13.05,
+          "shoulder_lift": -92.66,
+          "elbow_flex": 80,
+          "wrist_flex": 25.23,
+          "wrist_roll": 0.22
+        },
+        "parking_gripper_percent": 50,
+        "shared_area": "sorting-table",
+        "acceptance_scope": "Empty movement, current cameras, precise parking, installed kinematics and one-at-a-time visual control. Not arbitrary trajectory or contact-table certification.",
+        "input_hashes": {
+          "/var/lib/armfarm/stations/armfarm/settings.json": "5c0de2b3415313ec860593ae7bf9ae8901d69a57fbc6680ba704979237c931e9",
+          "/opt/armfarm/reset-baseline/manifest.json": "1563ab3efbb0228d052c8b00e9c4080e9da9aae11c52e566abcdae3eae2f5617",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/robot_geometry.json": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_geometry.json": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/capabilities.json": "ae129c71b6c1f01ce513d1d574e0e1b680f6fc4d33067a3d5822c05ca26869b4",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/sorting-acceptance-evidence.json": "c9842ebcb7ee5783b561f422b547565833d5f9faec69e0cfd62a701e3bf7e7c5",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_resources.py": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/config/motors/arm-009.json": "5b1cd40fb963bbc4b7e3a2e0eb620016481451fac37231a6db143112da6151ce",
+          "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/home_pose.json": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+          "/opt/armfarm/pens/station.py": "a245aca8923d44788ab8c368cc507024ac3ca23f4e77fcaa09d39c85f204500d"
+        },
+        "interface_update": {
+          "date": "2026-11-19",
+          "change": "Tool documentation and motion response format",
+          "motor_limits_changed": false,
+          "physical_calibration_changed": false,
+          "validation": "Hardware-free controller regression and position response contract tests; previous physical acceptance retained"
+        }
+      },
+      "status": {
+        "arm": "arm-009",
+        "time_unix": 1795124764.595038,
+        "joints": {
+          "shoulder_pan": 12.967032967032967,
+          "shoulder_lift": -92.48351648351648,
+          "elbow_flex": 80.48351648351648,
+          "wrist_flex": 25.494505494505493,
+          "wrist_roll": 0.3076923076923077,
+          "gripper": 49.696969696969695
+        },
+        "limits": {
+          "shoulder_pan": [
+            -91.73626373626374,
+            91.73626373626374
+          ],
+          "shoulder_lift": [
+            -104.17582417582418,
+            104.17582417582418
+          ],
+          "elbow_flex": [
+            -98.24175824175825,
+            98.24175824175825
+          ],
+          "wrist_flex": [
+            -101.53846153846153,
+            101.53846153846153
+          ],
+          "wrist_roll": [
+            -180.0,
+            180.0
+          ],
+          "gripper": [
+            0,
+            100
+          ]
+        },
+        "fault_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mode": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": {
+          "arm": "degrees",
+          "gripper": "percent"
+        },
+        "frame": "base_link",
+        "motion_commanded": false
+      },
+      "cameras": {
+        "top": {
+          "cam": "top",
+          "seq": 13205824,
+          "t_wall": 1795124765.8521621,
+          "t_mono": 485147.164035443,
+          "w": 1280,
+          "h": 720,
+          "fps": 27.2,
+          "raw": true
+        },
+        "wrist": {
+          "cam": "wrist",
+          "seq": 14565720,
+          "t_wall": 1795124767.200074,
+          "t_mono": 485148.511947242,
+          "w": 1280,
+          "h": 720,
+          "fps": 30.0,
+          "raw": true
+        }
+      }
+    }
+  },
+  "shared_area": {
+    "owner": null,
+    "released_at": 1795117719.6643345,
+    "previous_owner": {
+      "run": "6f0725c6-61ed-43bd-8559-c5729cc4b1a5",
+      "agent": "69766cc1-1d1d-4d64-b7df-1c34aa6de822",
+      "arm": "arm-004"
+    },
+    "area": "sorting-table"
+  }
+}

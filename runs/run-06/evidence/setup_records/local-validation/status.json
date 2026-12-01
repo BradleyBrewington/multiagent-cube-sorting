@@ -1,0 +1,205 @@
+{
+  "run_id": "d7e42c7c-010e-4d66-bf09-8564f8017b28",
+  "state": "running",
+  "error": null,
+  "started_at": "2026-11-20 12:38:11.605466-05:00",
+  "deadline": "2026-11-20 16:38:11.605466-05:00",
+  "initial_prompts_verified": true,
+  "initial_turns": [
+    {
+      "agent_id": "0387a505-5168-48c5-8d6d-ba827af85404",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+        "turn_id": "e587100e-66b5-4e3f-8a21-86045dd4f7a4"
+      }
+    },
+    {
+      "agent_id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+        "turn_id": "6b010106-687a-48f8-89a9-f5377299be94"
+      }
+    },
+    {
+      "agent_id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+        "turn_id": "9927378a-e5f0-43be-b67c-f62c9f219917"
+      }
+    },
+    {
+      "agent_id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+      "data": {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "number": 1,
+        "prompt": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+        "turn_id": "5d8955e3-87f0-4a8b-89bd-64ca6b31fded"
+      }
+    }
+  ],
+  "counts": [
+    {
+      "agent_id": "0387a505-5168-48c5-8d6d-ba827af85404",
+      "type": "agent.state",
+      "n": 11
+    },
+    {
+      "agent_id": "0387a505-5168-48c5-8d6d-ba827af85404",
+      "type": "provider.event",
+      "n": 5
+    },
+    {
+      "agent_id": "0387a505-5168-48c5-8d6d-ba827af85404",
+      "type": "tool.finished",
+      "n": 3
+    },
+    {
+      "agent_id": "0387a505-5168-48c5-8d6d-ba827af85404",
+      "type": "tool.started",
+      "n": 4
+    },
+    {
+      "agent_id": "0387a505-5168-48c5-8d6d-ba827af85404",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+      "type": "agent.state",
+      "n": 8
+    },
+    {
+      "agent_id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+      "type": "provider.event",
+      "n": 6
+    },
+    {
+      "agent_id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+      "type": "tool.finished",
+      "n": 2
+    },
+    {
+      "agent_id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+      "type": "tool.started",
+      "n": 3
+    },
+    {
+      "agent_id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+      "type": "agent.state",
+      "n": 11
+    },
+    {
+      "agent_id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+      "type": "provider.event",
+      "n": 5
+    },
+    {
+      "agent_id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+      "type": "tool.finished",
+      "n": 3
+    },
+    {
+      "agent_id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+      "type": "tool.started",
+      "n": 4
+    },
+    {
+      "agent_id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+      "type": "agent.state",
+      "n": 11
+    },
+    {
+      "agent_id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+      "type": "provider.event",
+      "n": 6
+    },
+    {
+      "agent_id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+      "type": "tool.finished",
+      "n": 4
+    },
+    {
+      "agent_id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+      "type": "tool.started",
+      "n": 4
+    },
+    {
+      "agent_id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+      "type": "turn.started",
+      "n": 1
+    },
+    {
+      "agent_id": null,
+      "type": "arm.preflight",
+      "n": 4
+    },
+    {
+      "agent_id": null,
+      "type": "host.sample",
+      "n": 2
+    },
+    {
+      "agent_id": null,
+      "type": "run.started",
+      "n": 1
+    }
+  ],
+  "errors": [],
+  "agent_states": [
+    {
+      "agent_id": "0387a505-5168-48c5-8d6d-ba827af85404",
+      "type": "agent.state",
+      "data": {
+        "arm": "arm-009",
+        "tool": "arm_observe",
+        "state": "executing_tool"
+      }
+    },
+    {
+      "agent_id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+      "type": "agent.state",
+      "data": {
+        "arm": "arm-008",
+        "tool": "arm_observe",
+        "state": "executing_tool"
+      }
+    },
+    {
+      "agent_id": "5c2040b8-b3f4-4b83-a6c1-8b66901b9778",
+      "type": "agent.state",
+      "data": {
+        "arm": "arm-004",
+        "tool": "arm_observe",
+        "state": "executing_tool"
+      }
+    },
+    {
+      "agent_id": "bc0fc76e-c35b-4f03-941c-f5eeb3f050d5",
+      "type": "agent.state",
+      "data": {
+        "state": "requesting_model"
+      }
+    }
+  ],
+  "posts": []
+}

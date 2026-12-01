@@ -1,0 +1,22 @@
+{
+  "arm-003": {
+    "previous_guard": null,
+    "ended_sessions": []
+  },
+  "arm-004": {
+    "previous_guard": null,
+    "ended_sessions": [
+      "87385b33fbc2eb9cf6a19118127c7911"
+    ]
+  },
+  "arm-008": {
+    "previous_guard": "operator-hold-20261105:shoulder-pan-overcurrent",
+    "ended_sessions": []
+  },
+  "arm-009": {
+    "previous_guard": null,
+    "ended_sessions": [
+      "346387f0edead4e399a8dfd5f6c1daa2"
+    ]
+  }
+}

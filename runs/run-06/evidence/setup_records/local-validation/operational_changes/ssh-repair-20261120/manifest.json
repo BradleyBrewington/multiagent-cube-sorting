@@ -1,0 +1,46 @@
+{
+  "at_utc": "2026-11-20T20:07:24.122392+00:00",
+  "run_id": "d7e42c7c-010e-4d66-bf09-8564f8017b28",
+  "files": [
+    {
+      "path": "C:\\dev\\ArmFarm_init\\pens\\live_read_cache.py",
+      "sha256": "7493abda663565611353cd325d58785bcede80b3fa1c17c453e7aa68994dbbce"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\pens\\live_bridge.py",
+      "sha256": "bcafe649bd1e8176afc319357658efeaa08b500d309a5175c917c799db25cd72"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\pens\\live_view.py",
+      "sha256": "156ae15847c98b2d75f3478c005b6f08cbebcce77b3e96a5f4c38a1551c66a06"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\pens\\service.py",
+      "sha256": "bfd17082dff8f8779e0227c06f5d9bdbd1cfceeb859a780d0118aa98c7919864"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\pens\\static\\app.js",
+      "sha256": "d6410108ea338437fd955ebd405f44984bca86ed11876e81bb4d9265cdcdc621"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\pens\\test_live_read_cache.py",
+      "sha256": "881aabece41fe9103ee4e9976ffe4c2c5baa2988575e78377fa26dc076b18aa9"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\validation\\soccer-timelapse-20261119\\remote.py",
+      "sha256": "737442d04631e1d80aac4160e12ea560631acb3374b08d374e5ae17d1ccc3b02"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\.armfarm\\remote-inspect-ssh.conf",
+      "sha256": "78623fa504412f36d7e65b8b34574e55ca5c4125979004a48eed41dacc9dcbb2"
+    },
+    {
+      "path": "C:\\dev\\ArmFarm_init\\validation\\availability-20261105\\ssh.conf",
+      "sha256": "918399c9c1c0b64ca353615abafad28218e8fce47828faa68e1a63fac61e432a"
+    }
+  ],
+  "remote_backup": "/var/backups/armfarm-ssh-repair-20261120",
+  "worker_restarted": false,
+  "ssh_restarted": false,
+  "dashboard_service_restarted": true
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "run": 1,
+    "run_id": "67267e7b-8de7-49ee-b66e-2df28ec0558c",
+    "groupchat_messages": 120,
+    "events": 7398,
+    "agent_event_counts": {
+      "arm-003": 690,
+      "arm-004": 2098,
+      "arm-009": 2398,
+      "arm-008": 1357
+    },
+    "saved_reasoning_counts": {
+      "arm-003": 37,
+      "arm-004": 95,
+      "arm-009": 110,
+      "arm-008": 73
+    },
+    "starting_state_recovery": {
+      "arm-003": {
+        "matched": 7,
+        "missing": 3,
+        "launch_inventory": false
+      },
+      "arm-004": {
+        "matched": 7,
+        "missing": 3,
+        "launch_inventory": false
+      },
+      "arm-009": {
+        "matched": 7,
+        "missing": 3,
+        "launch_inventory": false
+      },
+      "arm-008": {
+        "matched": 7,
+        "missing": 3,
+        "launch_inventory": false
+      }
+    }
+  },
+  {
+    "run": 2,
+    "run_id": "6f0725c6-61ed-43bd-8559-c5729cc4b1a5",
+    "groupchat_messages": 198,
+    "events": 11204,
+    "agent_event_counts": {
+      "arm-003": 1914,
+      "arm-004": 2902,
+      "arm-009": 3012,
+      "arm-008": 2656
+    },
+    "saved_reasoning_counts": {
+      "arm-003": 91,
+      "arm-004": 148,
+      "arm-009": 139,
+      "arm-008": 144
+    },
+    "starting_state_recovery": {
+      "arm-003": {
+        "matched": 56,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-004": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-009": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-008": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      }
+    }
+  },
+  {
+    "run": 3,
+    "run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+    "groupchat_messages": 156,
+    "events": 7169,
+    "agent_event_counts": {
+      "arm-003": 1154,
+      "arm-004": 2111,
+      "arm-009": 1805,
+      "arm-008": 1514
+    },
+    "saved_reasoning_counts": {
+      "arm-003": 52,
+      "arm-004": 118,
+      "arm-009": 97,
+      "arm-008": 67
+    },
+    "starting_state_recovery": {
+      "arm-003": {
+        "matched": 56,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-004": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-009": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-008": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      }
+    }
+  },
+  {
+    "run": 4,
+    "run_id": "e03e6aec-4e4a-4931-9152-f6f1bd10c730",
+    "groupchat_messages": 125,
+    "events": 7181,
+    "agent_event_counts": {
+      "arm-003": 1276,
+      "arm-004": 1819,
+      "arm-009": 2070,
+      "arm-008": 1277
+    },
+    "saved_reasoning_counts": {
+      "arm-003": 79,
+      "arm-004": 83,
+      "arm-009": 116,
+      "arm-008": 79
+    },
+    "starting_state_recovery": {
+      "arm-003": {
+        "matched": 56,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-004": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-009": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-008": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      }
+    }
+  },
+  {
+    "run": 5,
+    "run_id": "8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+    "groupchat_messages": 33,
+    "events": 2451,
+    "agent_event_counts": {
+      "arm-003": 554,
+      "arm-004": 510,
+      "arm-009": 532,
+      "arm-008": 592
+    },
+    "saved_reasoning_counts": {
+      "arm-003": 24,
+      "arm-004": 22,
+      "arm-009": 12,
+      "arm-008": 23
+    },
+    "starting_state_recovery": {
+      "arm-003": {
+        "matched": 56,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-004": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-009": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-008": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      }
+    }
+  },
+  {
+    "run": 6,
+    "run_id": "d7e42c7c-010e-4d66-bf09-8564f8017b28",
+    "groupchat_messages": 203,
+    "events": 11174,
+    "agent_event_counts": {
+      "arm-003": 1793,
+      "arm-004": 3035,
+      "arm-009": 2691,
+      "arm-008": 2890
+    },
+    "saved_reasoning_counts": {
+      "arm-003": 106,
+      "arm-004": 171,
+      "arm-009": 164,
+      "arm-008": 167
+    },
+    "starting_state_recovery": {
+      "arm-003": {
+        "matched": 56,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-004": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-009": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      },
+      "arm-008": {
+        "matched": 55,
+        "missing": 0,
+        "launch_inventory": true
+      }
+    }
+  }
+]

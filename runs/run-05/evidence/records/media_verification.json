@@ -1,0 +1,39 @@
+{
+  "recording": {
+    "name": "8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+    "started_at_utc": "2026-11-20T16:26:29.987720+00:00",
+    "deadline_unix": 1795208189.9877973,
+    "duration_limit_seconds": 16200,
+    "interval_seconds": 2,
+    "output_fps": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "source": "http://127.0.0.1:8098/frame.jpg",
+    "state": "completed",
+    "frames": 1937,
+    "last_frame_at_utc": "2026-11-20T17:31:01.991976+00:00",
+    "capture_finished_at_utc": "2026-11-20T17:31:03.989524+00:00",
+    "stopped_by_signal": true,
+    "video_bytes": 113450451,
+    "finished_at_utc": "2026-11-20T17:35:47.849193+00:00"
+  },
+  "source_jpeg_hashes_verified": 1937,
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "64.566667",
+        "nb_read_frames": "1937"
+      }
+    ]
+  },
+  "full_video_decode_exit_code": 0,
+  "full_video_decode_errors": ""
+}

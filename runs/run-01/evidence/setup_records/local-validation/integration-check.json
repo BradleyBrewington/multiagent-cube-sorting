@@ -1,0 +1,242 @@
+{
+  "arm-003": {
+    "observation_error": null,
+    "physical_error": "Sorting setup: Awaiting clear workspace, parking and geometry acceptance",
+    "tests": {
+      "robot": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/c16a8804-0fca-5eb7-8bb4-81904b10bbd8\", \"tests\": {\"position_and_axis_ik\": {\"ok\": true, \"result\": {\"position_error_m\": 1.211102583528068e-14, \"axis_error_deg\": 1.4787793334710982e-06, \"usable_kinematically\": true, \"motion_commanded\": false, \"collision_checked\": false}, \"seconds\": 0.44658136099997137}, \"geometry_and_planning_capabilities\": {\"ok\": true, \"result\": {\"geometry\": {\"camera_intrinsics\": true, \"pixel_projection\": \"camera_extrinsics\", \"tool_point\": \"profile_offset\", \"aperture_axis\": false, \"surface_reference\": true, \"operating_limits\": true}, \"planning\": {\"configured\": false, \"reason\": \"station_collision_configuration_missing\"}, \"aperture_midpoint\": {\"available\": false, \"reason\": \"missing_opening_dependent_midpoint_calibration\", \"offset_from_reference_tool_m\": null, \"motion_commanded\": false}, \"operating_limits\": {\"wrist_roll\": [-45, 12]}}, \"seconds\": 0.005074583999885363}, \"pixel_projection\": {\"ok\": true, \"result\": {\"xyz_m\": [0.2623636018368462, 0.018582778866618722, 0.0], \"frame\": \"base_link\", \"plane_z_m\": 0, \"pixel_noise_covariance_m2\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"absolute_position_uncertainty_m\": null, \"height_is_caller_supplied\": true, \"uncertainty_excludes\": [\"camera_calibration\", \"plane_height\", \"tool_reference\", \"joint_kinematics\"], \"motion_commanded\": false}, \"seconds\": 0.018179529000008188}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "ik": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/c16a8804-0fca-5eb7-8bb4-81904b10bbd8\", \"tests\": {\"placo_ik_fk_roundtrip\": {\"ok\": true, \"result\": {\"target_m\": {\"x\": 0.23853634882334732, \"y\": -0.035222540886593566, \"z\": 0.056351180018947594}, \"joints\": {\"shoulder_pan\": 10.000004165401105, \"shoulder_lift\": -30.000000093901885, \"elbow_flex\": 45.000000064232076, \"wrist_flex\": 45.00000016416638, \"wrist_roll\": -0.0001067158676785307}, \"fk_residual_m\": 2.338113975345674e-10}, \"seconds\": 0.1765361509997092}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "isolation": {
+        "exit_code": 0,
+        "output": "{\"hardware_absent\": true, \"settings_absent\": true}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      }
+    },
+    "files": {
+      "files": [
+        "robot_plan_store.py",
+        "motion_commands.py",
+        "robot_geometry.json",
+        "AGENTS.md",
+        "ROBOT_RESOURCES.md",
+        "calibration-evidence.json",
+        "robot_collision.py",
+        "so101_collision_geometry.json",
+        "TOOLS.md",
+        "robot_resources.py",
+        "instructions.example.md",
+        "SORTING_TOOLS.md",
+        "jaw-axis-evidence.json",
+        "home_pose.json",
+        "trajectory_execution.py",
+        "tools",
+        "capabilities.json",
+        "README.md",
+        "camera-coordinate-reference.png",
+        "robot.py",
+        "gripper",
+        "connection.json",
+        "robot_geometry.py",
+        "calibration",
+        "robot_camera.py",
+        "robot_planning.py",
+        "robot_motion.py",
+        "config"
+      ]
+    },
+    "feedback_age_at_receipt_s": 6.367864608764648
+  },
+  "arm-004": {
+    "observation_error": null,
+    "physical_error": "Sorting setup: Awaiting clear workspace, parking and geometry acceptance",
+    "tests": {
+      "robot": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/ef153c87-9c50-5fa6-b2bc-aa54a4357dbe\", \"tests\": {\"position_and_axis_ik\": {\"ok\": true, \"result\": {\"position_error_m\": 1.2161472151562445e-14, \"axis_error_deg\": 8.537736462515939e-07, \"usable_kinematically\": true, \"motion_commanded\": false, \"collision_checked\": false}, \"seconds\": 0.4500112619716674}, \"geometry_and_planning_capabilities\": {\"ok\": true, \"result\": {\"geometry\": {\"camera_intrinsics\": true, \"pixel_projection\": \"camera_extrinsics\", \"tool_point\": \"profile_offset\", \"aperture_axis\": true, \"surface_reference\": true, \"operating_limits\": true}, \"planning\": {\"configured\": false, \"reason\": \"station_collision_configuration_missing\"}, \"aperture_midpoint\": {\"available\": false, \"reason\": \"missing_opening_dependent_midpoint_calibration\", \"offset_from_reference_tool_m\": null, \"motion_commanded\": false}, \"operating_limits\": {\"wrist_roll\": [0, 80]}}, \"seconds\": 0.005017011018935591}, \"pixel_projection\": {\"ok\": true, \"result\": {\"xyz_m\": [0.28252652549376733, -0.02657134757988783, 0.0], \"frame\": \"base_link\", \"plane_z_m\": 0, \"pixel_noise_covariance_m2\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"absolute_position_uncertainty_m\": null, \"height_is_caller_supplied\": true, \"uncertainty_excludes\": [\"camera_calibration\", \"plane_height\", \"tool_reference\", \"joint_kinematics\"], \"motion_commanded\": false}, \"seconds\": 0.018033034983091056}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "ik": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/ef153c87-9c50-5fa6-b2bc-aa54a4357dbe\", \"tests\": {\"placo_ik_fk_roundtrip\": {\"ok\": true, \"result\": {\"target_m\": {\"x\": 0.23853634882334732, \"y\": -0.035222540886593566, \"z\": 0.056351180018947594}, \"joints\": {\"shoulder_pan\": 10.000004165401105, \"shoulder_lift\": -30.000000093901885, \"elbow_flex\": 45.000000064232076, \"wrist_flex\": 45.00000016416638, \"wrist_roll\": -0.0001067158676785307}, \"fk_residual_m\": 2.338113975345674e-10}, \"seconds\": 0.16215839295182377}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "isolation": {
+        "exit_code": 0,
+        "output": "{\"hardware_absent\": true, \"settings_absent\": true}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      }
+    },
+    "files": {
+      "files": [
+        "robot_plan_store.py",
+        "motion_commands.py",
+        "robot_geometry.json",
+        "AGENTS.md",
+        "ROBOT_RESOURCES.md",
+        "calibration-evidence.json",
+        "robot_collision.py",
+        "so101_collision_geometry.json",
+        "TOOLS.md",
+        "robot_resources.py",
+        "instructions.example.md",
+        "SORTING_TOOLS.md",
+        "jaw-axis-evidence.json",
+        "home_pose.json",
+        "trajectory_execution.py",
+        "tools",
+        "capabilities.json",
+        "README.md",
+        "camera-coordinate-reference.png",
+        "robot.py",
+        "gripper",
+        "connection.json",
+        "robot_geometry.py",
+        "calibration",
+        "robot_camera.py",
+        "robot_planning.py",
+        "robot_motion.py",
+        "config"
+      ]
+    },
+    "feedback_age_at_receipt_s": 6.3767476081848145
+  },
+  "arm-008": {
+    "observation_error": null,
+    "physical_error": "Sorting setup: Awaiting clear workspace, parking and geometry acceptance",
+    "tests": {
+      "robot": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/47a8b613-2f9c-55d0-a03e-1c5c45f05011\", \"tests\": {\"position_and_axis_ik\": {\"ok\": true, \"result\": {\"position_error_m\": 3.2388819986436994e-14, \"axis_error_deg\": 1.4787793334710982e-06, \"usable_kinematically\": true, \"motion_commanded\": false, \"collision_checked\": false}, \"seconds\": 0.446543336999639}, \"geometry_and_planning_capabilities\": {\"ok\": true, \"result\": {\"geometry\": {\"camera_intrinsics\": true, \"pixel_projection\": \"camera_extrinsics\", \"tool_point\": \"profile_offset\", \"aperture_axis\": true, \"surface_reference\": true, \"operating_limits\": false}, \"planning\": {\"configured\": false, \"reason\": \"station_collision_configuration_missing\"}, \"aperture_midpoint\": {\"available\": false, \"reason\": \"missing_opening_dependent_midpoint_calibration\", \"offset_from_reference_tool_m\": null, \"motion_commanded\": false}, \"operating_limits\": {}}, \"seconds\": 0.005174007999812602}, \"pixel_projection\": {\"ok\": true, \"result\": {\"xyz_m\": [0.21164742480667742, -0.02709997845421119, 0.0], \"frame\": \"base_link\", \"plane_z_m\": 0.0, \"pixel_noise_covariance_m2\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"absolute_position_uncertainty_m\": null, \"height_is_caller_supplied\": true, \"uncertainty_excludes\": [\"camera_calibration\", \"plane_height\", \"tool_reference\", \"joint_kinematics\"], \"motion_commanded\": false}, \"seconds\": 0.017627841999910743}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "ik": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/47a8b613-2f9c-55d0-a03e-1c5c45f05011\", \"tests\": {\"placo_ik_fk_roundtrip\": {\"ok\": true, \"result\": {\"target_m\": {\"x\": 0.23853634882334732, \"y\": -0.035222540886593566, \"z\": 0.056351180018947594}, \"joints\": {\"shoulder_pan\": 10.000004165401105, \"shoulder_lift\": -30.000000093901885, \"elbow_flex\": 45.000000064232076, \"wrist_flex\": 45.00000016416638, \"wrist_roll\": -0.0001067158676785307}, \"fk_residual_m\": 2.338113975345674e-10}, \"seconds\": 0.16145558500011248}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "isolation": {
+        "exit_code": 0,
+        "output": "{\"hardware_absent\": true, \"settings_absent\": true}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      }
+    },
+    "files": {
+      "files": [
+        "robot_plan_store.py",
+        "motion_commands.py",
+        "robot_geometry.json",
+        "AGENTS.md",
+        "ROBOT_RESOURCES.md",
+        "calibration-evidence.json",
+        "robot_collision.py",
+        "so101_collision_geometry.json",
+        "TOOLS.md",
+        "robot_resources.py",
+        "instructions.example.md",
+        "SORTING_TOOLS.md",
+        "jaw-axis-evidence.json",
+        "home_pose.json",
+        "trajectory_execution.py",
+        "tools",
+        "capabilities.json",
+        "README.md",
+        "camera-coordinate-reference.png",
+        "robot.py",
+        "gripper",
+        "connection.json",
+        "robot_geometry.py",
+        "calibration",
+        "robot_camera.py",
+        "robot_planning.py",
+        "robot_motion.py",
+        "config"
+      ]
+    },
+    "feedback_age_at_receipt_s": 6.185163497924805
+  },
+  "arm-009": {
+    "observation_error": null,
+    "physical_error": "Sorting setup: Awaiting clear workspace, parking and geometry acceptance",
+    "tests": {
+      "robot": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/df600612-4cfd-55c6-b009-bf4487ca2f87\", \"tests\": {\"position_and_axis_ik\": {\"ok\": true, \"result\": {\"position_error_m\": 2.6480096510316385e-14, \"axis_error_deg\": 0.0, \"usable_kinematically\": true, \"motion_commanded\": false, \"collision_checked\": false}, \"seconds\": 0.45214334898628294}, \"geometry_and_planning_capabilities\": {\"ok\": true, \"result\": {\"geometry\": {\"camera_intrinsics\": true, \"pixel_projection\": \"camera_extrinsics\", \"tool_point\": \"profile_offset\", \"aperture_axis\": true, \"surface_reference\": true, \"operating_limits\": false}, \"planning\": {\"configured\": false, \"reason\": \"station_collision_configuration_missing\"}, \"aperture_midpoint\": {\"available\": false, \"reason\": \"missing_opening_dependent_midpoint_calibration\", \"offset_from_reference_tool_m\": null, \"motion_commanded\": false}, \"operating_limits\": {}}, \"seconds\": 0.005038600007537752}, \"pixel_projection\": {\"ok\": true, \"result\": {\"xyz_m\": [0.23249142272642856, -0.05772177688387863, 0.0040000000000000036], \"frame\": \"base_link\", \"plane_z_m\": 0.004, \"pixel_noise_covariance_m2\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"absolute_position_uncertainty_m\": null, \"height_is_caller_supplied\": true, \"uncertainty_excludes\": [\"camera_calibration\", \"plane_height\", \"tool_reference\", \"joint_kinematics\"], \"motion_commanded\": false}, \"seconds\": 0.018076331994961947}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "ik": {
+        "exit_code": 0,
+        "output": "{\"root\": \"/var/lib/armfarm/stations/armfarm/pen-workspaces/c0606ccd-6ea7-4e1a-b574-5db8275f6cc8/df600612-4cfd-55c6-b009-bf4487ca2f87\", \"tests\": {\"placo_ik_fk_roundtrip\": {\"ok\": true, \"result\": {\"target_m\": {\"x\": 0.23853634882334732, \"y\": -0.035222540886593566, \"z\": 0.056351180018947594}, \"joints\": {\"shoulder_pan\": 10.000004165401105, \"shoulder_lift\": -30.000000093901885, \"elbow_flex\": 45.000000064232076, \"wrist_flex\": 45.00000016416638, \"wrist_roll\": -0.0001067158676785307}, \"fk_residual_m\": 2.338113975345674e-10}, \"seconds\": 0.16267586598405614}}}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      },
+      "isolation": {
+        "exit_code": 0,
+        "output": "{\"hardware_absent\": true, \"settings_absent\": true}\n",
+        "error": "",
+        "motion_access": false,
+        "network_access": false
+      }
+    },
+    "files": {
+      "files": [
+        "robot_plan_store.py",
+        "motion_commands.py",
+        "robot_geometry.json",
+        "AGENTS.md",
+        "ROBOT_RESOURCES.md",
+        "calibration-evidence.json",
+        "robot_collision.py",
+        "so101_collision_geometry.json",
+        "TOOLS.md",
+        "robot_resources.py",
+        "instructions.example.md",
+        "SORTING_TOOLS.md",
+        "jaw-axis-evidence.json",
+        "home_pose.json",
+        "trajectory_execution.py",
+        "tools",
+        "capabilities.json",
+        "README.md",
+        "camera-coordinate-reference.png",
+        "robot.py",
+        "gripper",
+        "connection.json",
+        "robot_geometry.py",
+        "calibration",
+        "robot_camera.py",
+        "robot_planning.py",
+        "robot_motion.py",
+        "config"
+      ]
+    },
+    "feedback_age_at_receipt_s": 6.289140224456787
+  }
+}

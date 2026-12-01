@@ -1,0 +1,21 @@
+{
+  "before": {
+    "armfarm-pen-worker": "MainPID=2119653\nNRestarts=0\nExecMainStartTimestamp=Fri 2026-11-20 11:38:03 CST\nActiveState=active\n",
+    "armfarm-pens": "MainPID=1975822\nNRestarts=0\nExecMainStartTimestamp=Fri 2026-11-20 10:14:33 CST\nActiveState=active\n",
+    "ssh": "MainPID=867\nNRestarts=0\nExecMainStartTimestamp=Fri 2026-11-13 23:30:14 CST\nActiveState=active\n"
+  },
+  "stage": "complete",
+  "previous_linger": "Linger=no\n",
+  "previous_ssh_priority": {
+    "nice": 0,
+    "io": "none: prio 0\n"
+  },
+  "tests": "test_concurrent_panels_share_one_read (pens.test_live_read_cache.SnapshotCacheTests.test_concurrent_panels_share_one_read) ... ok\ntest_expiry_and_authorization_are_separate (pens.test_live_read_cache.SnapshotCacheTests.test_expiry_and_authorization_are_separate) ... ok\ntest_failed_reads_are_not_cached (pens.test_live_read_cache.SnapshotCacheTests.test_failed_reads_are_not_cached) ... ok\ntest_projection_does_not_mutate_cached_snapshot (pens.test_live_read_cache.SnapshotCacheTests.test_projection_does_not_mutate_cached_snapshot) ... ok\ntest_stop_bypasses_pending_read_and_invalidates_it (pens.test_live_read_cache.SnapshotCacheTests.test_stop_bypasses_pending_read_and_invalidates_it) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.199s\n\nOK\n",
+  "after": {
+    "armfarm-pen-worker": "MainPID=2119653\nNRestarts=0\nExecMainStartTimestamp=Fri 2026-11-20 11:38:03 CST\nActiveState=active\n",
+    "armfarm-pens": "MainPID=2362538\nNRestarts=0\nExecMainStartTimestamp=Fri 2026-11-20 14:02:17 CST\nActiveState=active\n",
+    "ssh": "MainPID=867\nNRestarts=0\nExecMainStartTimestamp=Fri 2026-11-13 23:30:14 CST\nActiveState=active\n"
+  },
+  "worker_unchanged": true,
+  "ssh_not_restarted": true
+}

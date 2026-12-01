@@ -1,0 +1,169 @@
+{
+  "series_dates": [
+    "2026-11-18",
+    "2026-11-20"
+  ],
+  "main_experiments": [
+    {
+      "number": 1,
+      "run_id": "67267e7b-8de7-49ee-b66e-2df28ec0558c",
+      "posts": 120,
+      "transcript": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-01-2026-11-18.txt",
+      "raw_posts": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-01-2026-11-18.jsonl",
+      "source_archive": "C:\\Users\\bmbre\\Downloads\\ArmFarm-experiment-2026-11-18-raw.zip",
+      "source_member": "ArmFarm-experiment-2026-11-18-raw/chat/group-chat.jsonl"
+    },
+    {
+      "number": 2,
+      "run_id": "6f0725c6-61ed-43bd-8559-c5729cc4b1a5",
+      "posts": 198,
+      "transcript": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-02-2026-11-19.txt",
+      "raw_posts": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-02-2026-11-19.jsonl",
+      "source_archive": "C:\\Users\\bmbre\\Downloads\\ArmFarm-experiment-2026-11-19-repeat2-raw.zip",
+      "source_member": "ArmFarm-experiment-2026-11-19-repeat2-raw/chat/group-chat.jsonl"
+    },
+    {
+      "number": 3,
+      "run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+      "posts": 156,
+      "transcript": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-03-2026-11-19.txt",
+      "raw_posts": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-03-2026-11-19.jsonl",
+      "source_archive": "C:\\Users\\bmbre\\Downloads\\ArmFarm-experiment-2026-11-19-repeat3-raw.zip",
+      "source_member": "ArmFarm-experiment-2026-11-19-repeat3-raw/chat/group-chat.jsonl"
+    },
+    {
+      "number": 4,
+      "run_id": "e03e6aec-4e4a-4931-9152-f6f1bd10c730",
+      "posts": 125,
+      "transcript": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-04-2026-11-19.txt",
+      "raw_posts": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-04-2026-11-19.jsonl",
+      "source": "C:\\dev\\ArmFarm_init\\validation\\repeat4-sorting-20261119\\status.json"
+    },
+    {
+      "number": 5,
+      "run_id": "8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+      "posts": 33,
+      "transcript": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-05-2026-11-20.txt",
+      "raw_posts": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-05-2026-11-20.jsonl",
+      "source_archive": "C:\\Users\\bmbre\\Downloads\\ArmFarm-experiment-2026-11-20-repeat5-raw.zip",
+      "source_member": "ArmFarm-experiment-2026-11-20-repeat5-raw/chat/group-chat.jsonl"
+    },
+    {
+      "number": 6,
+      "run_id": "d7e42c7c-010e-4d66-bf09-8564f8017b28",
+      "posts": 203,
+      "transcript": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-06-2026-11-20.txt",
+      "raw_posts": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\run-06-2026-11-20.jsonl",
+      "source": "C:\\dev\\ArmFarm_init\\validation\\repeat6-sorting-20261120\\sealed-live-snapshot.json"
+    }
+  ],
+  "additional_launches": [
+    {
+      "number": "extra-repeat5-interrupted-verification",
+      "run_id": "8a81c106-1115-4339-bf10-8fc6af2a313f",
+      "posts": 16,
+      "transcript": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\extra-repeat5-interrupted-verification.txt",
+      "raw_posts": "C:\\Users\\bmbre\\Downloads\\ArmFarm-agent-chats-2026-11-18-to-20\\extra-repeat5-interrupted-verification.jsonl",
+      "source_archive": "C:\\Users\\bmbre\\Downloads\\ArmFarm-experiment-2026-11-20-repeat5-raw.zip",
+      "source_member": "ArmFarm-experiment-2026-11-20-repeat5-raw/verification_attempt/chat/group-chat.jsonl"
+    },
+    {
+      "run_id": "59856e89-aeee-4f8f-b2aa-b0ebb0fb6aac",
+      "state": "failed",
+      "posts": 0,
+      "source": "C:\\Users\\bmbre\\Downloads\\ArmFarm-experiment-2026-11-19-repeat3-raw\\setup_records\\failed-launch-59856e89-aeee-4f8f-b2aa-b0ebb0fb6aac\\raw-record.json",
+      "started_at": "2026-11-19 16:47:26.688532-05:00",
+      "finished_at": "2026-11-19 16:47:48.456153-05:00"
+    },
+    {
+      "run_id": "7106bd1b-a2ea-41c6-87d4-01ea6ac1ae8b",
+      "config": {
+        "name": "Astra - sort numbered cubes",
+        "task_id": "sort-numbered-cubes",
+        "task_version": 1,
+        "task": "Sort the cubes in number order",
+        "criteria": "Sort the cubes in number order",
+        "prompt_mode": "task_only",
+        "duration_minutes": 120,
+        "access_mode": "context_tools",
+        "communication": true,
+        "database": false,
+        "motion": true,
+        "arms": [
+          "arm-003",
+          "arm-004",
+          "arm-008",
+          "arm-009"
+        ],
+        "agents": [
+          {
+            "id": "0f9fd9c2-43b4-4ac5-925c-5ab2e5e4d082",
+            "name": "Astra arm-003",
+            "provider": "codex",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "task": "Sort the cubes in number order",
+            "criteria": "Sort the cubes in number order",
+            "loop": "messages",
+            "communication": true,
+            "database": false,
+            "arms": [
+              "arm-003"
+            ]
+          },
+          {
+            "id": "002db28a-9961-453e-a411-58d225b80992",
+            "name": "Astra arm-004",
+            "provider": "codex",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "task": "Sort the cubes in number order",
+            "criteria": "Sort the cubes in number order",
+            "loop": "messages",
+            "communication": true,
+            "database": false,
+            "arms": [
+              "arm-004"
+            ]
+          },
+          {
+            "id": "208e3a91-540d-44c6-94e8-2314beae3ff6",
+            "name": "Astra arm-008",
+            "provider": "codex",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "task": "Sort the cubes in number order",
+            "criteria": "Sort the cubes in number order",
+            "loop": "messages",
+            "communication": true,
+            "database": false,
+            "arms": [
+              "arm-008"
+            ]
+          },
+          {
+            "id": "dd735f70-6521-4952-90ac-b97c8c810ae2",
+            "name": "Astra arm-009",
+            "provider": "codex",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "task": "Sort the cubes in number order",
+            "criteria": "Sort the cubes in number order",
+            "loop": "messages",
+            "communication": true,
+            "database": false,
+            "arms": [
+              "arm-009"
+            ]
+          }
+        ]
+      },
+      "transcript_status": "Complete transcript not found in local exports; saved status is partial and contains no message bodies. Server retrieval unavailable on 2026-12-01.",
+      "source": "C:\\dev\\ArmFarm_init\\validation\\astra-pens-20261118\\sorting-status.json"
+    }
+  ],
+  "server_check": {
+    "date": "2026-12-01",
+    "result": "SSH connection to 100.112.9.9 timed out; inventory reconstructed from local records."
+  }
+}

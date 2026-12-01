@@ -1,0 +1,16 @@
+{
+  "left_to_right_arms": [
+    "arm-003",
+    "arm-004",
+    "arm-009",
+    "arm-008"
+  ],
+  "observed_cube_numbers": [
+    3,
+    4,
+    1,
+    2
+  ],
+  "source": "prelaunch top-camera photographs",
+  "supplied_to_agents": false
+}

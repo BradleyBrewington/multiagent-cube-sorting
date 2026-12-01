@@ -1,0 +1,36 @@
+{
+  "state": "running",
+  "pen_id": "496d1558-b386-45b9-b7b4-629555f3e1e6",
+  "arms": [
+    "arm-003",
+    "arm-004",
+    "arm-008",
+    "arm-009"
+  ],
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "duration_minutes": 240,
+  "prompt": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+  "prompt_mode": "task_only",
+  "communication_mode": "group",
+  "database_reads": false,
+  "launch_script": "C:/dev/ArmFarm_init/validation/repeat4-sorting-20261119/launch.py",
+  "launch_behavior": "Rechecks physical readiness; prepares fresh run workspaces; starts timelapse on soccer-pi and verifies captured frames before starting workers",
+  "timelapse": {
+    "preview_url": "http://soccer-pi.local:8098/",
+    "rotation_degrees": 180,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "interval_seconds": 2,
+    "output_fps": 30,
+    "limit_seconds": 16200,
+    "recordings_root_on_soccer_pi": "/home/pi/arm-experiment-camera/recordings",
+    "production_recording_started": true
+  },
+  "verification": "C:/dev/ArmFarm_init/validation/repeat4-sorting-20261119/final-check.json",
+  "dependency_change": "scservo_sdk readRx/readTxRx require exact requested payload length; deployed and tested on all four Pis",
+  "previous_archive": "C:/Users/bmbre/Downloads/ArmFarm-experiment-2026-11-19-repeat3-raw.zip",
+  "run_id": "e03e6aec-4e4a-4931-9152-f6f1bd10c730"
+}

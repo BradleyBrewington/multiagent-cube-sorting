@@ -1,0 +1,23 @@
+{
+  "phase": "complete",
+  "run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+  "at_utc": "2026-11-20T01:05:22.368715+00:00",
+  "archive": "C:\\Users\\bmbre\\Downloads\\ArmFarm-experiment-2026-11-19-repeat3-raw.zip",
+  "manifest": {
+    "run_id": "0eb4265e-e3c7-4975-988a-55c9e924c731",
+    "exported_at_utc": "2026-11-20T01:04:26.024822+00:00",
+    "events": 7169,
+    "group_chat_posts": 156,
+    "episodes": 119,
+    "recorded_frame_rows": 38680,
+    "observation_stills": 254,
+    "key_photo_copies": 35,
+    "arm008_survey_photo_copies": 0,
+    "source_files_hash_verified": 1687,
+    "missing_episodes": [],
+    "source_hash_mismatches": [],
+    "excluded_files_manifest": "records/excluded_files.json",
+    "run_state_at_export": "stopped",
+    "lifecycle_closed": true
+  }
+}

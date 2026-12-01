@@ -1,0 +1,372 @@
+{
+  "recorder": {
+    "ok": true,
+    "reset_version": 1,
+    "episode": null,
+    "recording": false,
+    "frames": 0,
+    "latest": {
+      "state_raw": [
+        2152,
+        914,
+        3029,
+        2236,
+        2050,
+        2030
+      ],
+      "action_raw": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "velocity_raw": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "torque_limit_raw": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        500
+      ],
+      "goal_velocity_raw": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goal_time_raw": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "acceleration_raw": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pid_raw": [
+        [
+          16,
+          32,
+          0
+        ],
+        [
+          16,
+          32,
+          0
+        ],
+        [
+          16,
+          32,
+          0
+        ],
+        [
+          16,
+          32,
+          0
+        ],
+        [
+          16,
+          32,
+          0
+        ],
+        [
+          16,
+          32,
+          0
+        ]
+      ],
+      "fault_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calibration": {
+        "shoulder_pan": {
+          "id": 1,
+          "drive_mode": 0,
+          "homing_offset": -342,
+          "range_min": 921,
+          "range_max": 3050
+        },
+        "shoulder_lift": {
+          "id": 2,
+          "drive_mode": 0,
+          "homing_offset": 1294,
+          "range_min": 875,
+          "range_max": 3245
+        },
+        "elbow_flex": {
+          "id": 3,
+          "drive_mode": 0,
+          "homing_offset": 993,
+          "range_min": 828,
+          "range_max": 3039
+        },
+        "wrist_flex": {
+          "id": 4,
+          "drive_mode": 0,
+          "homing_offset": -591,
+          "range_min": 885,
+          "range_max": 3199
+        },
+        "wrist_roll": {
+          "id": 5,
+          "drive_mode": 0,
+          "homing_offset": 60,
+          "range_min": 0,
+          "range_max": 4095
+        },
+        "gripper": {
+          "id": 6,
+          "drive_mode": 0,
+          "homing_offset": -739,
+          "range_min": 2019,
+          "range_max": 3508
+        }
+      },
+      "t_mono": 1878.09332098,
+      "t_wall": 1795024539.806494,
+      "read_started": 1878.091220162,
+      "elapsed_s": 0.004199488000040219,
+      "missing_ids": [],
+      "stale_bytes": 0
+    },
+    "failure": null,
+    "dropped_events": 0,
+    "last_episode": null,
+    "pen_recording_version": 1,
+    "pen_operation_close_version": 1,
+    "pen_context": null,
+    "pen_context_error": null,
+    "pen_receipts": [],
+    "freshness_version": 2,
+    "polls": 16606,
+    "poll_errors": 0,
+    "poll_retries": 464,
+    "max_poll_s": 0.056265222999854814,
+    "transactions": 0,
+    "port": "/run/armfarm-recording-armfarm/serial",
+    "motor_health": {
+      "version": 1,
+      "since": 1790786721.2806005,
+      "window_seconds": 300,
+      "age_seconds": 0.033,
+      "motors": [
+        {
+          "id": 1,
+          "name": "shoulder_pan",
+          "last_seen_at": 1795024539.8064055,
+          "missing_since": null,
+          "status_bits": 0,
+          "missed_responses": 3088310,
+          "dropouts": 62,
+          "fault_events": 1,
+          "last_missing_at": 1792435385.5419815,
+          "last_recovered_at": 1792435385.5480902,
+          "last_fault_at": 1793926821.151239,
+          "last_fault_bits": 8,
+          "age_seconds": 0.033,
+          "connected": true,
+          "faults": [],
+          "last_faults": [
+            "Overcurrent"
+          ],
+          "recent_faults": [],
+          "recent_dropout": false
+        },
+        {
+          "id": 2,
+          "name": "shoulder_lift",
+          "last_seen_at": 1795024539.8064055,
+          "missing_since": null,
+          "status_bits": 0,
+          "missed_responses": 3088320,
+          "dropouts": 71,
+          "fault_events": 2,
+          "last_fault_at": 1792200533.8367865,
+          "last_fault_bits": 4,
+          "fault_cleared_at": 1792200533.869733,
+          "last_missing_at": 1792435385.5419815,
+          "last_recovered_at": 1792435385.5480902,
+          "age_seconds": 0.033,
+          "connected": true,
+          "faults": [],
+          "last_faults": [
+            "Overheating"
+          ],
+          "recent_faults": [],
+          "recent_dropout": false
+        },
+        {
+          "id": 3,
+          "name": "elbow_flex",
+          "last_seen_at": 1795024539.8064055,
+          "missing_since": null,
+          "status_bits": 0,
+          "missed_responses": 4002222,
+          "dropouts": 888033,
+          "fault_events": 0,
+          "last_missing_at": 1795024539.093752,
+          "last_recovered_at": 1795024539.098366,
+          "age_seconds": 0.033,
+          "connected": true,
+          "faults": [],
+          "last_faults": [],
+          "recent_faults": [],
+          "recent_dropout": true
+        },
+        {
+          "id": 4,
+          "name": "wrist_flex",
+          "last_seen_at": 1795024539.8064055,
+          "missing_since": null,
+          "status_bits": 0,
+          "missed_responses": 3088319,
+          "dropouts": 72,
+          "fault_events": 0,
+          "last_missing_at": 1792435390.1093647,
+          "last_recovered_at": 1792435390.1156483,
+          "age_seconds": 0.033,
+          "connected": true,
+          "faults": [],
+          "last_faults": [],
+          "recent_faults": [],
+          "recent_dropout": false
+        },
+        {
+          "id": 5,
+          "name": "wrist_roll",
+          "last_seen_at": 1795024539.8064055,
+          "missing_since": null,
+          "status_bits": 0,
+          "missed_responses": 3088321,
+          "dropouts": 73,
+          "fault_events": 0,
+          "last_missing_at": 1792435390.1093647,
+          "last_recovered_at": 1792435390.1156483,
+          "age_seconds": 0.033,
+          "connected": true,
+          "faults": [],
+          "last_faults": [],
+          "recent_faults": [],
+          "recent_dropout": false
+        },
+        {
+          "id": 6,
+          "name": "gripper",
+          "last_seen_at": 1795024539.8064055,
+          "missing_since": null,
+          "status_bits": 0,
+          "missed_responses": 3088325,
+          "dropouts": 77,
+          "fault_events": 14,
+          "last_missing_at": 1792435390.1093647,
+          "last_recovered_at": 1792435390.1156483,
+          "last_fault_at": 1793807093.6272566,
+          "last_fault_bits": 32,
+          "fault_cleared_at": 1793807093.6282508,
+          "age_seconds": 0.033,
+          "connected": true,
+          "faults": [],
+          "last_faults": [
+            "Overload"
+          ],
+          "recent_faults": [],
+          "recent_dropout": false
+        }
+      ],
+      "storage_error": null
+    },
+    "writer_lease": {
+      "held": false,
+      "active": false,
+      "remaining_s": 0.0
+    }
+  },
+  "settings": {
+    "workspace": "benchmark-starts/grasp-crossover-20261104/workspace",
+    "motor_calibration": {
+      "robot_id": "arm-008",
+      "file": "fresh-starts/715a127f-3a10-41c7-896b-9ad6a5c14131/workspace/config/motors/arm-008.json",
+      "source": "motors"
+    },
+    "calibration": {
+      "files": [
+        "calibration/ready.json"
+      ],
+      "manifest": "calibration/ready.json",
+      "command": [
+        "/usr/bin/python3",
+        "/opt/armfarm/runner/calibrate.py"
+      ]
+    },
+    "assets": {
+      "ik": "tools/ik.py",
+      "fk": "tools/fk.py",
+      "calibration_script": "tools/calibrate_workspace.py",
+      "home": "home_pose.json",
+      "calibration": "calibration/ready.json",
+      "camera": "tools/camd_client.py",
+      "recording": "tools/recording.py",
+      "motor_calibration": "config/motors/arm-008.json"
+    },
+    "cameras": {
+      "top": "/dev/v4l/by-id/usb-USB_Camera_USB_Camera_20250807114148-video-index0",
+      "wrist": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0"
+    },
+    "recording": {
+      "device": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79015489-if00",
+      "baudrate": 1000000,
+      "fps": 30,
+      "motion_ticks": 2,
+      "settle_s": 0.2,
+      "preroll_s": 0.2,
+      "camera_max_age": 0.15,
+      "image_size": [
+        640,
+        360
+      ],
+      "transaction_timeout_s": 0.025,
+      "cameras": "/dev/shm/so101_camd"
+    }
+  },
+  "locks": "COMMAND           PID PATH\npython          11296 /dev/ttyACM0\ncron              615 /run/crond.pid\nflock           11172 /tmp/armfarm-cameras.lock\npython3         11318 /run...\n"
+}

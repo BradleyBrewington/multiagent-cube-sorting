@@ -1,0 +1,5 @@
+{
+  "applied_at": 1795043852.0346475,
+  "before": "open_datasync\n",
+  "after": "fsync|on|f\nfull_page_writes|on|f\nsynchronous_commit|on|f\nwal_sync_method|fdatasync|f\n"
+}

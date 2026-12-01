@@ -1,0 +1,3 @@
+[swscaler @ 000001b68926d140] deprecated pixel format used, make sure you did set range correctly
+[mjpeg @ 000001b689b45540] overread 8
+[mjpeg @ 000001b689b45540] EOI missing, emulating

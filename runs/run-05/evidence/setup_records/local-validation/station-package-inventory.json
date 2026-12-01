@@ -1,0 +1,2428 @@
+[
+  {
+    "arm": "arm-003",
+    "episodes": {
+      "20261120T103818-2cc9e75f": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/interrupted/20261120T103818-2cc9e75f",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 8009
+          },
+          {
+            "path": "interruption.json",
+            "bytes": 107
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 361324
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 8904220
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 8297264
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 782959
+          }
+        ]
+      },
+      "20261120T103933-15fa62a2": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261120T103933-15fa62a2",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7964
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 75892
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 2032999
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 1559089
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 165792
+          }
+        ]
+      },
+      "20261120T103908-44d8dd87": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261120T103908-44d8dd87",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7960
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 113103
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 3795323
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 2963067
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 307938
+          }
+        ]
+      },
+      "20261120T104112-01c9eb0a": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261120T104112-01c9eb0a",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7990
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 108068
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 3201728
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 2455166
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 272336
+          }
+        ]
+      },
+      "20261120T103950-de98fbad": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261120T103950-de98fbad",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7952
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 175701
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 3391724
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 2506905
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 281368
+          }
+        ]
+      },
+      "20261120T104043-d8950ed3": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261120T104043-d8950ed3",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7950
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 122579
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 4184658
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3207911
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 355849
+          }
+        ]
+      },
+      "20261120T104136-8bf8454f": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261120T104136-8bf8454f",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 8044
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 463296
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 11915528
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 10404931
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 1058787
+          }
+        ]
+      },
+      "20261120T104017-bd0df687": {
+        "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261120T104017-bd0df687",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7946
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 99293
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 771
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 3411231
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 2567844
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 285421
+          }
+        ]
+      }
+    },
+    "missing": [],
+    "runfiles": [
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-cancellations/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8",
+            "bytes": 0
+          }
+        ]
+      },
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/sorting-acceptance-evidence.json",
+            "bytes": 3072
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_geometry.json",
+            "bytes": 4675
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/7607c94a-10e2-45a5-ac47-ade191b6c161.py",
+            "bytes": 230
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/AGENTS.md",
+            "bytes": 145
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/7607c94a-10e2-45a5-ac47-ade191b6c161.receipt.json",
+            "bytes": 4523
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/43c84ec2-949e-4c25-88d9-9e13b2666d77.started",
+            "bytes": 127
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/57c92a89-66b7-407a-a2dc-8b13c6cbe2f7.log",
+            "bytes": 347
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e2bb25e5-dbcf-42c4-a573-335b5057acad.receipt.json",
+            "bytes": 1828
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/57c92a89-66b7-407a-a2dc-8b13c6cbe2f7.started",
+            "bytes": 126
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/ROBOT_RESOURCES.md",
+            "bytes": 10844
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/calibration-evidence.json",
+            "bytes": 8051
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/64f2e513-4a93-4d47-bf2a-81c3f68c10ef.py",
+            "bytes": 531
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/7607c94a-10e2-45a5-ac47-ade191b6c161.log",
+            "bytes": 3031
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/64f2e513-4a93-4d47-bf2a-81c3f68c10ef.started",
+            "bytes": 125
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/43c84ec2-949e-4c25-88d9-9e13b2666d77.receipt.json",
+            "bytes": 1827
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e318b7b1-a024-498a-9c37-e0511252228c.py",
+            "bytes": 447
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/instructions.example.md",
+            "bytes": 145
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e2bb25e5-dbcf-42c4-a573-335b5057acad.log",
+            "bytes": 352
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/d454a366-e8bf-4f4c-9016-e815c6d8e39d.log",
+            "bytes": 708
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/SORTING_TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/7607c94a-10e2-45a5-ac47-ade191b6c161.started",
+            "bytes": 127
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e39454c6-2e60-477a-8672-f503367948c9.py",
+            "bytes": 433
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/d454a366-e8bf-4f4c-9016-e815c6d8e39d.started",
+            "bytes": 127
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/jaw-axis-evidence.json",
+            "bytes": 1808
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/home_pose.json",
+            "bytes": 340
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e39454c6-2e60-477a-8672-f503367948c9.log",
+            "bytes": 3746
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/capabilities.json",
+            "bytes": 972
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e318b7b1-a024-498a-9c37-e0511252228c.log",
+            "bytes": 348
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/README.md",
+            "bytes": 4563
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/d454a366-e8bf-4f4c-9016-e815c6d8e39d.receipt.json",
+            "bytes": 2187
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/57c92a89-66b7-407a-a2dc-8b13c6cbe2f7.py",
+            "bytes": 433
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/camera-coordinate-reference.png",
+            "bytes": 161301
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot.py",
+            "bytes": 6021
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/connection.json",
+            "bytes": 49
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e39454c6-2e60-477a-8672-f503367948c9.started",
+            "bytes": 126
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/43c84ec2-949e-4c25-88d9-9e13b2666d77.py",
+            "bytes": 453
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e318b7b1-a024-498a-9c37-e0511252228c.receipt.json",
+            "bytes": 1824
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/64f2e513-4a93-4d47-bf2a-81c3f68c10ef.log",
+            "bytes": 420
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e2bb25e5-dbcf-42c4-a573-335b5057acad.py",
+            "bytes": 437
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/64f2e513-4a93-4d47-bf2a-81c3f68c10ef.receipt.json",
+            "bytes": 1898
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/57c92a89-66b7-407a-a2dc-8b13c6cbe2f7.receipt.json",
+            "bytes": 1827
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e318b7b1-a024-498a-9c37-e0511252228c.started",
+            "bytes": 127
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e39454c6-2e60-477a-8672-f503367948c9.receipt.json",
+            "bytes": 5244
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/43c84ec2-949e-4c25-88d9-9e13b2666d77.log",
+            "bytes": 348
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/d454a366-e8bf-4f4c-9016-e815c6d8e39d.py",
+            "bytes": 920
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/e2bb25e5-dbcf-42c4-a573-335b5057acad.started",
+            "bytes": 127
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/__pycache__/trajectory_execution.cpython-313.pyc",
+            "bytes": 37020
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/__pycache__/robot_resources.cpython-313.pyc",
+            "bytes": 57818
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/calibrate_workspace.py",
+            "bytes": 230468
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_geometry.json",
+            "bytes": 4675
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/provenance.json",
+            "bytes": 745
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/grasp_coverage.py",
+            "bytes": 2530
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/ik.py",
+            "bytes": 11347
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/fk.py",
+            "bytes": 11646
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/recording.py",
+            "bytes": 2197
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/camd_client.py",
+            "bytes": 4416
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/gripper/60-wrist.jpg",
+            "bytes": 119688
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/gripper/0-wrist.jpg",
+            "bytes": 124576
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/gripper/30-wrist.jpg",
+            "bytes": 123432
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/gripper/README.md",
+            "bytes": 145
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/gripper/empty-wrist-reference.png",
+            "bytes": 1257972
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/gripper/15-wrist.jpg",
+            "bytes": 124312
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/calibration/ready.json",
+            "bytes": 4311
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/config/motors/arm-003.json",
+            "bytes": 958
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/calibration/20260923T111448_101227706/workspace_map.npz",
+            "bytes": 6574247
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/calibration/20260923T111448_101227706/report.json",
+            "bytes": 4664
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/calibration/20260923T111448_101227706/workspace_undistorted.png",
+            "bytes": 958390
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/calibration/20260923T111448_101227706/workspace_map.json",
+            "bytes": 1456
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/calibration/20260923T111448_101227706/intrinsics.json",
+            "bytes": 2180
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/__pycache__/recording.cpython-313.pyc",
+            "bytes": 4516
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/__pycache__/calibrate_workspace.cpython-313.pyc",
+            "bytes": 274237
+          },
+          {
+            "path": "63e439bd-c256-4407-a491-79cb1968eef8/tools/__pycache__/fk.cpython-313.pyc",
+            "bytes": 15030
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "arm": "arm-004",
+    "episodes": {
+      "20261120T104308-ffcc202c": {
+        "root": "/var/lib/armfarm/stations/armfarm/episodes/interrupted/20261120T104308-ffcc202c",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 6429
+          },
+          {
+            "path": "interruption.json",
+            "bytes": 107
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 314796
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 773
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 8990620
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 6150262
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 645577
+          }
+        ]
+      },
+      "20261120T104544-e63ffe71": {
+        "root": "/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T104544-e63ffe71",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 6439
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 134704
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 773
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 5013141
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3257700
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 332594
+          }
+        ]
+      },
+      "20261120T104518-17d82da8": {
+        "root": "/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T104518-17d82da8",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 6392
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 238330
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 773
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 6944470
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 4638784
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 464638
+          }
+        ]
+      },
+      "20261120T104609-c15db813": {
+        "root": "/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T104609-c15db813",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 6386
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 347639
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 773
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 10303959
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 6692951
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 720857
+          }
+        ]
+      },
+      "20261120T104358-20a1d176": {
+        "root": "/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T104358-20a1d176",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 6376
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 269547
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 773
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 6575978
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 4585335
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 449464
+          }
+        ]
+      },
+      "20261120T104446-7baac6f8": {
+        "root": "/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T104446-7baac6f8",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 6371
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 86712
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 773
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 2533670
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 1775465
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 173866
+          }
+        ]
+      },
+      "20261120T104339-f198b699": {
+        "root": "/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T104339-f198b699",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 6380
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 89860
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 773
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 2492508
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 1824889
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 170769
+          }
+        ]
+      }
+    },
+    "missing": [],
+    "runfiles": [
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-cancellations/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56",
+            "bytes": 0
+          }
+        ]
+      },
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/sorting-acceptance-evidence.json",
+            "bytes": 7047
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/403e7ad2-d02b-4cc5-82f0-0389535b53cf.log",
+            "bytes": 3418
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/8b0da679-cb2d-40b0-b598-7d31fc7755e5.receipt.json",
+            "bytes": 1840
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/41f647e6-a282-4eef-8bdf-04a208cfbfe7.log",
+            "bytes": 635
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_geometry.json",
+            "bytes": 3025
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/AGENTS.md",
+            "bytes": 145
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5ae1b801-591c-4a80-8f4f-607bd703773d.receipt.json",
+            "bytes": 3161
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/8b0da679-cb2d-40b0-b598-7d31fc7755e5.started",
+            "bytes": 127
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/ROBOT_RESOURCES.md",
+            "bytes": 10844
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5ae1b801-591c-4a80-8f4f-607bd703773d.py",
+            "bytes": 375
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/8b0da679-cb2d-40b0-b598-7d31fc7755e5.py",
+            "bytes": 411
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/ee035ac1-0a1e-48d4-b0fa-f62ab5185cd1.py",
+            "bytes": 514
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/calibration-evidence.json",
+            "bytes": 7362
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5585d362-f767-4a2d-ac86-22d14d98af62.receipt.json",
+            "bytes": 2197
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/instructions.example.md",
+            "bytes": 145
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/41f647e6-a282-4eef-8bdf-04a208cfbfe7.started",
+            "bytes": 127
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/cf3d8406-26e7-4d1c-8a96-ef7cbb30ec93.started",
+            "bytes": 127
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/SORTING_TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5ae1b801-591c-4a80-8f4f-607bd703773d.log",
+            "bytes": 1664
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/41f647e6-a282-4eef-8bdf-04a208cfbfe7.receipt.json",
+            "bytes": 2103
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/jaw-axis-evidence.json",
+            "bytes": 1815
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/home_pose.json",
+            "bytes": 340
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5ae1b801-591c-4a80-8f4f-607bd703773d.started",
+            "bytes": 127
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/41f647e6-a282-4eef-8bdf-04a208cfbfe7.py",
+            "bytes": 675
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/capabilities.json",
+            "bytes": 972
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/README.md",
+            "bytes": 4563
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/8b0da679-cb2d-40b0-b598-7d31fc7755e5.log",
+            "bytes": 363
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5585d362-f767-4a2d-ac86-22d14d98af62.log",
+            "bytes": 718
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/ee035ac1-0a1e-48d4-b0fa-f62ab5185cd1.receipt.json",
+            "bytes": 1913
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/camera-coordinate-reference.png",
+            "bytes": 164618
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot.py",
+            "bytes": 6021
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/connection.json",
+            "bytes": 49
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5585d362-f767-4a2d-ac86-22d14d98af62.started",
+            "bytes": 127
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/403e7ad2-d02b-4cc5-82f0-0389535b53cf.py",
+            "bytes": 448
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/ee035ac1-0a1e-48d4-b0fa-f62ab5185cd1.started",
+            "bytes": 127
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/cf3d8406-26e7-4d1c-8a96-ef7cbb30ec93.receipt.json",
+            "bytes": 1907
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/ee035ac1-0a1e-48d4-b0fa-f62ab5185cd1.log",
+            "bytes": 433
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/cf3d8406-26e7-4d1c-8a96-ef7cbb30ec93.py",
+            "bytes": 460
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/403e7ad2-d02b-4cc5-82f0-0389535b53cf.receipt.json",
+            "bytes": 4913
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/cf3d8406-26e7-4d1c-8a96-ef7cbb30ec93.log",
+            "bytes": 427
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/5585d362-f767-4a2d-ac86-22d14d98af62.py",
+            "bytes": 583
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/403e7ad2-d02b-4cc5-82f0-0389535b53cf.started",
+            "bytes": 127
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/__pycache__/trajectory_execution.cpython-313.pyc",
+            "bytes": 37020
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/__pycache__/robot_resources.cpython-313.pyc",
+            "bytes": 57818
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/calibrate_workspace.py",
+            "bytes": 230468
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_geometry.json",
+            "bytes": 3025
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/provenance.json",
+            "bytes": 745
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/grasp_coverage.py",
+            "bytes": 2530
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/ik.py",
+            "bytes": 11347
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/fk.py",
+            "bytes": 11646
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/recording.py",
+            "bytes": 2197
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/camd_client.py",
+            "bytes": 4416
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/gripper/60-wrist.jpg",
+            "bytes": 139656
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/gripper/0-wrist.jpg",
+            "bytes": 144080
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/gripper/30-wrist.jpg",
+            "bytes": 140168
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/gripper/README.md",
+            "bytes": 145
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/gripper/15-wrist.jpg",
+            "bytes": 143712
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/calibration/ready.json",
+            "bytes": 4254
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/config/motors/arm-004.json",
+            "bytes": 960
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/calibration/20261012T172857_097639064/workspace_map.npz",
+            "bytes": 6725317
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/calibration/20261012T172857_097639064/report.json",
+            "bytes": 6235
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/calibration/20261012T172857_097639064/workspace_undistorted.png",
+            "bytes": 957482
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/calibration/20261012T172857_097639064/workspace_map.json",
+            "bytes": 1458
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/calibration/20261012T172857_097639064/intrinsics.json",
+            "bytes": 2129
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/__pycache__/recording.cpython-313.pyc",
+            "bytes": 4516
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/__pycache__/calibrate_workspace.cpython-313.pyc",
+            "bytes": 274237
+          },
+          {
+            "path": "0bda7f96-d36e-4fef-a0bd-31dd1622ed56/tools/__pycache__/fk.cpython-313.pyc",
+            "bytes": 15030
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "arm": "arm-008",
+    "episodes": {
+      "20261120T103415-d62a9d5f": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103415-d62a9d5f",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7941
+          },
+          {
+            "path": "interruption.json",
+            "bytes": 107
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 609069
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 768
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 5534395
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3965841
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 524598
+          }
+        ]
+      },
+      "20261120T103302-01580bd9": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103302-01580bd9",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7974
+          },
+          {
+            "path": "interruption.json",
+            "bytes": 107
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 259119
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 768
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 6116058
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3868070
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 604769
+          }
+        ]
+      },
+      "20261120T103555-8c760d47": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103555-8c760d47",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7909
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 217159
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 768
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 5340494
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3636251
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 495115
+          }
+        ]
+      },
+      "20261120T103521-fe517b3e": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7920
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 144238
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 768
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 4421562
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3047310
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 420610
+          }
+        ]
+      },
+      "20261120T103332-4e3f61a6": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103332-4e3f61a6",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7904
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 109655
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 768
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 2253213
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 1538635
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 239432
+          }
+        ]
+      },
+      "20261120T103353-47b24642": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103353-47b24642",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7893
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 92083
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 768
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 2181802
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 1486945
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 203108
+          }
+        ]
+      },
+      "20261120T103627-df0e583f": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103627-df0e583f",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7964
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 498034
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 768
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 11521225
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 8023318
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 1162238
+          }
+        ]
+      }
+    },
+    "missing": [],
+    "runfiles": [
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-cancellations/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c",
+            "bytes": 0
+          }
+        ]
+      },
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/sorting-acceptance-evidence.json",
+            "bytes": 704
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.py",
+            "bytes": 480
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.py",
+            "bytes": 420
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.receipt.json",
+            "bytes": 4299
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.started",
+            "bytes": 127
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.py",
+            "bytes": 544
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_geometry.json",
+            "bytes": 3453
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/AGENTS.md",
+            "bytes": 145
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.receipt.json",
+            "bytes": 3407
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.py",
+            "bytes": 862
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/ROBOT_RESOURCES.md",
+            "bytes": 10844
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.started",
+            "bytes": 127
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration-evidence.json",
+            "bytes": 12272
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.receipt.json",
+            "bytes": 4378
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.py",
+            "bytes": 417
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/instructions.example.md",
+            "bytes": 145
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.log",
+            "bytes": 806
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.started",
+            "bytes": 127
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/SORTING_TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.log",
+            "bytes": 2881
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.log",
+            "bytes": 2816
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.log",
+            "bytes": 1924
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.receipt.json",
+            "bytes": 5033
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/jaw-axis-evidence.json",
+            "bytes": 2043
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/home_pose.json",
+            "bytes": 340
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.log",
+            "bytes": 3721
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.py",
+            "bytes": 373
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/capabilities.json",
+            "bytes": 889
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/README.md",
+            "bytes": 4563
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.started",
+            "bytes": 126
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/10190441-1a50-4a02-8dc4-4e6666d4a8fa.log",
+            "bytes": 3532
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.receipt.json",
+            "bytes": 2278
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/camera-coordinate-reference.png",
+            "bytes": 177816
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot.py",
+            "bytes": 6021
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/74643f13-826f-4ecc-9ed6-22773cbd367d.started",
+            "bytes": 127
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/connection.json",
+            "bytes": 49
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/e2391cd6-ca34-4280-86d9-9ca450cf3ab9.started",
+            "bytes": 127
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/6d58333c-cc24-402a-9cfc-afcbd21836bc.receipt.json",
+            "bytes": 5236
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/1d6d500c-0fea-4235-9c8e-ae0070b15a37.started",
+            "bytes": 125
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.receipt.json",
+            "bytes": 5141
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/faef37a3-bfc3-426b-8ba9-7624959c153c.py",
+            "bytes": 600
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/f7645a59-57fb-4c7c-ad70-7c8cd59dc0ab.log",
+            "bytes": 3654
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/__pycache__/trajectory_execution.cpython-313.pyc",
+            "bytes": 37020
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/__pycache__/robot_resources.cpython-313.pyc",
+            "bytes": 57818
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/calibrate_workspace.py",
+            "bytes": 230468
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_geometry.json",
+            "bytes": 3453
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/provenance.json",
+            "bytes": 745
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/grasp_coverage.py",
+            "bytes": 2530
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/ik.py",
+            "bytes": 11347
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/fk.py",
+            "bytes": 11646
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/recording.py",
+            "bytes": 2197
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/camd_client.py",
+            "bytes": 4416
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/60-wrist.jpg",
+            "bytes": 78096
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/0-wrist.jpg",
+            "bytes": 79720
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/30-wrist.jpg",
+            "bytes": 79328
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/README.md",
+            "bytes": 145
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/gripper/15-wrist.jpg",
+            "bytes": 79488
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/ready.json",
+            "bytes": 4268
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/config/motors/arm-008.json",
+            "bytes": 769
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_map.npz",
+            "bytes": 6700903
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/report.json",
+            "bytes": 5060
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_undistorted.png",
+            "bytes": 663839
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/workspace_map.json",
+            "bytes": 1455
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/calibration/saved-photo-recovery-1791850452851873731/intrinsics.json",
+            "bytes": 2107
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/recording.cpython-313.pyc",
+            "bytes": 4516
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/calibrate_workspace.cpython-313.pyc",
+            "bytes": 274237
+          },
+          {
+            "path": "a6281b53-3817-46a2-8677-c17d9d9c2d4c/tools/__pycache__/fk.cpython-313.pyc",
+            "bytes": 15030
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "arm": "arm-009",
+    "episodes": {
+      "20261120T102850-8ac6e7d7": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T102850-8ac6e7d7",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7953
+          },
+          {
+            "path": "interruption.json",
+            "bytes": 107
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 240269
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 5927456
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 4763904
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 560524
+          }
+        ]
+      },
+      "20261120T103120-787162eb": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/interrupted/20261120T103120-787162eb",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7939
+          },
+          {
+            "path": "interruption.json",
+            "bytes": 107
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 100593
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 2694054
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 2216611
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 255765
+          }
+        ]
+      },
+      "20261120T103057-80c408c7": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103057-80c408c7",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7894
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 122404
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 3820969
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3374500
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 360913
+          }
+        ]
+      },
+      "20261120T103213-49550b65": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103213-49550b65",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7901
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 250054
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 5044963
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 4187893
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 494214
+          }
+        ]
+      },
+      "20261120T102946-bf30916b": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T102946-bf30916b",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7896
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 99165
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 3029773
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 2113123
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 267318
+          }
+        ]
+      },
+      "20261120T103027-983ff901": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103027-983ff901",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7904
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 248270
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 5154350
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3610689
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 456057
+          }
+        ]
+      },
+      "20261120T103142-aa2f2984": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103142-aa2f2984",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7909
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 230576
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 6758452
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 5438683
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 642545
+          }
+        ]
+      },
+      "20261120T102916-0846a452": {
+        "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T102916-0846a452",
+        "files": [
+          {
+            "path": "episode.json",
+            "bytes": 7882
+          },
+          {
+            "path": "commands.jsonl",
+            "bytes": 145681
+          },
+          {
+            "path": "calibration.json",
+            "bytes": 770
+          },
+          {
+            "path": "top.mjpg",
+            "bytes": 3924190
+          },
+          {
+            "path": "wrist.mjpg",
+            "bytes": 3308690
+          },
+          {
+            "path": "frames.jsonl",
+            "bytes": 349982
+          }
+        ]
+      }
+    },
+    "missing": [],
+    "runfiles": [
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-cancellations/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f",
+            "bytes": 0
+          }
+        ]
+      },
+      {
+        "root": "/var/lib/armfarm/stations/armfarm/pen-workspaces/8a4647ca-11c9-4f6f-85a9-7b0354d89394",
+        "files": [
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/13755238-12aa-4d7d-9ff6-c628962dd8a6.py",
+            "bytes": 376
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/bcb191fe-fffc-4731-b1ad-dcdfd2de4df3.started",
+            "bytes": 127
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/sorting-acceptance-evidence.json",
+            "bytes": 704
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_geometry.json",
+            "bytes": 3030
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/ecde3ef7-93d5-40aa-b0be-7121d5971357.py",
+            "bytes": 625
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/AGENTS.md",
+            "bytes": 145
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/8918f264-d3ab-418d-a540-e956fb97a869.py",
+            "bytes": 339
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/f1198efe-0c31-40d3-b605-f42064950496.started",
+            "bytes": 127
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/e9b8551e-7839-4045-b8bb-fddf0f0ac054.py",
+            "bytes": 409
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/13755238-12aa-4d7d-9ff6-c628962dd8a6.started",
+            "bytes": 127
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/8918f264-d3ab-418d-a540-e956fb97a869.started",
+            "bytes": 127
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/ROBOT_RESOURCES.md",
+            "bytes": 10844
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/8918f264-d3ab-418d-a540-e956fb97a869.log",
+            "bytes": 1595
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/d50e6231-1b47-479e-b34c-af9403c3b43c.receipt.json",
+            "bytes": 1825
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/calibration-evidence.json",
+            "bytes": 7277
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/c3b8d024-62fa-4782-8a4e-c3f90ebd9662.py",
+            "bytes": 369
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/instructions.example.md",
+            "bytes": 145
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/bcb191fe-fffc-4731-b1ad-dcdfd2de4df3.receipt.json",
+            "bytes": 1825
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/e9b8551e-7839-4045-b8bb-fddf0f0ac054.log",
+            "bytes": 3357
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/SORTING_TOOLS.md",
+            "bytes": 4563
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/c3b8d024-62fa-4782-8a4e-c3f90ebd9662.log",
+            "bytes": 348
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/f1198efe-0c31-40d3-b605-f42064950496.receipt.json",
+            "bytes": 2195
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/jaw-axis-evidence.json",
+            "bytes": 1648
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/home_pose.json",
+            "bytes": 340
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/capabilities.json",
+            "bytes": 889
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/README.md",
+            "bytes": 4563
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/8918f264-d3ab-418d-a540-e956fb97a869.receipt.json",
+            "bytes": 3091
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/d50e6231-1b47-479e-b34c-af9403c3b43c.log",
+            "bytes": 347
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/camera-coordinate-reference.png",
+            "bytes": 185868
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot.py",
+            "bytes": 6021
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/connection.json",
+            "bytes": 49
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/f1198efe-0c31-40d3-b605-f42064950496.py",
+            "bytes": 530
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/c3b8d024-62fa-4782-8a4e-c3f90ebd9662.started",
+            "bytes": 127
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/13755238-12aa-4d7d-9ff6-c628962dd8a6.log",
+            "bytes": 354
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/ecde3ef7-93d5-40aa-b0be-7121d5971357.log",
+            "bytes": 1823
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/e9b8551e-7839-4045-b8bb-fddf0f0ac054.receipt.json",
+            "bytes": 4853
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/bcb191fe-fffc-4731-b1ad-dcdfd2de4df3.py",
+            "bytes": 374
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/13755238-12aa-4d7d-9ff6-c628962dd8a6.receipt.json",
+            "bytes": 1818
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/d50e6231-1b47-479e-b34c-af9403c3b43c.py",
+            "bytes": 361
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/ecde3ef7-93d5-40aa-b0be-7121d5971357.receipt.json",
+            "bytes": 3350
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/f1198efe-0c31-40d3-b605-f42064950496.log",
+            "bytes": 724
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/bcb191fe-fffc-4731-b1ad-dcdfd2de4df3.log",
+            "bytes": 348
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/d50e6231-1b47-479e-b34c-af9403c3b43c.started",
+            "bytes": 126
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/e9b8551e-7839-4045-b8bb-fddf0f0ac054.started",
+            "bytes": 127
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/ecde3ef7-93d5-40aa-b0be-7121d5971357.started",
+            "bytes": 127
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/c3b8d024-62fa-4782-8a4e-c3f90ebd9662.receipt.json",
+            "bytes": 1826
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/__pycache__/trajectory_execution.cpython-313.pyc",
+            "bytes": 37020
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/__pycache__/robot_resources.cpython-313.pyc",
+            "bytes": 57818
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/calibrate_workspace.py",
+            "bytes": 230468
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_plan_store.py",
+            "bytes": 2651
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/motion_commands.py",
+            "bytes": 5571
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_geometry.json",
+            "bytes": 3030
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_collision.py",
+            "bytes": 22360
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/so101_collision_geometry.json",
+            "bytes": 326689
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_resources.py",
+            "bytes": 37172
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/provenance.json",
+            "bytes": 745
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/grasp_coverage.py",
+            "bytes": 2530
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/trajectory_execution.py",
+            "bytes": 25319
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/ik.py",
+            "bytes": 11347
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/fk.py",
+            "bytes": 11646
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/recording.py",
+            "bytes": 2197
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_geometry.py",
+            "bytes": 18363
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/camd_client.py",
+            "bytes": 4416
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_camera.py",
+            "bytes": 5535
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_planning.py",
+            "bytes": 12537
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/robot_motion.py",
+            "bytes": 5348
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/gripper/60-wrist.jpg",
+            "bytes": 76672
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/gripper/0-wrist.jpg",
+            "bytes": 77536
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/gripper/30-wrist.jpg",
+            "bytes": 78696
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/gripper/README.md",
+            "bytes": 145
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/gripper/15-wrist.jpg",
+            "bytes": 78632
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/calibration/ready.json",
+            "bytes": 4353
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/config/motors/arm-009.json",
+            "bytes": 771
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/calibration/20261012T180239_888325133/workspace_map.npz",
+            "bytes": 6613049
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/calibration/20261012T180239_888325133/report.json",
+            "bytes": 6459
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/calibration/20261012T180239_888325133/workspace_undistorted.png",
+            "bytes": 1018726
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/calibration/20261012T180239_888325133/workspace_map.json",
+            "bytes": 1456
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/calibration/20261012T180239_888325133/intrinsics.json",
+            "bytes": 2123
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/__pycache__/recording.cpython-313.pyc",
+            "bytes": 4516
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/__pycache__/calibrate_workspace.cpython-313.pyc",
+            "bytes": 274237
+          },
+          {
+            "path": "8d1c691e-8a59-4d09-b64f-b8e70986807f/tools/__pycache__/fk.cpython-313.pyc",
+            "bytes": 15030
+          }
+        ]
+      }
+    ]
+  }
+]

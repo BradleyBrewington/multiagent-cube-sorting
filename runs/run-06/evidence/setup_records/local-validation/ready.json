@@ -1,0 +1,26 @@
+{
+  "timelapse": {
+    "production_recording_started": true
+  },
+  "starting_order": [
+    3,
+    4,
+    1,
+    2
+  ],
+  "state": "running",
+  "run_id": "d7e42c7c-010e-4d66-bf09-8564f8017b28",
+  "initial_prompts_verified": true,
+  "started_at": "2026-11-20 12:38:11.605466-05:00",
+  "deadline": "2026-11-20 16:38:11.605466-05:00",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "arms": [
+    "arm-003",
+    "arm-004",
+    "arm-008",
+    "arm-009"
+  ],
+  "communication_mode": "group",
+  "source_archive": "C:/Users/bmbre/Downloads/ArmFarm-experiment-2026-11-20-repeat5-raw"
+}

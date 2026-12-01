@@ -1,0 +1,15 @@
+{
+  "id": "82fd3547-bfb1-4a4b-a08e-81728d9975fd",
+  "arms": [
+    "arm-003"
+  ],
+  "loop": "messages",
+  "name": "Astra arm-003",
+  "task": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "criteria": "Move the numbered cubes in order from left to right. No additional feedback or help will be given",
+  "database": false,
+  "provider": "codex",
+  "communication": true
+}

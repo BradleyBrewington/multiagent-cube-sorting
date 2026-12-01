@@ -1,0 +1,285 @@
+{
+  "arm": "arm-009",
+  "path": "/var/lib/armfarm/stations/armfarm/pen-staging/496d1558-b386-45b9-b7b4-629555f3e1e6/76ea6a5d-b60e-4f2b-9711-74e222fe4814",
+  "expected": {
+    "TOOLS.md": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+    "instructions.example.md": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+    "tools/ik.py": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0",
+    "tools/fk.py": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d",
+    "tools/camd_client.py": "9ab32bf1c30df1cda6dfe85938093ed1a739a16f1eb1205bc3aed6e260b522a7",
+    "tools/recording.py": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6",
+    "tools/calibrate_workspace.py": "d319c32a1275769910233fd55adfb1579185d641fecbcfb03b312f935c10bcda",
+    "tools/provenance.json": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a",
+    "tools/grasp_coverage.py": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518",
+    "README.md": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+    "robot.py": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c",
+    "robot_resources.py": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+    "calibration-evidence.json": "87c765bc329ca4aa1b0cd8e049e23495001f5d0a6f663d0fc273ba4f7681bcda",
+    "camera-coordinate-reference.png": "42b383c12e0464d700bdc37bd37d05430a1fff9239cb804be4f50a603f3002d4",
+    "jaw-axis-evidence.json": "0ed345ae6833b9c46d1375562378c43c2e8e2f2ff978aa654d282ebdd4acd8c4",
+    "robot_geometry.json": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+    "gripper/0-wrist.jpg": "10c3e4a020ff27afef43c1f2f6f468bed686b6fca439eb7e8455c126ceb17317",
+    "gripper/15-wrist.jpg": "9cf5680535b3b686b48d88cf0ead644a830c41e6688e5d2dd1e8d0344ffac639",
+    "gripper/30-wrist.jpg": "4c0850d580775529bb88bb95531562e54f7f58271d816a933086d98cac72e653",
+    "gripper/60-wrist.jpg": "ee3e8b639859312271e62205fc574887ece50d86f492dafd5ab7e55aff873a7c",
+    "gripper/README.md": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+    "ROBOT_RESOURCES.md": "5784aa41d4b968fa3f460db5b2be809bc21c280ae1b9f227943ebb54c3ae431e",
+    "tools/robot_resources.py": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+    "tools/robot_geometry.json": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+    "connection.json": "39bd083330758eca51b0c122994155997ec247ab202f8591d9802676bcf7e06d",
+    "motion_commands.py": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda",
+    "robot_camera.py": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf",
+    "robot_collision.py": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755",
+    "robot_geometry.py": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e",
+    "robot_motion.py": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558",
+    "robot_plan_store.py": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5",
+    "robot_planning.py": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711",
+    "so101_collision_geometry.json": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+    "trajectory_execution.py": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e",
+    "tools/motion_commands.py": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda",
+    "tools/robot_camera.py": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf",
+    "tools/robot_collision.py": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755",
+    "tools/robot_geometry.py": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e",
+    "tools/robot_motion.py": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558",
+    "tools/robot_plan_store.py": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5",
+    "tools/robot_planning.py": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711",
+    "tools/so101_collision_geometry.json": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+    "tools/trajectory_execution.py": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e",
+    "AGENTS.md": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+    "SORTING_TOOLS.md": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+    "capabilities.json": "ae129c71b6c1f01ce513d1d574e0e1b680f6fc4d33067a3d5822c05ca26869b4",
+    "sorting-acceptance-evidence.json": "c9842ebcb7ee5783b561f422b547565833d5f9faec69e0cfd62a701e3bf7e7c5",
+    "calibration/20261012T180239_888325133/report.json": "32044f433e6c6322e1ee408d27e014265c95d07b37b71c42a57718f0925ce0ae",
+    "config/motors/arm-009.json": "5b1cd40fb963bbc4b7e3a2e0eb620016481451fac37231a6db143112da6151ce",
+    "calibration/20261012T180239_888325133/workspace_map.json": "d4d78766f203fddd7e63bb3343ebf0ec7f98b707d7ef6ad32b46d7e3e8b5f90d",
+    "home_pose.json": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+    "calibration/20261012T180239_888325133/workspace_undistorted.png": "2dcd7a15d7fb5364404a6b7c9eaabb4b693a93103fc554143e6ac2111c407d12",
+    "calibration/20261012T180239_888325133/intrinsics.json": "fd598f1ca8b9402ab8342f08eb138eb86d6c4fb6045e884e35f8a6c9d6e5084c",
+    "calibration/ready.json": "7c782ff1cdc3680e847aacde537ef0cc1e7e3c56c0fd4ab7ac4feb147ca648f4",
+    "calibration/20261012T180239_888325133/workspace_map.npz": "d02d2b929b8b9858146686f70ec57ea2753d31080e9de2aee8ae205906b6ae40"
+  },
+  "files": {
+    "AGENTS.md": {
+      "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+      "bytes": 145
+    },
+    "README.md": {
+      "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+      "bytes": 4563
+    },
+    "ROBOT_RESOURCES.md": {
+      "sha256": "5784aa41d4b968fa3f460db5b2be809bc21c280ae1b9f227943ebb54c3ae431e",
+      "bytes": 10844
+    },
+    "SORTING_TOOLS.md": {
+      "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+      "bytes": 4563
+    },
+    "TOOLS.md": {
+      "sha256": "bcf97f699afe640cce7b77ed48ea49f96628b3f4f96f55b7a1aeb8b83b1a3d4a",
+      "bytes": 4563
+    },
+    "calibration/20261012T180239_888325133/intrinsics.json": {
+      "sha256": "fd598f1ca8b9402ab8342f08eb138eb86d6c4fb6045e884e35f8a6c9d6e5084c",
+      "bytes": 2123
+    },
+    "calibration/20261012T180239_888325133/report.json": {
+      "sha256": "32044f433e6c6322e1ee408d27e014265c95d07b37b71c42a57718f0925ce0ae",
+      "bytes": 6459
+    },
+    "calibration/20261012T180239_888325133/workspace_map.json": {
+      "sha256": "d4d78766f203fddd7e63bb3343ebf0ec7f98b707d7ef6ad32b46d7e3e8b5f90d",
+      "bytes": 1456
+    },
+    "calibration/20261012T180239_888325133/workspace_map.npz": {
+      "sha256": "d02d2b929b8b9858146686f70ec57ea2753d31080e9de2aee8ae205906b6ae40",
+      "bytes": 6613049
+    },
+    "calibration/20261012T180239_888325133/workspace_undistorted.png": {
+      "sha256": "2dcd7a15d7fb5364404a6b7c9eaabb4b693a93103fc554143e6ac2111c407d12",
+      "bytes": 1018726
+    },
+    "calibration/ready.json": {
+      "sha256": "7c782ff1cdc3680e847aacde537ef0cc1e7e3c56c0fd4ab7ac4feb147ca648f4",
+      "bytes": 4353
+    },
+    "calibration-evidence.json": {
+      "sha256": "87c765bc329ca4aa1b0cd8e049e23495001f5d0a6f663d0fc273ba4f7681bcda",
+      "bytes": 7277
+    },
+    "camera-coordinate-reference.png": {
+      "sha256": "42b383c12e0464d700bdc37bd37d05430a1fff9239cb804be4f50a603f3002d4",
+      "bytes": 185868
+    },
+    "capabilities.json": {
+      "sha256": "ae129c71b6c1f01ce513d1d574e0e1b680f6fc4d33067a3d5822c05ca26869b4",
+      "bytes": 889
+    },
+    "config/motors/arm-009.json": {
+      "sha256": "5b1cd40fb963bbc4b7e3a2e0eb620016481451fac37231a6db143112da6151ce",
+      "bytes": 771
+    },
+    "connection.json": {
+      "sha256": "39bd083330758eca51b0c122994155997ec247ab202f8591d9802676bcf7e06d",
+      "bytes": 49
+    },
+    "gripper/0-wrist.jpg": {
+      "sha256": "10c3e4a020ff27afef43c1f2f6f468bed686b6fca439eb7e8455c126ceb17317",
+      "bytes": 77536
+    },
+    "gripper/15-wrist.jpg": {
+      "sha256": "9cf5680535b3b686b48d88cf0ead644a830c41e6688e5d2dd1e8d0344ffac639",
+      "bytes": 78632
+    },
+    "gripper/30-wrist.jpg": {
+      "sha256": "4c0850d580775529bb88bb95531562e54f7f58271d816a933086d98cac72e653",
+      "bytes": 78696
+    },
+    "gripper/60-wrist.jpg": {
+      "sha256": "ee3e8b639859312271e62205fc574887ece50d86f492dafd5ab7e55aff873a7c",
+      "bytes": 76672
+    },
+    "gripper/README.md": {
+      "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+      "bytes": 145
+    },
+    "home_pose.json": {
+      "sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+      "bytes": 340
+    },
+    "instructions.example.md": {
+      "sha256": "f8110d25f28473f6e25e5be5d334cafdd0dfdb65e16a0308d93ad16239b4b0ce",
+      "bytes": 145
+    },
+    "jaw-axis-evidence.json": {
+      "sha256": "0ed345ae6833b9c46d1375562378c43c2e8e2f2ff978aa654d282ebdd4acd8c4",
+      "bytes": 1648
+    },
+    "motion_commands.py": {
+      "sha256": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda",
+      "bytes": 5571
+    },
+    "robot.py": {
+      "sha256": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c",
+      "bytes": 6021
+    },
+    "robot_camera.py": {
+      "sha256": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf",
+      "bytes": 5535
+    },
+    "robot_collision.py": {
+      "sha256": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755",
+      "bytes": 22360
+    },
+    "robot_geometry.json": {
+      "sha256": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+      "bytes": 3030
+    },
+    "robot_geometry.py": {
+      "sha256": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e",
+      "bytes": 18363
+    },
+    "robot_motion.py": {
+      "sha256": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558",
+      "bytes": 5348
+    },
+    "robot_plan_store.py": {
+      "sha256": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5",
+      "bytes": 2651
+    },
+    "robot_planning.py": {
+      "sha256": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711",
+      "bytes": 12537
+    },
+    "robot_resources.py": {
+      "sha256": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+      "bytes": 37172
+    },
+    "so101_collision_geometry.json": {
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "bytes": 326689
+    },
+    "sorting-acceptance-evidence.json": {
+      "sha256": "c9842ebcb7ee5783b561f422b547565833d5f9faec69e0cfd62a701e3bf7e7c5",
+      "bytes": 704
+    },
+    "tools/calibrate_workspace.py": {
+      "sha256": "d319c32a1275769910233fd55adfb1579185d641fecbcfb03b312f935c10bcda",
+      "bytes": 230468
+    },
+    "tools/camd_client.py": {
+      "sha256": "9ab32bf1c30df1cda6dfe85938093ed1a739a16f1eb1205bc3aed6e260b522a7",
+      "bytes": 4416
+    },
+    "tools/fk.py": {
+      "sha256": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d",
+      "bytes": 11646
+    },
+    "tools/grasp_coverage.py": {
+      "sha256": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518",
+      "bytes": 2530
+    },
+    "tools/ik.py": {
+      "sha256": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0",
+      "bytes": 11347
+    },
+    "tools/motion_commands.py": {
+      "sha256": "976ce31d1bd21e98af4cb0da3d8a7bc36f3e4225bbbdc0489c1d266687549eda",
+      "bytes": 5571
+    },
+    "tools/provenance.json": {
+      "sha256": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a",
+      "bytes": 745
+    },
+    "tools/recording.py": {
+      "sha256": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6",
+      "bytes": 2197
+    },
+    "tools/robot_camera.py": {
+      "sha256": "bd630dd8873c7e38a5557a84ac345f785366c7082322bf7e3451756a08c2dfcf",
+      "bytes": 5535
+    },
+    "tools/robot_collision.py": {
+      "sha256": "b92de3a83b114113c2cafd611990a3074dafd02480ccaf731166fa21836ec755",
+      "bytes": 22360
+    },
+    "tools/robot_geometry.json": {
+      "sha256": "aee071433bb23b7383aabd8e58f1e0547c47ec412e3c25588ee2a7f76e98f59e",
+      "bytes": 3030
+    },
+    "tools/robot_geometry.py": {
+      "sha256": "de439cc59a59c939ad6b14401493982507ab482b5f207a6907ec43106b69276e",
+      "bytes": 18363
+    },
+    "tools/robot_motion.py": {
+      "sha256": "803cf92dbc25a9816339b146a1f294f1440581f219211e6406fba30b88581558",
+      "bytes": 5348
+    },
+    "tools/robot_plan_store.py": {
+      "sha256": "c77a1e25e466844514fb4b330ece599a85cedba0516db867d28db54d49a269f5",
+      "bytes": 2651
+    },
+    "tools/robot_planning.py": {
+      "sha256": "b6e23b083df17e921991a5606f42446b7b84d3189b5ba721585894eebebd1711",
+      "bytes": 12537
+    },
+    "tools/robot_resources.py": {
+      "sha256": "d5f12246b6ac30e285f88c9da85fef929ae1ea6bc58008fee757f82293730948",
+      "bytes": 37172
+    },
+    "tools/so101_collision_geometry.json": {
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "bytes": 326689
+    },
+    "tools/trajectory_execution.py": {
+      "sha256": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e",
+      "bytes": 25319
+    },
+    "trajectory_execution.py": {
+      "sha256": "5e47c696d6765907c0ec659e94456a07157c9422e324fd84e92450ed7233356e",
+      "bytes": 25319
+    }
+  },
+  "baseline_sha256": "74ff9cc88226d9a173d050d3c360b8a09eb1905590e3e2a2354b64c2a2ee8836",
+  "fresh": true
+}
