@@ -1,0 +1,3 @@
+{'requested': {'shoulder_pan': 2.6645714174414934, 'shoulder_lift': 7.6354442637168765, 'elbow_flex': 12.499951692629258, 'wrist_flex': 59.881962967908294, 'wrist_roll': 28.0}, 'final': {'shoulder_pan': 2.681318681318681, 'shoulder_lift': 7.2967032967032965, 'elbow_flex': 12.43956043956044, 'wrist_flex': 59.69230769230769, 'wrist_roll': 27.912087912087912}}
+[0.2621992090566693, -0.0023576965693962535, 0.029594746772413236]
+{'episode': '20261119T195911-33edd486', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261119T195911-33edd486', 'frames': 181, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Descent segment complete; visually checking contact alignment before closure'}

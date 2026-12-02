@@ -1,0 +1,215 @@
+[
+  {
+    "root": "/opt/armfarm/reset-baseline",
+    "environment": "venv",
+    "code": 0,
+    "result": {
+      "root": "/opt/armfarm/reset-baseline",
+      "tests": {
+        "position_and_axis_ik": {
+          "ok": true,
+          "result": {
+            "position_error_m": 1.211102583528068e-14,
+            "axis_error_deg": 1.4787793334710982e-06,
+            "usable_kinematically": true,
+            "motion_commanded": false,
+            "collision_checked": false
+          },
+          "seconds": 0.9972737020000295
+        },
+        "geometry_and_planning_capabilities": {
+          "ok": true,
+          "result": {
+            "geometry": {
+              "camera_intrinsics": true,
+              "pixel_projection": "camera_extrinsics",
+              "tool_point": "profile_offset",
+              "aperture_axis": false,
+              "surface_reference": true,
+              "operating_limits": true
+            },
+            "planning": {
+              "configured": false,
+              "reason": "station_collision_configuration_missing"
+            },
+            "aperture_midpoint": {
+              "available": false,
+              "reason": "missing_opening_dependent_midpoint_calibration",
+              "offset_from_reference_tool_m": null,
+              "motion_commanded": false
+            },
+            "operating_limits": {
+              "wrist_roll": [
+                -45,
+                12
+              ]
+            }
+          },
+          "seconds": 0.005057868000221788
+        },
+        "pixel_projection": {
+          "ok": true,
+          "result": {
+            "xyz_m": [
+              0.2623636018368462,
+              0.018582778866618722,
+              0.0
+            ],
+            "frame": "base_link",
+            "plane_z_m": 0,
+            "pixel_noise_covariance_m2": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "absolute_position_uncertainty_m": null,
+            "height_is_caller_supplied": true,
+            "uncertainty_excludes": [
+              "camera_calibration",
+              "plane_height",
+              "tool_reference",
+              "joint_kinematics"
+            ],
+            "motion_commanded": false
+          },
+          "seconds": 0.025180085999863877
+        }
+      }
+    }
+  },
+  {
+    "root": "/opt/armfarm/reset-baseline",
+    "environment": "ik-venv",
+    "code": 0,
+    "result": {
+      "root": "/opt/armfarm/reset-baseline",
+      "tests": {
+        "placo_ik_fk_roundtrip": {
+          "ok": true,
+          "result": {
+            "target_m": {
+              "x": 0.23853634882334732,
+              "y": -0.035222540886593566,
+              "z": 0.056351180018947594
+            },
+            "joints": {
+              "shoulder_pan": 10.000004165401105,
+              "shoulder_lift": -30.000000093901885,
+              "elbow_flex": 45.000000064232076,
+              "wrist_flex": 45.00000016416638,
+              "wrist_roll": -0.0001067158676785307
+            },
+            "fk_residual_m": 2.338113975345674e-10
+          },
+          "seconds": 0.2045671560001665
+        }
+      }
+    }
+  },
+  {
+    "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace",
+    "environment": "venv",
+    "code": 0,
+    "result": {
+      "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace",
+      "tests": {
+        "position_and_axis_ik": {
+          "ok": true,
+          "result": {
+            "position_error_m": 6.195793231144224e-14,
+            "axis_error_deg": 0.0,
+            "usable_kinematically": true,
+            "motion_commanded": false,
+            "collision_checked": false
+          },
+          "seconds": 0.4385557110001628
+        },
+        "geometry_and_planning_capabilities": {
+          "ok": false,
+          "error": "module 'robot_resources' has no attribute 'geometry_capabilities'",
+          "seconds": 0.004888242000106402
+        },
+        "pixel_projection": {
+          "ok": true,
+          "result": {
+            "xyz_m": [
+              0.2710339148317712,
+              0.02572271959772049,
+              0.0
+            ],
+            "frame": "base_link",
+            "plane_z_m": 0,
+            "pixel_noise_covariance_m2": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "absolute_position_uncertainty_m": null,
+            "height_is_caller_supplied": true,
+            "uncertainty_excludes": [
+              "camera_calibration",
+              "plane_height",
+              "tool_reference",
+              "joint_kinematics"
+            ],
+            "motion_commanded": false
+          },
+          "seconds": 0.01795549000007668
+        }
+      }
+    }
+  },
+  {
+    "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace",
+    "environment": "ik-venv",
+    "code": 0,
+    "result": {
+      "root": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace",
+      "tests": {
+        "placo_ik_fk_roundtrip": {
+          "ok": true,
+          "result": {
+            "target_m": {
+              "x": 0.23853634882334732,
+              "y": -0.035222540886593566,
+              "z": 0.056351180018947594
+            },
+            "joints": {
+              "shoulder_pan": 10.000004165401105,
+              "shoulder_lift": -30.000000093901885,
+              "elbow_flex": 45.000000064232076,
+              "wrist_flex": 45.00000016416638,
+              "wrist_roll": -0.0001067158676785307
+            },
+            "fk_residual_m": 2.338113975345674e-10
+          },
+          "seconds": 0.16095981199987364
+        }
+      }
+    }
+  }
+]

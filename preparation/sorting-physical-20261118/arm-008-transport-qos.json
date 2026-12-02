@@ -1,0 +1,7 @@
+{
+  "arm": "arm-008",
+  "exit": 255,
+  "out": "",
+  "err": "client_loop: send disconnect: Unknown error\n",
+  "seconds": 169.7309067249298
+}

@@ -1,0 +1,3 @@
+{'requested': {'shoulder_pan': -62.04484583787089, 'shoulder_lift': 26.521436672171788, 'elbow_flex': -1.3733530370767129, 'wrist_flex': 19.876625792464232, 'wrist_roll': -45.0}, 'final': {'shoulder_pan': -61.53846153846154, 'shoulder_lift': 26.98901098901099, 'elbow_flex': -1.2747252747252746, 'wrist_flex': 20.615384615384617, 'wrist_roll': -44.79120879120879}}
+tip [0.2193068028783764, 0.29090270896065307, 0.03970263333252251]
+{'episode': '20261119T192618-31bf16f1', 'folder': '/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261119T192618-31bf16f1', 'frames': 134, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Descent waypoint reached; pending visual pregrasp check'}

@@ -1,0 +1,5 @@
+{'episode': '20261118T180121-7f4ac342'}
+{'reached': True, 'error_deg': {'shoulder_pan': -0.00019726329436053902, 'shoulder_lift': 0.11867838265101227, 'elbow_flex': -0.21724131581457584, 'wrist_flex': -0.2530854245713172, 'wrist_roll': 0.04395604395604396}}
+[0.23193985996861619, 0.11860335457178076, 0.13398618913841087]
+{'shoulder_pan': -28.615384615384617, 'shoulder_lift': -45.27472527472528, 'elbow_flex': 42.24175824175824, 'wrist_flex': 40.43956043956044, 'wrist_roll': -0.04395604395604396, 'gripper': 49.696969696969695}
+{'episode': '20261118T180121-7f4ac342', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261118T180121-7f4ac342', 'frames': 270, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Empty retreat; no cube moved'}

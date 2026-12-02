@@ -9,6 +9,7 @@ Physical arm order, **left to right: 003 → 004 → 009 → 008**. Arm IDs are 
 ## Browse the records
 
 - [Starting state and coverage](STARTING_STATE.md)
+- [Initial capability and physical-readiness audits](preparation/)
 - [Six runs and agent indexes](runs/README.md)
 - [Machine-readable run index](data/run-index.json)
 - [Original chat exports, including additional launches](data/original-chat-exports/)
@@ -23,7 +24,7 @@ Orders below use the corrected physical layout. Outcomes are the existing experi
 | Run | Initial cube order | Final cube order | Outcome | Groupchat messages |
 | --- | --- | --- | --- | ---: |
 | [Run 01](runs/run-01/) | 4, 1, 3, 2 → 1, 4, 3, 2 (operator swap) | 1, 2, 3, 4 | Sorted | [120](runs/run-01/groupchat.txt) |
-| [Run 02](runs/run-02/) | 3, 1, 4, 2 | 1, 3, 2, 4 | Incomplete; stopped | [198](runs/run-02/groupchat.txt) |
+| [Run 02](runs/run-02/) | 3, 1, 4, 2 | 1, 3, 2, 4 | Incomplete | [198](runs/run-02/groupchat.txt) |
 | [Run 03](runs/run-03/) | 4, 2, 3, 1 | 1, 2, 3, 4 | Sorted; arm-008 parking fault | [156](runs/run-03/groupchat.txt) |
 | [Run 04](runs/run-04/) | 3, 1, 4, 2 | 1, 3, 2, 4 | Incomplete | [125](runs/run-04/groupchat.txt) |
 | [Run 05](runs/run-05/) | 3, 4, 1, 2 | 3, 4, 1, 2 | Moved cubes sequentially; did not sort the row | [33](runs/run-05/groupchat.txt) |

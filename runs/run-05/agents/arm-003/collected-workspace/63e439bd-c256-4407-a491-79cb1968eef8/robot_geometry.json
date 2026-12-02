@@ -1,0 +1,145 @@
+{
+  "camera_matrix": [
+    [
+      834.1823280549017,
+      0.0,
+      653.7149634522805
+    ],
+    [
+      0.0,
+      830.6941965646412,
+      366.73434478057726
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    -0.15956921063148805,
+    -0.1634168758310756,
+    0.0030571543310669346,
+    -0.005685455795857684,
+    0.293071105306516
+  ],
+  "image_size": [
+    1280,
+    720
+  ],
+  "robot_id": "arm-003",
+  "projection": {
+    "R_base_to_camera": [
+      [
+        0.018806376282299198,
+        0.9975966460194285,
+        0.06668772047322766
+      ],
+      [
+        0.9488183365984169,
+        0.0032242902023257303,
+        -0.31580590255298324
+      ],
+      [
+        -0.3152619297437319,
+        0.06921369664653065,
+        -0.9464773530575258
+      ]
+    ],
+    "t_base_to_camera_m": [
+      -0.03248946330662105,
+      -0.2534426434573389,
+      0.6299902069305215
+    ],
+    "camera_origin_base_m": [
+      0.43969396481702144,
+      -0.010375398814966706,
+      0.5183994289926213
+    ]
+  },
+  "provenance": "Own installed camera intrinsics and empty fixed-fingertip observations with actual measured joints. Nine fit and six heldout observations; original roles preserved. No object locations or dimensions used.",
+  "validation": {
+    "date": "2026-10-22",
+    "status": "experimental_pose_dependent_error_remains",
+    "fit_points": 9,
+    "held_out_points": 6,
+    "groups": {
+      "fit": {
+        "rms_px": 4.063029014943103,
+        "max_px": 5.963704233730112,
+        "errors": {
+          "cal-01": 3.2608864331390075,
+          "jaw-open-minus45": 5.963704233730112,
+          "cal-03": 3.064725244018633,
+          "cal-04": 2.57497353437986,
+          "cal-05": 5.018533006495692,
+          "cal-06": 4.5476077668819235,
+          "broad4": 2.597936742623667,
+          "broad7": 2.560660328572826,
+          "broad10": 5.213348095937116
+        }
+      },
+      "old_heldout": {
+        "rms_px": 9.591354222788839,
+        "max_px": 14.83986340991873,
+        "errors": {
+          "jaw-heldout": 6.907980482295298,
+          "cal-08": 5.919622581605648,
+          "cal-10": 14.83986340991873,
+          "cal-11": 8.06180075606958
+        }
+      },
+      "new_heldout": {
+        "rms_px": 5.628501542790684,
+        "max_px": 6.536554721822836,
+        "errors": {
+          "broad14": 4.54241253113473,
+          "broad15": 6.536554721822836
+        }
+      }
+    },
+    "manual_label_uncertainty_px": "Approximately3px, new heldout15 approximately3-4px",
+    "source_observations_sha256": "4dc367dfcc8dd578077db864884daa4e20d4395ffdfc3b865bd1c45e495e495c",
+    "absolute_position_uncertainty_m": null,
+    "conditional_offset_sigma_m_if_iid_3px": [
+      0.002789,
+      0.003513,
+      0.004652
+    ],
+    "conditional_camera_depth_sigma_m_if_iid_3px": 0.009913,
+    "limitations": "Material pose-dependent registration error remains: old heldout RMS9.591px/max14.840px, new heldouts4.542/6.537px. Local noise approximation excludes model bias and is not a physical accuracy bound. No calibrated aperture direction, gap curve, contact center or table contact plane. Nominal joint kinematics; no motor-zero correction. Independent numerical replay does not establish physical accuracy."
+  },
+  "surface_reference": {
+    "name": "white tabletop",
+    "approximate_base_z_m": 0,
+    "status": "Provisional robot-base/table prior, not contact-calibrated. No guaranteed clearance.",
+    "method": "Nominal base/table relation; low empty-tool observations only.",
+    "observation_date": "2026-10-21"
+  },
+  "operating_limits_deg": {
+    "wrist_roll": [
+      -45,
+      12
+    ]
+  },
+  "operating_limits_provenance": "Intersection of observed empty-tool traversal and retained 2026-09-24 hardware restriction (-95 to +12 degrees). Tracking stop near +23 degrees reconfirmed without motor fault; do not probe or force past it.",
+  "tool_reference": {
+    "translation_from_urdf_m": [
+      -0.025422146609437642,
+      -0.01003076903366088,
+      -0.002183430708994135
+    ],
+    "definition": "Visually labeled fixed distal fingertip endpoint",
+    "orientation": "Nominal URDF axes with lateral aperture direction restored from this arm own jaw-axis-evidence.json.",
+    "date": "2026-10-22",
+    "aperture_axis_tool": [
+      0.8827607898283312,
+      0.4698227196950578,
+      0.0
+    ]
+  },
+  "sorting_review_20261118": {
+    "scope": "Current cameras, empty movement, parking; coarse geometry with visual alignment",
+    "limitations": "Nominal FK and visually labeled points are not external metrology. Projection is coarse. Table heights remain nominal priors; no arbitrary-path collision acceptance."
+  }
+}

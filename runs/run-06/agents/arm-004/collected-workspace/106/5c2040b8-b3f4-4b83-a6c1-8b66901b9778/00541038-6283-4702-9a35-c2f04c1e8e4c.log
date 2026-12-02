@@ -1,0 +1,6 @@
+{'episode': '20261120T121726-c30464f4'}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.62406015037594}}
+{'requested': {'shoulder_pan': 58.099256058469436, 'shoulder_lift': 31.415865741375164, 'elbow_flex': -22.798022364755347, 'wrist_flex': 16.411320044136403, 'wrist_roll': 20.0}, 'final': {'shoulder_pan': 58.15384615384615, 'shoulder_lift': 31.86813186813187, 'elbow_flex': -22.63736263736264, 'wrist_flex': 16.307692307692307, 'wrist_roll': 20.0}}
+{'requested': {'shoulder_pan': 58.099798890535396, 'shoulder_lift': 38.76241432301141, 'elbow_flex': -23.197554725718017, 'wrist_flex': 14.46806736458071, 'wrist_roll': 20.0}, 'final': {'shoulder_pan': 58.065934065934066, 'shoulder_lift': 39.07692307692308, 'elbow_flex': -23.692307692307693, 'wrist_flex': 14.461538461538462, 'wrist_roll': 20.0}}
+tip [0.24284515014260705, -0.3408048260815772, 0.07201503514995977]
+{'episode': '20261120T121726-c30464f4', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T121726-c30464f4', 'frames': 408, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Second approach for camera verification'}

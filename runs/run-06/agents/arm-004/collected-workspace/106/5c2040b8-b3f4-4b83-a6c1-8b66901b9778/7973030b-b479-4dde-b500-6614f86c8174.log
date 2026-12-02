@@ -1,0 +1,5 @@
+{'episode': '20261120T135734-8c87b7b5'}
+min_z 0.13773841332781328
+{'requested': {'shoulder_pan': 13.05, 'shoulder_lift': -92.66, 'elbow_flex': 80, 'wrist_flex': 25.23, 'wrist_roll': 39.43, 'gripper': 50}, 'final': {'shoulder_pan': 13.054945054945055, 'shoulder_lift': -92.43956043956044, 'elbow_flex': 80.3076923076923, 'wrist_flex': 25.36263736263736, 'wrist_roll': 39.51648351648352, 'gripper': 49.35064935064935}}
+faults {'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}
+{'episode': '20261120T135734-8c87b7b5', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T135734-8c87b7b5', 'frames': 350, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Sorted1,2,3,4 left-to-right, arm parked clear'}

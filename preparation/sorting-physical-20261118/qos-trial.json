@@ -1,0 +1,10 @@
+{
+  "vps": {
+    "changed": "/etc/armfarm-rental-public-relay/sshd_config",
+    "backup": "/var/backups/armfarm-sorting-20261118/public-sshd-before-qos.conf"
+  },
+  "gateway": {
+    "changed": "/etc/armfarm-rental-public-relay/client.conf",
+    "backup": "/var/backups/armfarm-sorting-20261118/public-client-before-qos.conf"
+  }
+}

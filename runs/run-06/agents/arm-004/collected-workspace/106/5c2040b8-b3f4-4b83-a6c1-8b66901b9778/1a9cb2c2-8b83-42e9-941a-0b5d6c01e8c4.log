@@ -1,0 +1,4 @@
+{'episode': '20261120T120407-9959ec93'}
+{'requested': {'shoulder_pan': -64.02382302199261, 'shoulder_lift': 48.478911621342455, 'elbow_flex': -43.477894888314644, 'wrist_flex': 25.027586933074375, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': -64.04395604395604, 'shoulder_lift': 51.20879120879121, 'elbow_flex': -43.56043956043956, 'wrist_flex': 25.186813186813186, 'wrist_roll': 29.846153846153847}}
+tip [0.2242996620808023, 0.3643529749855159, 0.06264889426287185]
+{'episode': '20261120T120407-9959ec93', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T120407-9959ec93', 'frames': 183, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Second test lift for camera verification'}

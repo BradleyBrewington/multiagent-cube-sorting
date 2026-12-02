@@ -1,0 +1,3 @@
+{'episode': '20261120T114120-102d2895'}
+{'requested': {'shoulder_pan': -80}, 'final': {'shoulder_pan': -78.72527472527473}}
+{'episode': '20261120T114120-102d2895', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T114120-102d2895', 'frames': 111, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Empty pan survey; no object contact'}

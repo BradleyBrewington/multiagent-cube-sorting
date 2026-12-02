@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/6f0725c6-61ed-43bd-8559-c5729cc4b1a5/50359d79-156a-45c2-a58b-d7c71a37f628/c6b950f0-07e1-41e4-aace-462f67a5c50a.py", line 4, in <module>
+    s=r.state(bus);sol=r.solve([.22,.07,.04],s['tip_axis_base'],s['joints'],s['limits'],roll=0);assert sol['usable_kinematically'];v=r.move(bus,sol['joints'],4,precision=True);print(json.dumps({'precision':v['precision'],'state':v['state']}))
+                                                                                                       ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

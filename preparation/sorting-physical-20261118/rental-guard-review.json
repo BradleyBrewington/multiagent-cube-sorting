@@ -1,0 +1,12 @@
+{
+  "at": 1795036291.7454646,
+  "previous_guards": {
+    "arm-003": "sorting-setup-20261118",
+    "arm-004": "sorting-setup-20261118",
+    "arm-008": "operator-hold-20261105:shoulder-pan-overcurrent",
+    "arm-009": "sorting-setup-20261118"
+  },
+  "new_guard": "sorting-ready-20261118:reserved-for-agents",
+  "public_rental_ready": false,
+  "basis": "Completed four-agent physical diagnostic b53a2da5-c142-4249-87fc-d3e045a19168; no faults; parked and released."
+}

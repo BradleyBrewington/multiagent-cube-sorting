@@ -1,0 +1,202 @@
+{
+  "status": "ready_for_visual_feedback_sorting_with_serialized_motion",
+  "arms": [
+    "arm-003",
+    "arm-004",
+    "arm-008",
+    "arm-009"
+  ],
+  "verified_at_unix": 1795036388.8122485,
+  "pilot_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+  "motion_diagnostics": {
+    "arm-003": {
+      "exit_code": 0,
+      "passed": true,
+      "operation": "092c15a3-5d5f-48be-aae5-41f31c68b381",
+      "episodes": [
+        {
+          "id": "20261118T150655-bdfc6270",
+          "state": "started",
+          "frames": null,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036015.1098475,
+          "success": null,
+          "finished": null,
+          "attempt_id": "092c15a3-5d5f-48be-aae5-41f31c68b381",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-003",
+          "operation_id": "092c15a3-5d5f-48be-aae5-41f31c68b381",
+          "pen_agent_id": "f4d0bbd6-fb70-4d7c-8103-bb2ae468a9b4",
+          "quality_flags": null,
+          "collector_name": "Launch check arm-003",
+          "training_ready": null,
+          "episode_purpose": "diagnostic"
+        },
+        {
+          "id": "20261118T150655-bdfc6270",
+          "state": "interrupted",
+          "frames": 105,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036015.1098475,
+          "success": null,
+          "finished": 1795036022.580352,
+          "attempt_id": "092c15a3-5d5f-48be-aae5-41f31c68b381",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-003",
+          "operation_id": "092c15a3-5d5f-48be-aae5-41f31c68b381",
+          "pen_agent_id": "f4d0bbd6-fb70-4d7c-8103-bb2ae468a9b4",
+          "quality_flags": [
+            "interrupted"
+          ],
+          "collector_name": "Launch check arm-003",
+          "training_ready": false,
+          "episode_purpose": "diagnostic"
+        }
+      ]
+    },
+    "arm-008": {
+      "exit_code": 0,
+      "passed": true,
+      "operation": "1dde9907-8192-4bc2-a4ae-c3120881bd60",
+      "episodes": [
+        {
+          "id": "20261118T150743-45bfdc5e",
+          "state": "started",
+          "frames": null,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036063.428612,
+          "success": null,
+          "finished": null,
+          "attempt_id": "1dde9907-8192-4bc2-a4ae-c3120881bd60",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-008",
+          "operation_id": "1dde9907-8192-4bc2-a4ae-c3120881bd60",
+          "pen_agent_id": "39d61f46-d283-4156-9ba0-4eef6186a92a",
+          "quality_flags": null,
+          "collector_name": "Launch check arm-008",
+          "training_ready": null,
+          "episode_purpose": "diagnostic"
+        },
+        {
+          "id": "20261118T150743-45bfdc5e",
+          "state": "interrupted",
+          "frames": 120,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036063.428612,
+          "success": null,
+          "finished": 1795036070.9276025,
+          "attempt_id": "1dde9907-8192-4bc2-a4ae-c3120881bd60",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-008",
+          "operation_id": "1dde9907-8192-4bc2-a4ae-c3120881bd60",
+          "pen_agent_id": "39d61f46-d283-4156-9ba0-4eef6186a92a",
+          "quality_flags": [
+            "interrupted"
+          ],
+          "collector_name": "Launch check arm-008",
+          "training_ready": false,
+          "episode_purpose": "diagnostic"
+        }
+      ]
+    },
+    "arm-009": {
+      "exit_code": 0,
+      "passed": true,
+      "operation": "cf6f2f08-8edf-4ead-8d4a-7caf72fe433c",
+      "episodes": [
+        {
+          "id": "20261118T150837-04ed72ac",
+          "state": "started",
+          "frames": null,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036117.8304684,
+          "success": null,
+          "finished": null,
+          "attempt_id": "cf6f2f08-8edf-4ead-8d4a-7caf72fe433c",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-009",
+          "operation_id": "cf6f2f08-8edf-4ead-8d4a-7caf72fe433c",
+          "pen_agent_id": "052698d4-bc24-42c0-af35-04d5968b5db2",
+          "quality_flags": null,
+          "collector_name": "Launch check arm-009",
+          "training_ready": null,
+          "episode_purpose": "diagnostic"
+        },
+        {
+          "id": "20261118T150837-04ed72ac",
+          "state": "interrupted",
+          "frames": 100,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036117.8304684,
+          "success": null,
+          "finished": 1795036125.0762947,
+          "attempt_id": "cf6f2f08-8edf-4ead-8d4a-7caf72fe433c",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-009",
+          "operation_id": "cf6f2f08-8edf-4ead-8d4a-7caf72fe433c",
+          "pen_agent_id": "052698d4-bc24-42c0-af35-04d5968b5db2",
+          "quality_flags": [
+            "interrupted"
+          ],
+          "collector_name": "Launch check arm-009",
+          "training_ready": false,
+          "episode_purpose": "diagnostic"
+        }
+      ]
+    },
+    "arm-004": {
+      "exit_code": 0,
+      "passed": true,
+      "operation": "8d5a40a2-4130-4b78-8ab6-668475f648dc",
+      "episodes": [
+        {
+          "id": "20261118T150933-3683ecef",
+          "state": "started",
+          "frames": null,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036173.7139971,
+          "success": null,
+          "finished": null,
+          "attempt_id": "8d5a40a2-4130-4b78-8ab6-668475f648dc",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-004",
+          "operation_id": "8d5a40a2-4130-4b78-8ab6-668475f648dc",
+          "pen_agent_id": "fd4f21dc-70cd-48ec-b89c-2c081a5eae2c",
+          "quality_flags": null,
+          "collector_name": "Launch check arm-004",
+          "training_ready": null,
+          "episode_purpose": "diagnostic"
+        },
+        {
+          "id": "20261118T150933-3683ecef",
+          "state": "interrupted",
+          "frames": 104,
+          "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+          "started": 1795036173.7139971,
+          "success": null,
+          "finished": 1795036181.0618646,
+          "attempt_id": "8d5a40a2-4130-4b78-8ab6-668475f648dc",
+          "pen_run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+          "designation": "arm-004",
+          "operation_id": "8d5a40a2-4130-4b78-8ab6-668475f648dc",
+          "pen_agent_id": "fd4f21dc-70cd-48ec-b89c-2c081a5eae2c",
+          "quality_flags": [
+            "interrupted"
+          ],
+          "collector_name": "Launch check arm-004",
+          "training_ready": false,
+          "episode_purpose": "diagnostic"
+        }
+      ]
+    }
+  },
+  "shared_area_released": true,
+  "public_rental": "reserved_for_sorting_agents",
+  "limitations": [
+    "No simultaneous motion in overlapping area",
+    "No commissioned collision planner or common table transform",
+    "Table heights remain nominal priors; visually align final approach",
+    "No cube grasp or sorting success claimed"
+  ],
+  "recorder_note": "Pilot did not explicitly close automatic recording; diagnostic episodes remain interrupted and training_ready=false. The future pilot template now explicitly closes diagnostics. Historical receipts were not rewritten."
+}

@@ -1,0 +1,5 @@
+minheight 0.17745833375438017
+{'requested': {'shoulder_pan': 5.646497623480626, 'shoulder_lift': -70.88035194386768, 'elbow_flex': 34.224688640052854, 'wrist_flex': 66.77698405099805, 'wrist_roll': 16.0}, 'final': {'shoulder_pan': 5.934065934065934, 'shoulder_lift': -71.16483516483517, 'elbow_flex': 34.24175824175824, 'wrist_flex': 66.94505494505495, 'wrist_roll': 15.956043956043956}}
+minheight 0.14998608274744724
+{'requested': {'shoulder_pan': 55.86332607296045, 'shoulder_lift': -10.63701276681757, 'elbow_flex': 11.982525373857307, 'wrist_flex': 28.695246511442424, 'wrist_roll': 16.0}, 'final': {'shoulder_pan': 56.043956043956044, 'shoulder_lift': -10.417582417582418, 'elbow_flex': 12.351648351648352, 'wrist_flex': 28.703296703296704, 'wrist_roll': 15.956043956043956}}
+{'episode': '20261119T170808-aba250e0', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T170808-aba250e0', 'frames': 749, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'High transfer toward left handoff; placement pending'}

@@ -1,0 +1,18 @@
+{'episode': '20261120T131810-25ebc3fa'}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/4d932e9e-c2c5-4a14-a85a-65088288be54/7de74800-d7bd-481a-9438-fbae4dd7eb0d.py", line 4, in <module>
+    print(r.move(b,{'gripper':0},2,precision=True))
+          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/4d932e9e-c2c5-4a14-a85a-65088288be54/robot_resources.py", line 271, in move
+    settle_position(bus, target)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/4d932e9e-c2c5-4a14-a85a-65088288be54/robot_resources.py", line 205, in settle_position
+    return {"requested": dict(wanted), "final": dict(bus.sync_read("Present_Position", list(wanted)))}
+                                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/4d932e9e-c2c5-4a14-a85a-65088288be54/tools/calibrate_workspace.py", line 1277, in read
+    return original(*args, **kwargs)
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/utils/decorators.py", line 29, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/motors/motors_bus.py", line 1157, in sync_read
+    model = next(iter(models))
+StopIteration

@@ -1,0 +1,176 @@
+{
+  "state": "complete",
+  "started_at_utc": "2026-09-23T16:14:56.316561+00:00",
+  "mode": "top_camera_intrinsics_and_2d_table_map",
+  "trajectory": {
+    "samples": 3465,
+    "duration_seconds": 70.2158626700002,
+    "largest_recording_gap_seconds": 0.8411603739998554,
+    "sha256": "1579755c677cfe5127282db77545b60802f5ba2ef605dcb5a62d49b97334cc09",
+    "gripper_override": {
+      "recorded_hold_percent": 7.058001397624039,
+      "closed_target_percent": 0.0,
+      "release_open_percent": 44.72396925227114,
+      "method": "Rebase opening progression; retain release timing"
+    },
+    "replay_duration_seconds": 47.07615787250006,
+    "timing": "Recorded relative timestamps and initial still time retained; final stationary tail skipped; exact endpoint retained"
+  },
+  "target_clamping": {
+    "elbow_flex": {
+      "targets": 3467,
+      "requested_min": 96.74725274725274,
+      "requested_max": 97.18681318681318,
+      "commanded_min": 96.65934065934066,
+      "commanded_max": 96.65934065934066
+    }
+  },
+  "initial_joints": {
+    "shoulder_pan": 13.274725274725276,
+    "shoulder_lift": -92.92307692307692,
+    "elbow_flex": 82.15384615384616,
+    "wrist_flex": 24.923076923076923,
+    "wrist_roll": 21.582417582417584,
+    "gripper": 44.39805149617258
+  },
+  "attempt": 1,
+  "active_attempt": "attempts/0001",
+  "photos": {
+    "pose_1": {
+      "detected_corners": 63,
+      "image": "captures/pose_1_top.png"
+    },
+    "pose_2": {
+      "detected_corners": 63,
+      "image": "captures/pose_2_top.png"
+    },
+    "pose_3": {
+      "detected_corners": 63,
+      "image": "captures/pose_3_top.png"
+    }
+  },
+  "cameras": {
+    "top": {
+      "status": "estimated",
+      "model": "opencv_pinhole",
+      "camera_matrix": [
+        [
+          834.1823280549017,
+          0.0,
+          653.7149634522805
+        ],
+        [
+          0.0,
+          830.6941965646412,
+          366.73434478057726
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        -0.15956921063148805,
+        -0.1634168758310756,
+        0.0030571543310669346,
+        -0.005685455795857684,
+        0.293071105306516
+      ],
+      "dist_coeff_order": [
+        "k1",
+        "k2",
+        "p1",
+        "p2",
+        "k3"
+      ],
+      "fitted_distortion_terms": [
+        "k1",
+        "k2",
+        "p1",
+        "p2",
+        "k3"
+      ],
+      "fixed_zero_terms": [],
+      "image_size": [
+        1280,
+        720
+      ],
+      "rms_px": 0.6856669727053644,
+      "per_view_rms_px": [
+        0.7298305034637451,
+        0.2737642228603363,
+        0.551709771156311,
+        0.4889686405658722,
+        0.7376459836959839,
+        0.5667710304260254,
+        0.4335270822048187,
+        0.3149277865886688,
+        0.4876052737236023,
+        0.37268659472465515,
+        0.2728269696235657,
+        0.28105291724205017,
+        0.2731175422668457,
+        0.35241517424583435,
+        1.6526374816894531,
+        0.577773928642273,
+        0.41466024518013,
+        1.761899709701538,
+        0.38695988059043884,
+        0.31939876079559326,
+        0.4974542558193207
+      ],
+      "board_normal_span_deg": 33.69652235372935,
+      "views": 21,
+      "board": {
+        "inner_corners": [
+          9,
+          7
+        ],
+        "square_m": 0.02
+      },
+      "validation": "Estimated from this run's photos; reprojection error is not independent accuracy validation.",
+      "camera": "top",
+      "device": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+      "calibrated_at_utc": "2026-09-23T16:16:13.577797+00:00",
+      "optical_controls": {
+        "before": {},
+        "during_capture": {}
+      }
+    }
+  },
+  "workspace_map": "workspace_map.npz",
+  "map_reprojection_rms_px": 0.24699494721135984,
+  "extra_view_errors": [],
+  "final_joints": {
+    "shoulder_pan": 13.45054945054945,
+    "shoulder_lift": -92.92307692307692,
+    "elbow_flex": 83.47252747252747,
+    "wrist_flex": 24.923076923076923
+  },
+  "successful_attempt": "attempts/0001",
+  "calibration_accepted": true,
+  "coordinate_frame": "checkerboard_table",
+  "robot_alignment": "not_calibrated",
+  "height": "not_measured",
+  "finished_at_utc": "2026-09-23T16:16:20.308193+00:00",
+  "home_reached": true,
+  "home_joints": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex"
+  ],
+  "home_error_degrees": {
+    "shoulder_pan": 0.395604395604396,
+    "shoulder_lift": 0.2637362637362628,
+    "elbow_flex": 3.4725274725274744,
+    "wrist_flex": 0.3076923076923066
+  },
+  "physical_stops": {
+    "wrist_roll": [
+      null,
+      22.928571428571427
+    ]
+  }
+}

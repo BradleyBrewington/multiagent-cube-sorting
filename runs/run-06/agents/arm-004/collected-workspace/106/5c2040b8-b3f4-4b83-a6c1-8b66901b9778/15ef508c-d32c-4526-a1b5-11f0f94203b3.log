@@ -1,0 +1,11 @@
+{'episode': '20261120T115830-715fc1f9'}
+{'requested': {'shoulder_pan': -65, 'wrist_roll': 0}, 'final': {'shoulder_pan': -64.04395604395604, 'wrist_roll': 0.3956043956043956}}
+{'requested': {'shoulder_pan': -65.77759201600733, 'shoulder_lift': 34.0842319887044, 'elbow_flex': -35.11126427354263, 'wrist_flex': 36.063933642744686, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -64.74725274725274, 'shoulder_lift': 34.68131868131868, 'elbow_flex': -32.043956043956044, 'wrist_flex': 35.64835164835165, 'wrist_roll': 0.3956043956043956}}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/15ef508c-d32c-4526-a1b5-11f0f94203b3.py", line 11, in <module>
+    go(b,[.180,.363,.11],tilt=55,sec=5)
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/15ef508c-d32c-4526-a1b5-11f0f94203b3.py", line 7, in go
+    if max(abs(out['final'][j]-v) for j,v in out['requested'].items())>3: raise RuntimeError('Tracking deviation')
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Tracking deviation

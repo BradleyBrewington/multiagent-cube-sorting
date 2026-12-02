@@ -1,0 +1,5 @@
+{'episode': '20261120T134300-ccfd1120'}
+{'requested': {'shoulder_pan': -61.89316647072588, 'shoulder_lift': 29.888945481718682, 'elbow_flex': -36.14501746665962, 'wrist_flex': 51.265719404716364, 'wrist_roll': 75.0}, 'final': {'shoulder_pan': -62.10989010989011, 'shoulder_lift': 30.197802197802197, 'elbow_flex': -36.35164835164835, 'wrist_flex': 51.38461538461539, 'wrist_roll': 75.03296703296704}}
+{'requested': {'shoulder_pan': -61.89274678153112, 'shoulder_lift': 37.71774263458756, 'elbow_flex': -39.81370856522354, 'wrist_flex': 52.10548006582041, 'wrist_roll': 75.0}, 'final': {'shoulder_pan': -61.582417582417584, 'shoulder_lift': 37.934065934065934, 'elbow_flex': -39.42857142857143, 'wrist_flex': 52.26373626373626, 'wrist_roll': 75.03296703296704}}
+tip [0.21712392947688475, 0.31816487204567717, 0.07194050878528918]
+{'episode': '20261120T134300-ccfd1120', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T134300-ccfd1120', 'frames': 372, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Inspect aligned pregrasp before contact'}

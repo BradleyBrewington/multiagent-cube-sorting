@@ -1,0 +1,10 @@
+{'episode': '20261120T120140-a9f7df76'}
+{'requested': {'shoulder_pan': -63.965526226080264, 'shoulder_lift': 22.87514824016047, 'elbow_flex': -13.85103714272841, 'wrist_flex': 31.020148340739286, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -64.13186813186813, 'shoulder_lift': 28.52747252747253, 'elbow_flex': -13.582417582417582, 'wrist_flex': 31.86813186813187, 'wrist_roll': 0.3956043956043956}}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/8bbe4fa0-5122-464f-b675-e530f5981b4a.py", line 10, in <module>
+    go(b,[.180,.335,.09],tilt=50,sec=4)
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/8bbe4fa0-5122-464f-b675-e530f5981b4a.py", line 7, in go
+    if max(abs(out['final'][j]-v) for j,v in out['requested'].items())>4: raise RuntimeError('Tracking deviation')
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Tracking deviation

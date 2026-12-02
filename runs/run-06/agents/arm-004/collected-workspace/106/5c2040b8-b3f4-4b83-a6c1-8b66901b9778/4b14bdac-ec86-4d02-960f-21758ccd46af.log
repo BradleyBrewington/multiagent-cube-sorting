@@ -1,0 +1,4 @@
+{'episode': '20261120T123249-9504d4b1'}
+{'requested': {'shoulder_pan': 60.74918621957903, 'shoulder_lift': 17.27473046771452, 'elbow_flex': -6.326127136996339, 'wrist_flex': 79.05167041271328, 'wrist_roll': 80.0}, 'final': {'shoulder_pan': 59.73626373626374, 'shoulder_lift': 17.53846153846154, 'elbow_flex': -6.197802197802198, 'wrist_flex': 79.34065934065934, 'wrist_roll': 79.6043956043956}}
+tip [0.14922298169575196, -0.19908364580090393, 0.028758763960732306]
+{'episode': '20261120T123249-9504d4b1', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T123249-9504d4b1', 'frames': 97, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'At grasp depth; inspect cube stability'}

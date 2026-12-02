@@ -1,0 +1,5 @@
+{'episode': '20261120T134620-75f93733'}
+{'requested': {'gripper': 0}, 'final': {'gripper': 0.7518796992481203}}
+{'requested': {'shoulder_pan': -56.049605008223104, 'shoulder_lift': 24.959043328184027, 'elbow_flex': -13.836505689593814, 'wrist_flex': 18.88143873986881, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -57.18681318681319, 'shoulder_lift': 25.45054945054945, 'elbow_flex': -11.736263736263735, 'wrist_flex': 19.824175824175825, 'wrist_roll': 0.3956043956043956}}
+{'requested': {'shoulder_pan': -56.04958819069145, 'shoulder_lift': 39.770665428416876, 'elbow_flex': -4.176060089966875, 'wrist_flex': -5.590629039371617, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -56.57142857142857, 'shoulder_lift': 39.07692307692308, 'elbow_flex': -4.791208791208791, 'wrist_flex': -5.230769230769231, 'wrist_roll': 0.13186813186813187}}
+{'episode': '20261120T134620-75f93733', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T134620-75f93733', 'frames': 331, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Pusher outside front face; inspect before contact'}

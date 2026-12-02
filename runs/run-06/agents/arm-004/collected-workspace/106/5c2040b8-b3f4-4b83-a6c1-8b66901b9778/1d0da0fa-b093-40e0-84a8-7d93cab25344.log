@@ -1,0 +1,5 @@
+{'episode': '20261120T135214-b7a58d79'}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.62406015037594}}
+{'requested': {'shoulder_pan': -63.29702720353469, 'shoulder_lift': -12.043971286793829, 'elbow_flex': -4.495099000602837, 'wrist_flex': 86.62143784085542, 'wrist_roll': 15.0}, 'final': {'shoulder_pan': -63.51648351648352, 'shoulder_lift': -11.736263736263735, 'elbow_flex': -4.615384615384615, 'wrist_flex': 86.72527472527473, 'wrist_roll': 15.076923076923077}}
+{'requested': {'shoulder_pan': -63.29167196381166, 'shoulder_lift': 13.529101277952071, 'elbow_flex': -15.89500867636328, 'wrist_flex': 92.36656455140958, 'wrist_roll': 15.0}, 'final': {'shoulder_pan': -63.252747252747255, 'shoulder_lift': 13.758241758241759, 'elbow_flex': -16.21978021978022, 'wrist_flex': 92.43956043956044, 'wrist_roll': 14.989010989010989}}
+{'episode': '20261120T135214-b7a58d79', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T135214-b7a58d79', 'frames': 462, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Inspect vertical pregrasp before descent'}

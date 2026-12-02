@@ -1,0 +1,6 @@
+[0.15, -0.33, 0.11] {'requested': {'shoulder_pan': 69.19255408634581, 'shoulder_lift': 20.721624636340835, 'elbow_flex': -17.86437887855546, 'wrist_flex': 37.163770770533866, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': 68.79120879120879, 'shoulder_lift': 26.021978021978022, 'elbow_flex': -17.626373626373628, 'wrist_flex': 38.24175824175824, 'wrist_roll': -0.04395604395604396}}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/7c050c73-0c98-4e31-9b21-3551f85c48e6/9afe257e-f65a-4e02-bd3e-f60c8016cbf6.py", line 6, in <module>
+    if max(abs(m['final'][j]-m['requested'][j]) for j in m['requested'])>3: raise RuntimeError('Tracking stop')
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Tracking stop

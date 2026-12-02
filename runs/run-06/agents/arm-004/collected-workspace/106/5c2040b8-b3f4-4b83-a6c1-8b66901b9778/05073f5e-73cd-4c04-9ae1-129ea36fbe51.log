@@ -1,0 +1,3 @@
+{'episode': '20261120T114136-2ba197b3'}
+{'requested': {'shoulder_pan': -100}, 'final': {'shoulder_pan': -98.50549450549451}}
+{'episode': '20261120T114136-2ba197b3', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T114136-2ba197b3', 'frames': 89, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Empty elevated pan-only sweep'}

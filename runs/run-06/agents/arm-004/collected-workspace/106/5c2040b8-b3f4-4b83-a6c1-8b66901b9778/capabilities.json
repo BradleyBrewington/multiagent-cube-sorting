@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "arm": "arm-004",
+  "software_package": "sorting-20261118",
+  "physical_validated": true,
+  "shared_area": "sorting-table",
+  "motion_concurrency": 1,
+  "kinematics": "installed robot_resources position-and-axis IK plus Placo position IK",
+  "pixel_projection": true,
+  "aperture_axis": [
+    -0.229174399001347,
+    0.9733853783791758,
+    0.0
+  ],
+  "operating_limits_deg": {
+    "wrist_roll": [
+      0,
+      80
+    ]
+  },
+  "parking_joints_deg": {
+    "shoulder_pan": 13.05,
+    "shoulder_lift": -92.66,
+    "elbow_flex": 80,
+    "wrist_flex": 25.23,
+    "wrist_roll": 39.43
+  },
+  "parking_gripper_percent": 50,
+  "precision_parking": true,
+  "collision_planner_commissioned": false,
+  "geometry_mode": "coarse_projection_then_current_visual_alignment",
+  "acceptance_scope": "Nominal FK and visually labeled points are not external metrology. Projection is coarse. Table heights remain nominal priors; no arbitrary-path collision acceptance."
+}

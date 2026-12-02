@@ -1,0 +1,5 @@
+{'episode': '20261118T175814-4afaa2c8'}
+{'reached': False, 'reason': '4-degree compensation bound', 'error_deg': {'shoulder_pan': -0.00011995391824370927, 'shoulder_lift': -0.04283419339816774, 'elbow_flex': 0.5623739666532335, 'wrist_flex': -0.25580350398804086, 'wrist_roll': 0.04395604395604396}, 'holding_goal': {'shoulder_pan': 70.81210722792262, 'shoulder_lift': -13.607646408774357, 'elbow_flex': 0.1376713505091507, 'wrist_flex': 42.18128494762414, 'wrist_roll': 0.3516483516483517}}
+[0.14691959121806303, -0.27520682832914073, 0.1590638040058131]
+{'shoulder_pan': 70.81318681318682, 'shoulder_lift': -9.582417582417582, 'elbow_flex': 3.3846153846153846, 'wrist_flex': 43.07692307692308, 'wrist_roll': -0.04395604395604396, 'gripper': 36.43097643097643}
+{'episode': '20261118T175814-4afaa2c8', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261118T175814-4afaa2c8', 'frames': 227, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Declared clearance lift reached; previous retention confirmed'}

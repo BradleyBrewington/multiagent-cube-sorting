@@ -1,0 +1,6 @@
+{'requested': {'shoulder_pan': 78.46049925653384, 'shoulder_lift': 21.748202068151624, 'elbow_flex': 9.931712524770044, 'wrist_flex': 13.338855180388547, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': 78.54945054945055, 'shoulder_lift': 21.45054945054945, 'elbow_flex': 15.252747252747254, 'wrist_flex': 13.186813186813186, 'wrist_roll': -0.04395604395604396}}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/e03e6aec-4e4a-4931-9152-f6f1bd10c730/76ea6a5d-b60e-4f2b-9711-74e222fe4814/e16826cc-c625-4c28-81bd-693199f123a3.py", line 5, in <module>
+    s=r.state(bus);p=r.cartesian_plan([.115,y,.035],s['joints'],s['limits'],tilt=45,roll=0);o=r.move(bus,p['joints'],4,precision=True);print(o);assert max(abs(o['requested'][j]-o['final'][j]) for j in o['requested'])<4
+                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

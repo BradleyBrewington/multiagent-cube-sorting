@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-13T00:14:14.788584+00:00",
+  "cameras": {
+    "top": {
+      "status": "estimated",
+      "model": "opencv_pinhole",
+      "camera_matrix": [
+        [
+          1101.6771637744612,
+          0.0,
+          624.0061111205425
+        ],
+        [
+          0.0,
+          1103.423198348221,
+          361.0236354515074
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        -0.4554425015402115,
+        0.3557676423815629,
+        -0.001953882305163861,
+        -0.0037359121814987952,
+        -0.17497190557065623
+      ],
+      "dist_coeff_order": [
+        "k1",
+        "k2",
+        "p1",
+        "p2",
+        "k3"
+      ],
+      "fitted_distortion_terms": [
+        "k1",
+        "k2",
+        "p1",
+        "p2",
+        "k3"
+      ],
+      "fixed_zero_terms": [],
+      "image_size": [
+        1280,
+        720
+      ],
+      "rms_px": 0.3149301563610323,
+      "per_view_rms_px": [
+        0.36340078711509705,
+        0.4666931629180908,
+        0.23031732439994812,
+        0.2858774960041046,
+        0.20814096927642822,
+        0.2228313833475113,
+        0.3480243980884552,
+        0.45901668071746826,
+        0.41356009244918823,
+        0.25424692034721375,
+        0.19444333016872406,
+        0.26095542311668396,
+        0.19579313695430756
+      ],
+      "board_normal_span_deg": 43.25380232174544,
+      "views": 13,
+      "board": {
+        "inner_corners": [
+          9,
+          7
+        ],
+        "square_m": 0.02
+      },
+      "validation": "Estimated from this run's photos; reprojection error is not independent accuracy validation.",
+      "camera": "top",
+      "device": "/dev/v4l/by-id/usb-USB_Camera_USB_Camera_20250807114148-video-index0",
+      "calibrated_at_utc": "2026-10-13T00:14:14.779712+00:00",
+      "optical_controls": {
+        "during_capture": {}
+      },
+      "reused_from": "/var/lib/armfarm/stations/armfarm/fresh-starts/715a127f-3a10-41c7-896b-9ad6a5c14131/workspace/calibration/20261012T190844_687968748/attempts/0001"
+    }
+  }
+}

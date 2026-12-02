@@ -1,0 +1,19 @@
+{'episode': '20261120T134511-d43a509f'}
+{'requested': {'shoulder_pan': -61.89274164160333, 'shoulder_lift': 38.0271746049626, 'elbow_flex': -29.706247263345254, 'wrist_flex': 41.68858684167377, 'wrist_roll': 75.0}, 'final': {'shoulder_pan': -61.75824175824176, 'shoulder_lift': 38.37362637362637, 'elbow_flex': -29.318681318681318, 'wrist_flex': 41.714285714285715, 'wrist_roll': 75.03296703296704}}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/c1441a51-58e9-4b96-bb33-63616c2e63c6.py", line 12, in <module>
+    print(r.move(b,{'gripper':50},seconds=2,precision=True))
+          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/robot_resources.py", line 271, in move
+    settle_position(bus, target)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/robot_resources.py", line 205, in settle_position
+    return {"requested": dict(wanted), "final": dict(bus.sync_read("Present_Position", list(wanted)))}
+                                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/5c2040b8-b3f4-4b83-a6c1-8b66901b9778/tools/calibrate_workspace.py", line 1277, in read
+    return original(*args, **kwargs)
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/utils/decorators.py", line 29, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/motors/motors_bus.py", line 1157, in sync_read
+    model = next(iter(models))
+StopIteration

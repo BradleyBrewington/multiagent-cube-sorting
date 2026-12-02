@@ -1,0 +1,4 @@
+{'episode': '20261120T134547-da5c946c'}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.62406015037594}}
+{'requested': {'shoulder_pan': -59.95347524475273, 'shoulder_lift': 10.608812685923905, 'elbow_flex': -12.44794888451033, 'wrist_flex': 41.88670377816636, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': -59.91208791208791, 'shoulder_lift': 11.208791208791208, 'elbow_flex': -12.263736263736265, 'wrist_flex': 41.89010989010989, 'wrist_roll': 29.934065934065934}}
+{'episode': '20261120T134547-da5c946c', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T134547-da5c946c', 'frames': 265, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Retracted open gripper; cube2 on table'}

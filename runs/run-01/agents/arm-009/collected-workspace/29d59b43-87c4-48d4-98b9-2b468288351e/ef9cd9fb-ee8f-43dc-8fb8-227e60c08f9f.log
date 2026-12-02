@@ -1,0 +1,2 @@
+{'reached': False, 'reason': '4-degree compensation bound', 'error_deg': {'shoulder_pan': -0.03968684116308907, 'shoulder_lift': -0.5432774867954109, 'elbow_flex': -0.25024293306990586, 'wrist_flex': 0.0068112852206496655, 'wrist_roll': 0.04395604395604396}, 'holding_goal': {'shoulder_pan': 40.12633491304868, 'shoulder_lift': -12.631189574707498, 'elbow_flex': 32.077483932041176, 'wrist_flex': 19.24679797407289, 'wrist_roll': 0.3516483516483517}}
+[0.2538082774643782, -0.16601220252474935, 0.06528484173093317]

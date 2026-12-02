@@ -1,0 +1,4 @@
+plan {'shoulder_pan': 58.6108850690168, 'shoulder_lift': -1.4388941574178582, 'elbow_flex': -2.0425096679763546, 'wrist_flex': 43.51762641161676, 'wrist_roll': 39.43} 0.1375997765534923
+{'requested': {'shoulder_pan': 58.6108850690168, 'shoulder_lift': -1.4388941574178582, 'elbow_flex': -2.0425096679763546, 'wrist_flex': 43.51762641161676, 'wrist_roll': 39.43}, 'final': {'shoulder_pan': 58.68131868131868, 'shoulder_lift': -1.098901098901099, 'elbow_flex': -1.89010989010989, 'wrist_flex': 43.56043956043956, 'wrist_roll': 39.51648351648352}}
+pose [0.1973289985501135, -0.2744025282909349, 0.1351189018097803]
+{'episode': '20261119T160102-059801fe', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T160102-059801fe', 'frames': 457, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'High approach reached; grasp not attempted yet'}

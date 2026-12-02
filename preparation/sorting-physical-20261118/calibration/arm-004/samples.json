@@ -1,0 +1,191 @@
+[
+  {
+    "episode": "20261118T140039-14a8096c",
+    "joints": {
+      "shoulder_pan": 68.7032967032967,
+      "shoulder_lift": 58.59340659340659,
+      "elbow_flex": -45.40659340659341,
+      "wrist_flex": 26.153846153846153,
+      "wrist_roll": 39.42857142857143,
+      "gripper": 0.8885850991114149
+    },
+    "image_metadata": {
+      "file": "top.mjpg",
+      "offset": 1782972,
+      "length": 22773,
+      "sha256": "de43315591dde0e29fa01fca115e9f50f2f53e3a7f62e1dc935cf3fdb9ad3bd0",
+      "cam": "top",
+      "seq": 10681035,
+      "t_wall": 1795032042.8111007,
+      "t_mono": 392424.618079575,
+      "w": 640,
+      "h": 360,
+      "fps": 27.2,
+      "raw": true,
+      "source_w": 1280,
+      "source_h": 720
+    }
+  },
+  {
+    "episode": "20261118T140420-68b1aa34",
+    "joints": {
+      "shoulder_pan": 68.7032967032967,
+      "shoulder_lift": 47.07692307692308,
+      "elbow_flex": -45.31868131868132,
+      "wrist_flex": 26.153846153846153,
+      "wrist_roll": 39.42857142857143,
+      "gripper": 0.8885850991114149
+    },
+    "image_metadata": {
+      "file": "top.mjpg",
+      "offset": 3023619,
+      "length": 22254,
+      "sha256": "20d59120d6bddf21e7502b07067904020170d0db88f07af244d5eb05bd481023",
+      "cam": "top",
+      "seq": 10687125,
+      "t_wall": 1795032266.5268862,
+      "t_mono": 392648.333865284,
+      "w": 640,
+      "h": 360,
+      "fps": 27.2,
+      "raw": true,
+      "source_w": 1280,
+      "source_h": 720
+    }
+  },
+  {
+    "episode": "20261118T140854-85ef1fba",
+    "joints": {
+      "shoulder_pan": 13.67032967032967,
+      "shoulder_lift": -91.38461538461539,
+      "elbow_flex": 80.3956043956044,
+      "wrist_flex": 26.24175824175824,
+      "wrist_roll": 39.42857142857143,
+      "gripper": 49.62406015037594
+    },
+    "image_metadata": {
+      "file": "top.mjpg",
+      "offset": 8774106,
+      "length": 20470,
+      "sha256": "c62ebd7f6b10a0459357ea05e855cc9cd109d77d37f3cc0cfa59f2e74d9d77df",
+      "cam": "top",
+      "seq": 10694868,
+      "t_wall": 1795032550.9617527,
+      "t_mono": 392932.768731584,
+      "w": 640,
+      "h": 360,
+      "fps": 27.2,
+      "raw": true,
+      "source_w": 1280,
+      "source_h": 720
+    }
+  },
+  {
+    "episode": "20261118T140245-15e0f38c",
+    "joints": {
+      "shoulder_pan": 68.7032967032967,
+      "shoulder_lift": 59.472527472527474,
+      "elbow_flex": -45.494505494505496,
+      "wrist_flex": 26.065934065934066,
+      "wrist_roll": 39.42857142857143,
+      "gripper": 0.8885850991114149
+    },
+    "image_metadata": {
+      "file": "top.mjpg",
+      "offset": 1047079,
+      "length": 22808,
+      "sha256": "549ecc86f8a093246725bb002c750f960df365fc0cc6e2fd6ef3d32e7d4df3b3",
+      "cam": "top",
+      "seq": 10684501,
+      "t_wall": 1795032170.1338012,
+      "t_mono": 392551.940780178,
+      "w": 640,
+      "h": 360,
+      "fps": 27.2,
+      "raw": true,
+      "source_w": 1280,
+      "source_h": 720
+    }
+  },
+  {
+    "episode": "20261118T140737-df223a2f",
+    "joints": {
+      "shoulder_pan": 68.79120879120879,
+      "shoulder_lift": -91.38461538461539,
+      "elbow_flex": 80.3956043956044,
+      "wrist_flex": 26.24175824175824,
+      "wrist_roll": 39.42857142857143,
+      "gripper": 0.8885850991114149
+    },
+    "image_metadata": {
+      "file": "top.mjpg",
+      "offset": 10289354,
+      "length": 19734,
+      "sha256": "df6080c76e393ebd21de5cb305cbd799ad8fe384c841a22c42282d9c4c0e8fff",
+      "cam": "top",
+      "seq": 10692865,
+      "t_wall": 1795032477.3818579,
+      "t_mono": 392859.1888366,
+      "w": 640,
+      "h": 360,
+      "fps": 27.2,
+      "raw": true,
+      "source_w": 1280,
+      "source_h": 720
+    }
+  },
+  {
+    "episode": "20261118T140518-e38031ee",
+    "joints": {
+      "shoulder_pan": 68.79120879120879,
+      "shoulder_lift": 11.824175824175825,
+      "elbow_flex": -9.714285714285714,
+      "wrist_flex": 26.153846153846153,
+      "wrist_roll": 39.42857142857143,
+      "gripper": 0.8885850991114149
+    },
+    "image_metadata": {
+      "file": "top.mjpg",
+      "offset": 7422347,
+      "length": 20461,
+      "sha256": "caca2500ab931d98ff45ebacb3166e1ad0e46e47f95e635881863a206a3927e0",
+      "cam": "top",
+      "seq": 10688884,
+      "t_wall": 1795032331.1421654,
+      "t_mono": 392712.94914442,
+      "w": 640,
+      "h": 360,
+      "fps": 27.2,
+      "raw": true,
+      "source_w": 1280,
+      "source_h": 720
+    }
+  },
+  {
+    "episode": "20261118T140628-aa7e367d",
+    "joints": {
+      "shoulder_pan": 68.79120879120879,
+      "shoulder_lift": -27.736263736263737,
+      "elbow_flex": 30.197802197802197,
+      "wrist_flex": 26.153846153846153,
+      "wrist_roll": 39.42857142857143,
+      "gripper": 0.8885850991114149
+    },
+    "image_metadata": {
+      "file": "top.mjpg",
+      "offset": 6846989,
+      "length": 20211,
+      "sha256": "1f64ee2847075bd2898f7899aa284664b9fed6df564aa3e3c1dd1f62d4a6cb3c",
+      "cam": "top",
+      "seq": 10690796,
+      "t_wall": 1795032401.3778806,
+      "t_mono": 392783.18485947,
+      "w": 640,
+      "h": 360,
+      "fps": 27.2,
+      "raw": true,
+      "source_w": 1280,
+      "source_h": 720
+    }
+  }
+]

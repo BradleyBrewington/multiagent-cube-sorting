@@ -1,0 +1,220 @@
+{
+  "status": {
+    "arm": "arm-009",
+    "time_unix": 1795031164.2279086,
+    "joints": {
+      "shoulder_pan": 13.494505494505495,
+      "shoulder_lift": -91.42857142857143,
+      "elbow_flex": 80.57142857142857,
+      "wrist_flex": 26.373626373626372,
+      "wrist_roll": 149.3186813186813,
+      "gripper": 98.11447811447812
+    },
+    "limits": {
+      "shoulder_pan": [
+        -91.73626373626374,
+        91.73626373626374
+      ],
+      "shoulder_lift": [
+        -104.17582417582418,
+        104.17582417582418
+      ],
+      "elbow_flex": [
+        -98.24175824175825,
+        98.24175824175825
+      ],
+      "wrist_flex": [
+        -101.53846153846153,
+        101.53846153846153
+      ],
+      "wrist_roll": [
+        -180.0,
+        180.0
+      ],
+      "gripper": [
+        0,
+        100
+      ]
+    },
+    "fault_bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "torque": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "mode": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "units": {
+      "arm": "degrees",
+      "gripper": "percent"
+    },
+    "frame": "base_link",
+    "motion_commanded": false
+  },
+  "tip": [
+    [
+      0.08830056569522947,
+      -0.33810780629852466,
+      0.9369557734588656,
+      0.2264195224107489
+    ],
+    [
+      -0.5883557523912301,
+      -0.7767150889151779,
+      -0.2248358941086506,
+      -0.056038251195557484
+    ],
+    [
+      0.8037664578259358,
+      -0.5314101824123114,
+      -0.26751205449934745,
+      0.12596288739943787
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "profile": {
+    "robot_id": "arm-009",
+    "camera_matrix": [
+      [
+        1063.6372258397087,
+        0.0,
+        746.2024602650093
+      ],
+      [
+        0.0,
+        1068.1930108631348,
+        340.3564357672993
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dist_coeffs": [
+      -0.19200254055496027,
+      -1.1523760996607233,
+      -0.002685819077041492,
+      -0.008510399683463132,
+      2.3771072349640145
+    ],
+    "image_size": [
+      1280,
+      720
+    ],
+    "projection": {
+      "R_base_to_camera": [
+        [
+          0.10115986824979328,
+          0.9948697815025512,
+          0.0008938169557818204
+        ],
+        [
+          0.9630327210867783,
+          -0.097697082883902,
+          -0.25104433495335343
+        ],
+        [
+          -0.2496690993532839,
+          0.02625638682381827,
+          -0.9679751768403352
+        ]
+      ],
+      "t_base_to_camera_m": [
+        -0.02706635087194692,
+        -0.2172760907696521,
+        0.674287843234169
+      ],
+      "camera_origin_base_m": [
+        0.380330851934348,
+        -0.01200410811312217,
+        0.5981721549506918
+      ]
+    },
+    "provenance": "2026-10-20 empty fixed-fingertip camera and tool translation fit. No object locations or dimensions.",
+    "validation": {
+      "date": "2026-10-20",
+      "fit_points": 6,
+      "fit_xy_rms_m": 0.001572294887334408,
+      "held_out_points": 3,
+      "held_out_xy_errors_m": [
+        0.0022743835845600016,
+        0.006444444839523011,
+        0.0016645876105925144
+      ],
+      "observed_xyz_min_m": [
+        0.19333822860229236,
+        -0.0904114963305595,
+        0.07502461273803875
+      ],
+      "observed_xyz_max_m": [
+        0.31162299232404406,
+        0.11163299307240397,
+        0.1674342617418726
+      ],
+      "limitations": "Manual fingertip pixel labels and nominal joint kinematics; not external metrology. Fitted tool-point translation. Camera mounting changes invalidate profile. Not a collision model."
+    },
+    "surface_reference": {
+      "name": "white tabletop",
+      "approximate_base_z_m": 0.004,
+      "status": "Provisional historical plane estimate; not contact-calibrated or external metrology. No guaranteed clearance.",
+      "method": "Existing station single-plane map height; not independently remeasured.",
+      "observation_date": "2026-10-20"
+    },
+    "tool_reference": {
+      "translation_from_urdf_m": [
+        -0.006570932401380719,
+        0.011976490997673212,
+        -0.005371757254622293
+      ],
+      "orientation": "Nominal live tool axes; physical aperture opens toward tool -Y",
+      "definition": "Empty fixed-fingertip visual reference",
+      "date": "2026-10-20",
+      "method": "Joint camera-extrinsic and rigid tool-point translation fit to empty-tool observations; no target-object observations.",
+      "aperture_axis_tool": [
+        0,
+        -1,
+        0
+      ]
+    }
+  },
+  "home": {
+    "schema_version": 1,
+    "name": "home",
+    "coordinate_space": "lerobot_calibrated",
+    "units": {
+      "arm": "degrees"
+    },
+    "joints": {
+      "shoulder_pan": 13.054945054945055,
+      "shoulder_lift": -92.65934065934066,
+      "elbow_flex": 80.0,
+      "wrist_flex": 25.23076923076923
+    },
+    "unconstrained_joints": [
+      "wrist_roll",
+      "gripper"
+    ]
+  }
+}

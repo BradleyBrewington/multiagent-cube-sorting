@@ -1,0 +1,5 @@
+{'requested': {'gripper': 55}, 'final': {'gripper': 54.61380724538619}}
+{'requested': {'shoulder_pan': 50.73749816680185, 'shoulder_lift': -11.864586862484979, 'elbow_flex': 13.259443299950789, 'wrist_flex': 28.64655141036177, 'wrist_roll': 16.0}, 'final': {'shoulder_pan': 50.76923076923077, 'shoulder_lift': -11.912087912087912, 'elbow_flex': 13.054945054945055, 'wrist_flex': 28.703296703296704, 'wrist_roll': 16.307692307692307}}
+{'requested': {'shoulder_lift': -92.66, 'elbow_flex': 80, 'wrist_flex': 25.23, 'wrist_roll': 39.43}, 'final': {'shoulder_lift': -92.35164835164835, 'elbow_flex': 80.13186813186813, 'wrist_flex': 25.36263736263736, 'wrist_roll': 39.51648351648352}}
+{'requested': {'shoulder_pan': 13.05, 'gripper': 50}, 'final': {'shoulder_pan': 13.23076923076923, 'gripper': 50.649350649350644}}
+{'episode': '20261119T171206-f9491fcb', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T171206-f9491fcb', 'frames': 1176, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Cube1 released at left handoff; arm returned to parking, final visual verification follows'}

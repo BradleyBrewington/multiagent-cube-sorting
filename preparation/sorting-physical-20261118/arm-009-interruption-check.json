@@ -1,0 +1,73 @@
+{
+  "started": false,
+  "status": {
+    "arm": "arm-009",
+    "time_unix": 1795034295.0626783,
+    "joints": {
+      "shoulder_pan": 13.494505494505495,
+      "shoulder_lift": -91.42857142857143,
+      "elbow_flex": 80.57142857142857,
+      "wrist_flex": 26.373626373626372,
+      "wrist_roll": 90.41758241758242,
+      "gripper": 50.033670033670035
+    },
+    "limits": {
+      "shoulder_pan": [
+        -91.73626373626374,
+        91.73626373626374
+      ],
+      "shoulder_lift": [
+        -104.17582417582418,
+        104.17582417582418
+      ],
+      "elbow_flex": [
+        -98.24175824175825,
+        98.24175824175825
+      ],
+      "wrist_flex": [
+        -101.53846153846153,
+        101.53846153846153
+      ],
+      "wrist_roll": [
+        -180.0,
+        180.0
+      ],
+      "gripper": [
+        0,
+        100
+      ]
+    },
+    "fault_bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "torque": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "mode": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "units": {
+      "arm": "degrees",
+      "gripper": "percent"
+    },
+    "frame": "base_link",
+    "motion_commanded": false
+  },
+  "recording": false,
+  "processes": ""
+}

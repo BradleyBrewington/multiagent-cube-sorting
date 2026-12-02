@@ -1,0 +1,5 @@
+{'episode': '20261118T180209-f2e1ad5c'}
+{'reached': True, 'error_deg': {'shoulder_pan': -0.09285714285714164, 'shoulder_lift': -0.08857142857142719, 'elbow_flex': -0.1318681318681314, 'wrist_flex': -0.000769230769229523, 'wrist_roll': -0.08769230769230771}}
+{'shoulder_pan': 13.142857142857142, 'shoulder_lift': -92.57142857142857, 'elbow_flex': 80.13186813186813, 'wrist_flex': 25.23076923076923, 'wrist_roll': 0.3076923076923077, 'gripper': 49.696969696969695}
+{'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}
+{'episode': '20261118T180209-f2e1ad5c', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261118T180209-f2e1ad5c', 'frames': 272, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Empty accepted parking after verified2,3,4 local order'}

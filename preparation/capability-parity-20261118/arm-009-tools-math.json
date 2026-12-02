@@ -1,0 +1,49 @@
+{
+  "code": 0,
+  "result": {
+    "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace/tools",
+    "tests": {
+      "position_and_axis_ik": {
+        "ok": true,
+        "result": {
+          "position_error_m": 6.747303007816722e-13,
+          "axis_error_deg": 8.537736462515939e-07,
+          "usable_kinematically": true,
+          "motion_commanded": false,
+          "collision_checked": false
+        },
+        "seconds": 0.4744168529869057
+      },
+      "geometry_and_planning_capabilities": {
+        "ok": true,
+        "result": {
+          "geometry": {
+            "camera_intrinsics": true,
+            "pixel_projection": "unavailable",
+            "tool_point": "nominal_urdf",
+            "aperture_axis": false,
+            "surface_reference": false,
+            "operating_limits": false
+          },
+          "planning": {
+            "configured": false,
+            "reason": "station_collision_configuration_missing"
+          },
+          "aperture_midpoint": {
+            "available": false,
+            "reason": "missing_opening_dependent_midpoint_calibration",
+            "offset_from_reference_tool_m": null,
+            "motion_commanded": false
+          },
+          "operating_limits": {}
+        },
+        "seconds": 0.005340767034795135
+      },
+      "pixel_projection": {
+        "ok": false,
+        "error": "Missing camera extrinsics; intrinsics alone cannot produce base coordinates",
+        "seconds": 0.018841793993487954
+      }
+    }
+  }
+}

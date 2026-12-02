@@ -1,0 +1,5 @@
+{'episode': '20261118T175301-79286e9a'}
+{'reached': True, 'error_deg': {'shoulder_pan': -9.476484346748748e-05, 'shoulder_lift': -0.1487175868292212, 'elbow_flex': -0.17172527666589588, 'wrist_flex': 0.056706606564119966, 'wrist_roll': 0.04395604395604396}}
+[0.16593093815675092, -0.30955068289802673, 0.046422128563999444]
+{'shoulder_pan': 69.67032967032966, 'shoulder_lift': 23.208791208791208, 'elbow_flex': 23.956043956043956, 'wrist_flex': -21.53846153846154, 'wrist_roll': -0.04395604395604396, 'gripper': 49.831649831649834}
+{'episode': '20261118T175301-79286e9a', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261118T175301-79286e9a', 'frames': 141, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'No grasp yet'}

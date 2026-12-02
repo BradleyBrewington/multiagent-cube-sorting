@@ -1,0 +1,499 @@
+{
+  "audit_date": "2026-11-18",
+  "scope": [
+    "arm-003",
+    "arm-004",
+    "arm-008",
+    "arm-009"
+  ],
+  "ready_for_overlapping_sorting": false,
+  "method": "Read-only live SSH, installed-source and hash comparison, unprivileged numerical tests, recorder status and camera-slot sampling. No motor commands, recalibration, resets, deployments or rental changes.",
+  "common_baseline_python_files": {
+    "tools/ik.py": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0",
+    "tools/fk.py": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d",
+    "tools/camd_client.py": "6fb0b305174528d3cd5741972ccfa80c6bf548e7621ad3f7d08d0d9a3267d0ed",
+    "tools/recording.py": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6",
+    "tools/calibrate_workspace.py": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0",
+    "tools/grasp_coverage.py": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518",
+    "robot.py": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c",
+    "robot_resources.py": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4",
+    "tools/robot_resources.py": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4",
+    "robot_plan_store.py": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6",
+    "motion_commands.py": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115",
+    "robot_collision.py": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7",
+    "trajectory_execution.py": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a",
+    "robot_geometry.py": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e",
+    "robot_camera.py": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156",
+    "robot_planning.py": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca",
+    "robot_motion.py": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c",
+    "tools/robot_plan_store.py": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6",
+    "tools/motion_commands.py": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115",
+    "tools/robot_collision.py": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7",
+    "tools/trajectory_execution.py": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a",
+    "tools/robot_geometry.py": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e",
+    "tools/robot_camera.py": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156",
+    "tools/robot_planning.py": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca",
+    "tools/robot_motion.py": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+  },
+  "arms": {
+    "arm-003": {
+      "hardware": "Raspberry Pi 5 Model B Rev 1.1",
+      "settings_owner_uid": 1000,
+      "baseline_valid": true,
+      "fresh_workspace_error": null,
+      "calibration_readiness_error": null,
+      "baseline_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "camera_extrinsics",
+          "tool_point": "profile_offset",
+          "aperture_axis": false,
+          "surface_reference": true,
+          "operating_limits": true
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {
+          "wrist_roll": [
+            -45,
+            12
+          ]
+        }
+      },
+      "current_tools_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "camera_extrinsics",
+          "tool_point": "profile_offset",
+          "aperture_axis": false,
+          "surface_reference": true,
+          "operating_limits": true
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {
+          "wrist_roll": [
+            -45,
+            12
+          ]
+        }
+      },
+      "current_pixel_projection": {
+        "ok": true,
+        "result": {
+          "xyz_m": [
+            0.2623636018368462,
+            0.018582778866618722,
+            0.0
+          ],
+          "frame": "base_link",
+          "plane_z_m": 0,
+          "pixel_noise_covariance_m2": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "absolute_position_uncertainty_m": null,
+          "height_is_caller_supplied": true,
+          "uncertainty_excludes": [
+            "camera_calibration",
+            "plane_height",
+            "tool_reference",
+            "joint_kinematics"
+          ],
+          "motion_commanded": false
+        },
+        "seconds": 0.018735848000005717
+      },
+      "baseline_ik": {
+        "ok": true,
+        "result": {
+          "target_m": {
+            "x": 0.23853634882334732,
+            "y": -0.035222540886593566,
+            "z": 0.056351180018947594
+          },
+          "joints": {
+            "shoulder_pan": 10.000004165401105,
+            "shoulder_lift": -30.000000093901885,
+            "elbow_flex": 45.000000064232076,
+            "wrist_flex": 45.00000016416638,
+            "wrist_roll": -0.0001067158676785307
+          },
+          "fk_residual_m": 2.338113975345674e-10
+        },
+        "seconds": 0.2045671560001665
+      },
+      "local_pen_preflight": {
+        "arm": "arm-003",
+        "paused": true,
+        "phase": "paused",
+        "calibration_error": null,
+        "home": null,
+        "freshness_version": 2
+      },
+      "fleet": {
+        "station": {
+          "id": "arm-003",
+          "healthy": 1,
+          "operator_ready": 1
+        },
+        "holds": [],
+        "latest_session": {
+          "state": "ended",
+          "created": 1793730005.6983733,
+          "ended": 1793735411.1789274
+        }
+      }
+    },
+    "arm-004": {
+      "hardware": "Raspberry Pi 5 Model B Rev 1.1",
+      "settings_owner_uid": 1000,
+      "baseline_valid": true,
+      "fresh_workspace_error": null,
+      "calibration_readiness_error": null,
+      "baseline_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "camera_extrinsics",
+          "tool_point": "profile_offset",
+          "aperture_axis": true,
+          "surface_reference": true,
+          "operating_limits": true
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {
+          "wrist_roll": [
+            0,
+            80
+          ]
+        }
+      },
+      "current_tools_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "camera_extrinsics",
+          "tool_point": "profile_offset",
+          "aperture_axis": true,
+          "surface_reference": true,
+          "operating_limits": true
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {
+          "wrist_roll": [
+            0,
+            80
+          ]
+        }
+      },
+      "current_pixel_projection": {
+        "ok": true,
+        "result": {
+          "xyz_m": [
+            0.28252652549376733,
+            -0.02657134757988783,
+            0.0
+          ],
+          "frame": "base_link",
+          "plane_z_m": 0,
+          "pixel_noise_covariance_m2": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "absolute_position_uncertainty_m": null,
+          "height_is_caller_supplied": true,
+          "uncertainty_excludes": [
+            "camera_calibration",
+            "plane_height",
+            "tool_reference",
+            "joint_kinematics"
+          ],
+          "motion_commanded": false
+        },
+        "seconds": 0.03106696397298947
+      },
+      "baseline_ik": {
+        "ok": true,
+        "result": {
+          "target_m": {
+            "x": 0.23853634882334732,
+            "y": -0.035222540886593566,
+            "z": 0.056351180018947594
+          },
+          "joints": {
+            "shoulder_pan": 10.000004165401105,
+            "shoulder_lift": -30.000000093901885,
+            "elbow_flex": 45.000000064232076,
+            "wrist_flex": 45.00000016416638,
+            "wrist_roll": -0.0001067158676785307
+          },
+          "fk_residual_m": 2.338113975345674e-10
+        },
+        "seconds": 0.41083519102539867
+      },
+      "local_pen_preflight": {
+        "arm": "arm-004",
+        "paused": true,
+        "phase": "paused",
+        "calibration_error": null,
+        "home": null,
+        "freshness_version": 2
+      },
+      "fleet": {
+        "station": {
+          "id": "arm-004",
+          "healthy": 1,
+          "operator_ready": 0
+        },
+        "holds": [],
+        "latest_session": {
+          "state": "active",
+          "created": 1793660229.2759032,
+          "ended": null
+        }
+      }
+    },
+    "arm-008": {
+      "hardware": "Raspberry Pi 5 Model B Rev 1.1",
+      "settings_owner_uid": 0,
+      "baseline_valid": true,
+      "fresh_workspace_error": "'fresh-starts/715a127f-3a10-41c7-896b-9ad6a5c14131/workspace/config/motors/arm-008.json' is not in the subpath of 'benchmark-starts/grasp-crossover-20261104/workspace'",
+      "calibration_readiness_error": "Workspace calibration has not completed",
+      "baseline_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "camera_extrinsics",
+          "tool_point": "profile_offset",
+          "aperture_axis": true,
+          "surface_reference": true,
+          "operating_limits": false
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {}
+      },
+      "current_tools_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "unavailable",
+          "tool_point": "nominal_urdf",
+          "aperture_axis": false,
+          "surface_reference": false,
+          "operating_limits": false
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {}
+      },
+      "current_pixel_projection": {
+        "ok": false,
+        "error": "Missing camera extrinsics; intrinsics alone cannot produce base coordinates",
+        "seconds": 0.016603817000031995
+      },
+      "baseline_ik": {
+        "ok": true,
+        "result": {
+          "target_m": {
+            "x": 0.23853634882334732,
+            "y": -0.035222540886593566,
+            "z": 0.056351180018947594
+          },
+          "joints": {
+            "shoulder_pan": 10.000004165401105,
+            "shoulder_lift": -30.000000093901885,
+            "elbow_flex": 45.000000064232076,
+            "wrist_flex": 45.00000016416638,
+            "wrist_roll": -0.0001067158676785307
+          },
+          "fk_residual_m": 2.338113975345674e-10
+        },
+        "seconds": 0.22045433700009198
+      },
+      "local_pen_preflight": {
+        "error": "No module named 'pens'"
+      },
+      "fleet": {
+        "station": {
+          "id": "arm-008",
+          "healthy": 0,
+          "operator_ready": 0
+        },
+        "holds": [
+          {
+            "key": "fleet-guard:arm-008",
+            "value": "operator-hold-20261105:shoulder-pan-overcurrent"
+          }
+        ],
+        "latest_session": {
+          "state": "ended",
+          "created": 1793372778.7092571,
+          "ended": 1793372787.8330154
+        }
+      }
+    },
+    "arm-009": {
+      "hardware": "Raspberry Pi 5 Model B Rev 1.1",
+      "settings_owner_uid": 1000,
+      "baseline_valid": true,
+      "fresh_workspace_error": "'fresh-starts/d330d165-a26d-4713-acf2-b0c4011a4d40/workspace/config/motors/arm-009.json' is not in the subpath of 'benchmark-starts/grasp-crossover-20261104/workspace'",
+      "calibration_readiness_error": "Workspace calibration has not completed",
+      "baseline_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "camera_extrinsics",
+          "tool_point": "profile_offset",
+          "aperture_axis": true,
+          "surface_reference": true,
+          "operating_limits": false
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {}
+      },
+      "current_tools_capabilities": {
+        "geometry": {
+          "camera_intrinsics": true,
+          "pixel_projection": "unavailable",
+          "tool_point": "nominal_urdf",
+          "aperture_axis": false,
+          "surface_reference": false,
+          "operating_limits": false
+        },
+        "planning": {
+          "configured": false,
+          "reason": "station_collision_configuration_missing"
+        },
+        "aperture_midpoint": {
+          "available": false,
+          "reason": "missing_opening_dependent_midpoint_calibration",
+          "offset_from_reference_tool_m": null,
+          "motion_commanded": false
+        },
+        "operating_limits": {}
+      },
+      "current_pixel_projection": {
+        "ok": false,
+        "error": "Missing camera extrinsics; intrinsics alone cannot produce base coordinates",
+        "seconds": 0.018841793993487954
+      },
+      "baseline_ik": {
+        "ok": true,
+        "result": {
+          "target_m": {
+            "x": 0.23853634882334732,
+            "y": -0.035222540886593566,
+            "z": 0.056351180018947594
+          },
+          "joints": {
+            "shoulder_pan": 10.000004165401105,
+            "shoulder_lift": -30.000000093901885,
+            "elbow_flex": 45.000000064232076,
+            "wrist_flex": 45.00000016416638,
+            "wrist_roll": -0.0001067158676785307
+          },
+          "fk_residual_m": 2.338113975345674e-10
+        },
+        "seconds": 0.21074571897042915
+      },
+      "local_pen_preflight": {
+        "error": "No module named 'pens'"
+      },
+      "fleet": {
+        "station": {
+          "id": "arm-009",
+          "healthy": 1,
+          "operator_ready": 1
+        },
+        "holds": [],
+        "latest_session": {
+          "state": "ended",
+          "created": 1795022558.8727052,
+          "ended": 1795022846.5309765
+        }
+      }
+    }
+  }
+}

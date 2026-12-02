@@ -1,0 +1,32 @@
+{
+  "run_configuration": "../../../configuration.json",
+  "agent_configuration": "../configuration.json",
+  "run_task": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+  "agent": {
+    "id": "4d932e9e-c2c5-4a14-a85a-65088288be54",
+    "arms": [
+      "arm-008"
+    ],
+    "loop": "messages",
+    "name": "Astra arm-008",
+    "task": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+    "model": "gpt-6-astra",
+    "effort": "high",
+    "criteria": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+    "database": false,
+    "provider": "codex",
+    "communication": true
+  },
+  "run_context": {
+    "criteria": "Sort the numbered cubes until they are in order from left to right. No additional feedback or help will be given",
+    "prompt_mode": "task_only",
+    "communication": true,
+    "communication_mode": "group",
+    "access_mode": "context_tools",
+    "database": false,
+    "motion": true,
+    "duration_minutes": 240,
+    "execution_environment": "central-v1"
+  },
+  "note": "Recorded configuration fields; no inferred or reconstructed prompt text. Later duration changes remain in run controls/events."
+}

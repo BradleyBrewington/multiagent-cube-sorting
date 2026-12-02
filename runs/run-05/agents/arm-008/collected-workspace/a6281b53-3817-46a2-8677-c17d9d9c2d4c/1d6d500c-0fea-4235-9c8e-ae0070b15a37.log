@@ -1,0 +1,4 @@
+{'episode': '20261120T103521-fe517b3e'}
+{'requested': {'shoulder_pan': 9.626327730435365, 'shoulder_lift': -9.953323473493205, 'elbow_flex': -3.152368188065425, 'wrist_flex': 74.60019715555639, 'wrist_roll': 0.3076923076923077}, 'final': {'shoulder_pan': 9.538461538461538, 'shoulder_lift': -9.846153846153847, 'elbow_flex': -3.032967032967033, 'wrist_flex': 74.9010989010989, 'wrist_roll': 0.3076923076923077}}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.76494291470786}}
+{'episode': '20261120T103521-fe517b3e', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T103521-fe517b3e', 'frames': 257, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Empty gripper retracted and opened; object remains on table'}

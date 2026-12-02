@@ -1,0 +1,3 @@
+minheight 0.07815675812695835
+{'requested': {'shoulder_pan': -47.142738829384925, 'shoulder_lift': -46.077727261117886, 'elbow_flex': 38.20147038116776, 'wrist_flex': 27.921718802028767, 'wrist_roll': 16.0}, 'final': {'shoulder_pan': -47.07692307692308, 'shoulder_lift': -45.934065934065934, 'elbow_flex': 38.54945054945055, 'wrist_flex': 28.0, 'wrist_roll': 15.956043956043956}}
+{'episode': '20261119T170630-edc5ec1f', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T170630-edc5ec1f', 'frames': 438, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'High inward transit executed; overall relay still in progress'}

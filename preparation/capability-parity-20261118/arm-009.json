@@ -1,0 +1,830 @@
+{
+  "hostname": "arm-009",
+  "time": 1795023614.7448096,
+  "model": "Raspberry Pi 5 Model B Rev 1.1",
+  "os": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "kernel": {
+    "code": 0,
+    "out": "Linux arm-009 6.18.50+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.18.50-1+rpt1 (2026-09-11) aarch64 GNU/Linux\n",
+    "err": ""
+  },
+  "uptime": "383996.05 1489187.27\n",
+  "memory": {
+    "code": 0,
+    "out": "               total        used        free      shared  buff/cache   available\nMem:            2010         733         378          40        1046        1276\nSwap:           2009           0        2009\n",
+    "err": ""
+  },
+  "disk": {
+    "code": 0,
+    "out": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/mmcblk0p2   29G   20G  8.6G  70% /\n/dev/mmcblk0p2   29G   20G  8.6G  70% /\ntmpfs          1006M  192K 1005M   1% /dev/shm\n",
+    "err": ""
+  },
+  "thermal": {
+    "code": 0,
+    "out": "throttled=0x0\n",
+    "err": ""
+  },
+  "temperature": {
+    "code": 0,
+    "out": "temp=46.6'C\n",
+    "err": ""
+  },
+  "settings_metadata": {
+    "size": 5110,
+    "mode": "0o600",
+    "uid": 1000,
+    "gid": 1000,
+    "mtime": 1794235056.2442746,
+    "sha256": "8bba8ebd9010b092e5a808b31fbe49110132c8464570e810063e21fa6f3eae58"
+  },
+  "settings": {
+    "designation": "arm-009",
+    "workspace": "benchmark-starts/grasp-crossover-20261104/workspace",
+    "assets": {
+      "ik": "tools/ik.py",
+      "fk": "tools/fk.py",
+      "calibration_script": "tools/calibrate_workspace.py",
+      "home": "home_pose.json",
+      "calibration": "calibration/ready.json",
+      "camera": "tools/camd_client.py",
+      "recording": "tools/recording.py",
+      "motor_calibration": "config/motors/arm-009.json"
+    },
+    "recording": {
+      "device": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79018301-if00",
+      "baudrate": 1000000,
+      "fps": 30,
+      "motion_ticks": 2,
+      "settle_s": 0.2,
+      "preroll_s": 0.2,
+      "camera_max_age": 0.15,
+      "image_size": [
+        640,
+        360
+      ],
+      "transaction_timeout_s": 0.025,
+      "cameras": "/dev/shm/so101_camd"
+    },
+    "cameras": {
+      "top": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+      "wrist": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0"
+    },
+    "calibration": {
+      "files": [
+        "calibration/ready.json"
+      ],
+      "manifest": "calibration/ready.json",
+      "command": [
+        "/usr/bin/python3",
+        "/opt/armfarm/runner/calibrate.py"
+      ]
+    },
+    "reset": null,
+    "commissioning": {
+      "auto_calibrate": true,
+      "require_activation": true
+    }
+  },
+  "workspace": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace",
+  "devices": {
+    "code": 0,
+    "out": "/dev/serial/by-id:\ntotal 0\nlrwxrwxrwx 1 root root 13 Nov 13 23:28 usb-1a86_USB_Single_Serial_5B79018301-if00 -> ../../ttyACM0\n\n/dev/v4l/by-id:\ntotal 0\nlrwxrwxrwx 1 root root 12 Nov 13 23:28 usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0 -> ../../video2\nlrwxrwxrwx 1 root root 12 Nov 13 23:28 usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index1 -> ../../video3\nlrwxrwxrwx 1 root root 12 Nov 13 23:28 usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0 -> ../../video0\nlrwxrwxrwx 1 root root 12 Nov 13 23:28 usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index1 -> ../../video1\n",
+    "err": ""
+  },
+  "services": {
+    "code": 0,
+    "out": "UNIT                                 LOAD   ACTIVE   SUB     DESCRIPTION\narmfarm-agent@armfarm.service        masked inactive dead    armfarm-agent@armfarm.service\narmfarm-camera@armfarm.service       loaded active   running ArmFarm camera daemon for armfarm\narmfarm-codex-access@armfarm.service masked inactive dead    armfarm-codex-access@armfarm.service\narmfarm-devices@armfarm.service      loaded active   exited  ArmFarm device discovery for armfarm\narmfarm-install.service              loaded inactive dead    ArmFarm first-card installation\narmfarm-monitor@armfarm.service      masked inactive dead    armfarm-monitor@armfarm.service\narmfarm-recording@armfarm.service    loaded active   running ArmFarm serial relay and motion recorder for armfarm\narmfarm-rental-camera.service        loaded active   running ArmFarm rental camera snapshots (read existing frames only)\narmfarm-rental-live-video.service    loaded active   running ArmFarm rental LiveKit camera publisher\narmfarm-rental-transport.service     loaded active   running Outbound rental SSH and camera transport\narmfarm-setup.service                loaded active   exited  ArmFarm dependency setup and boot verification\narmfarm-ssh-access@armfarm.service   masked inactive dead    armfarm-ssh-access@armfarm.service\narmfarm-upload@armfarm.service       masked inactive dead    armfarm-upload@armfarm.service\narmfarm-tools-sync@armfarm.timer     masked inactive dead    armfarm-tools-sync@armfarm.timer\n\nLegend: LOAD   \u2192 Reflects whether the unit definition was properly loaded.\n        ACTIVE \u2192 The high-level unit activation state, i.e. generalization of SUB.\n        SUB    \u2192 The low-level unit activation state, values depend on unit type.\n\n14 loaded units listed.\nTo show all installed unit files use 'systemctl list-unit-files'.\n",
+    "err": ""
+  },
+  "locks": {
+    "code": 0,
+    "out": "COMMAND           PID PATH\ncron              621 /run/crond.pid\nflock            1045 /tmp/armfarm-cameras.lock\npython           1166 /dev/ttyACM0\npython3          1184 /run...\n",
+    "err": ""
+  },
+  "runtime_metadata": {
+    "/run/armfarm-recording-armfarm/agent.sock": {
+      "size": 0,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1794634151.986794
+    },
+    "/run/armfarm-recording-armfarm/control.sock": {
+      "size": 0,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1794634151.986794
+    },
+    "/dev/shm/so101_camd": {
+      "size": 80,
+      "mode": "0o755",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1795023614.7719715
+    },
+    "/var/lib/armfarm/stations/armfarm/state/PAUSED": {
+      "size": 59,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791906647.569173,
+      "sha256": "2d6655506d8ec6b765e940f7ed173077144999a5cdeb87d796f57c5e1201418e"
+    }
+  },
+  "code": {
+    "/opt/armfarm/pens/station.py": {
+      "missing": true
+    },
+    "/opt/armfarm/runner/station_config.py": {
+      "size": 15288,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1794513873.2322454,
+      "sha256": "f0f2d1362b47ca146a26dd054e5fb5b91db5724fc10965d058f11bb12207a9fa"
+    },
+    "/opt/armfarm/runner/reset_agent.py": {
+      "size": 23048,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1791245780.462703,
+      "sha256": "aefd3608c1b699ec2b9141cfe4140dccd3e29163cb79ad2570209bba8e42425a"
+    },
+    "/opt/armfarm/runner/commissioning.py": {
+      "size": 14611,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790989586.4045203,
+      "sha256": "76aa026083b60855d62c41a816ffcee391c764b23478046d64c87364145d9e40"
+    },
+    "/opt/armfarm/recording/daemon.py": {
+      "missing": true
+    },
+    "/opt/armfarm/rental/home_motion.py": {
+      "missing": true
+    }
+  },
+  "workspace_files": {
+    "cameras.json": {
+      "size": 189,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1794235056.1383898,
+      "sha256": "1efae3e1718caf5c8d16e6f9a84b902f52f00edb6dd3bb778713f8c3de2f3749"
+    },
+    "home_pose.json": {
+      "size": 340,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.6850233,
+      "sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21"
+    },
+    "CLAUDE.md": {
+      "size": 738,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1794235056.1497562,
+      "sha256": "28f4e213b7deb9b34755ea98756be5610a17069c0803f421a2ca80f1a4ef2461"
+    },
+    "tools/calibrate_workspace.py": {
+      "size": 232725,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.6960719,
+      "sha256": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0"
+    },
+    "tools/robot_plan_store.py": {
+      "size": 2791,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.725676,
+      "sha256": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6"
+    },
+    "tools/motion_commands.py": {
+      "size": 5648,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.712005,
+      "sha256": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115"
+    },
+    "tools/robot_geometry.json": {
+      "size": 636,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7151883,
+      "sha256": "5a6241c38dba625bb32c0790ee63aefc0f188a9020903bd33ec27056537bf6df"
+    },
+    "tools/robot_collision.py": {
+      "size": 23373,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7146602,
+      "sha256": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7"
+    },
+    "tools/robot_resources.py": {
+      "size": 37809,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7273076,
+      "sha256": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4"
+    },
+    "tools/trajectory_execution.py": {
+      "size": 27417,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7282264,
+      "sha256": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a"
+    },
+    "tools/ik.py": {
+      "size": 11347,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.711416,
+      "sha256": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0"
+    },
+    "tools/fk.py": {
+      "size": 11646,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7070916,
+      "sha256": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d"
+    },
+    "tools/recording.py": {
+      "size": 2197,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7125916,
+      "sha256": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6"
+    },
+    "tools/robot_geometry.py": {
+      "size": 18807,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7165904,
+      "sha256": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e"
+    },
+    "tools/camd_client.py": {
+      "size": 5375,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.6968417,
+      "sha256": "6fb0b305174528d3cd5741972ccfa80c6bf548e7621ad3f7d08d0d9a3267d0ed"
+    },
+    "tools/benchmark_backend.py": {
+      "size": 441,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.6865537,
+      "sha256": "d675c9ff5a06883bb3436e324d7436cbdf97bd94b64ae1289026d89836d19f20"
+    },
+    "tools/robot_camera.py": {
+      "size": 5408,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7137551,
+      "sha256": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156"
+    },
+    "tools/robot_planning.py": {
+      "size": 13847,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7203703,
+      "sha256": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca"
+    },
+    "tools/robot_motion.py": {
+      "size": 5759,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1793807112.7180753,
+      "sha256": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+    },
+    "tools/delta_act_20261113/run_delta_policy.py": {
+      "size": 12234,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1795019641.5127308,
+      "sha256": "56aa3fefe552a10730058a19cff54c897f9d027c9d39059694151370fa1cfa5f"
+    },
+    "tools/delta_act_20261113/delta_control.py": {
+      "size": 3485,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1795019641.5131216,
+      "sha256": "daf3f9881d2be9fa4ce6cecf4b1bc24649ae8698c6aed663af3dac85ca4864e9"
+    },
+    "tools/delta_chunk_20261117/protocol.py": {
+      "size": 855,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1795020277.3340726,
+      "sha256": "78789c10de760fdf52ed4af7d1ebff8db062d7c0a843fb65eab534a70b3c2da9"
+    },
+    "tools/delta_chunk_20261117/arm_chunk_stream.py": {
+      "size": 17429,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1795020277.3219397,
+      "sha256": "68cf6fb676b8086c0e3e5676f98fba198703daf0c7872a491b79ada70ba9e7f2"
+    },
+    "tools/delta_chunk_20261117/chunk_control.py": {
+      "size": 7541,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1795020277.322501,
+      "sha256": "d4457f3d8e4086a4cf906afc1b52d2ab0cf43fda7b825b66e2a5811ae81debc8"
+    },
+    "tools/delta_chunk_20261117/test_chunk_control.py": {
+      "size": 7082,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1795020277.334273,
+      "sha256": "dfc6952914f5c5bbbe769634c7eb4c51671f5acbeba389f7e3140aa77d436152"
+    },
+    "tools/delta_chunk_20261117/reset_home_open_arm009.py": {
+      "size": 1383,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1795019767.325372,
+      "sha256": "8b64e6bb5ad8c235a3ed3a4ba0471adf249db48802a4b2ef7a76b9e320107bd3"
+    }
+  },
+  "baseline_manifest": {
+    "version": 1,
+    "files": {
+      "TOOLS.md": "cf8014374746db26082c9d0afcd5c09d329bd306c0f73ab57f303c7ab6532985",
+      "instructions.example.md": "4e827734deca9ee73c74c9cc088b2baa180d2d032efc5ad3a5790c7ef800de89",
+      "tools/ik.py": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0",
+      "tools/fk.py": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d",
+      "tools/camd_client.py": "6fb0b305174528d3cd5741972ccfa80c6bf548e7621ad3f7d08d0d9a3267d0ed",
+      "tools/recording.py": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6",
+      "tools/calibrate_workspace.py": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0",
+      "tools/provenance.json": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a",
+      "tools/grasp_coverage.py": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518",
+      "README.md": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea",
+      "robot.py": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c",
+      "robot_resources.py": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4",
+      "calibration-evidence.json": "87c765bc329ca4aa1b0cd8e049e23495001f5d0a6f663d0fc273ba4f7681bcda",
+      "camera-coordinate-reference.png": "42b383c12e0464d700bdc37bd37d05430a1fff9239cb804be4f50a603f3002d4",
+      "jaw-axis-evidence.json": "0ed345ae6833b9c46d1375562378c43c2e8e2f2ff978aa654d282ebdd4acd8c4",
+      "robot_geometry.json": "fcd70fc151bd16472ff156bc0419f42414f7f183c8d44c6dfa7896b0b0de5a08",
+      "gripper/0-wrist.jpg": "10c3e4a020ff27afef43c1f2f6f468bed686b6fca439eb7e8455c126ceb17317",
+      "gripper/15-wrist.jpg": "9cf5680535b3b686b48d88cf0ead644a830c41e6688e5d2dd1e8d0344ffac639",
+      "gripper/30-wrist.jpg": "4c0850d580775529bb88bb95531562e54f7f58271d816a933086d98cac72e653",
+      "gripper/60-wrist.jpg": "ee3e8b639859312271e62205fc574887ece50d86f492dafd5ab7e55aff873a7c",
+      "gripper/README.md": "3245ffc04ceba181626dc67885e8651bc7525838a9716bca412a7a59f156f7a6",
+      "ROBOT_RESOURCES.md": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea",
+      "tools/robot_resources.py": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4",
+      "tools/robot_geometry.json": "fcd70fc151bd16472ff156bc0419f42414f7f183c8d44c6dfa7896b0b0de5a08",
+      "connection.json": "39bd083330758eca51b0c122994155997ec247ab202f8591d9802676bcf7e06d",
+      "motion_commands.py": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115",
+      "robot_camera.py": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156",
+      "robot_collision.py": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7",
+      "robot_geometry.py": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e",
+      "robot_motion.py": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c",
+      "robot_plan_store.py": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6",
+      "robot_planning.py": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca",
+      "so101_collision_geometry.json": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "trajectory_execution.py": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a",
+      "tools/motion_commands.py": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115",
+      "tools/robot_camera.py": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156",
+      "tools/robot_collision.py": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7",
+      "tools/robot_geometry.py": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e",
+      "tools/robot_motion.py": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c",
+      "tools/robot_plan_store.py": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6",
+      "tools/robot_planning.py": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca",
+      "tools/so101_collision_geometry.json": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "tools/trajectory_execution.py": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a"
+    },
+    "sha256": "34302484c288a892b8c5ffef41efbf10dd9d9fe7d5c8727a277ee8b3fa2749e3"
+  },
+  "baseline_files": {
+    "robot_plan_store.py": {
+      "size": 2791,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.498433,
+      "sha256": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6"
+    },
+    "motion_commands.py": {
+      "size": 5648,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.498015,
+      "sha256": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115"
+    },
+    "robot_geometry.json": {
+      "size": 2815,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.7327092,
+      "sha256": "fcd70fc151bd16472ff156bc0419f42414f7f183c8d44c6dfa7896b0b0de5a08"
+    },
+    "ROBOT_RESOURCES.md": {
+      "size": 15244,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4953258,
+      "sha256": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea"
+    },
+    "calibration-evidence.json": {
+      "size": 7277,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.732396,
+      "sha256": "87c765bc329ca4aa1b0cd8e049e23495001f5d0a6f663d0fc273ba4f7681bcda"
+    },
+    "robot_collision.py": {
+      "size": 23373,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.498145,
+      "sha256": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7"
+    },
+    "so101_collision_geometry.json": {
+      "size": 326689,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4985647,
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104"
+    },
+    "TOOLS.md": {
+      "size": 6074,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.733444,
+      "sha256": "cf8014374746db26082c9d0afcd5c09d329bd306c0f73ab57f303c7ab6532985"
+    },
+    "robot_resources.py": {
+      "size": 37809,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.494629,
+      "sha256": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4"
+    },
+    "instructions.example.md": {
+      "size": 195,
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790761786.0,
+      "sha256": "4e827734deca9ee73c74c9cc088b2baa180d2d032efc5ad3a5790c7ef800de89"
+    },
+    "jaw-axis-evidence.json": {
+      "size": 1648,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.7326527,
+      "sha256": "0ed345ae6833b9c46d1375562378c43c2e8e2f2ff978aa654d282ebdd4acd8c4"
+    },
+    "trajectory_execution.py": {
+      "size": 27417,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4987767,
+      "sha256": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a"
+    },
+    "README.md": {
+      "size": 15244,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4931705,
+      "sha256": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea"
+    },
+    "camera-coordinate-reference.png": {
+      "size": 185868,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.732473,
+      "sha256": "42b383c12e0464d700bdc37bd37d05430a1fff9239cb804be4f50a603f3002d4"
+    },
+    "robot.py": {
+      "size": 6021,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4933712,
+      "sha256": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c"
+    },
+    "connection.json": {
+      "size": 49,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.7334032,
+      "sha256": "39bd083330758eca51b0c122994155997ec247ab202f8591d9802676bcf7e06d"
+    },
+    "robot_geometry.py": {
+      "size": 18807,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4982166,
+      "sha256": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e"
+    },
+    "robot_camera.py": {
+      "size": 5408,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4980795,
+      "sha256": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156"
+    },
+    "robot_planning.py": {
+      "size": 13847,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.498499,
+      "sha256": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca"
+    },
+    "robot_motion.py": {
+      "size": 5759,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4982858,
+      "sha256": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+    },
+    "manifest.json": {
+      "size": 4253,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.527923,
+      "sha256": "60c72eca273eebc9fb97c72b6bbbee8808d124cd6d1204319f761a6a55acedac"
+    },
+    "tools/calibrate_workspace.py": {
+      "size": 232725,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4996095,
+      "sha256": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0"
+    },
+    "tools/robot_plan_store.py": {
+      "size": 2791,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4991937,
+      "sha256": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6"
+    },
+    "tools/motion_commands.py": {
+      "size": 5648,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4988675,
+      "sha256": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115"
+    },
+    "tools/robot_geometry.json": {
+      "size": 2815,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.7333436,
+      "sha256": "fcd70fc151bd16472ff156bc0419f42414f7f183c8d44c6dfa7896b0b0de5a08"
+    },
+    "tools/robot_collision.py": {
+      "size": 23373,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.498993,
+      "sha256": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7"
+    },
+    "tools/so101_collision_geometry.json": {
+      "size": 326689,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4993236,
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104"
+    },
+    "tools/robot_resources.py": {
+      "size": 37809,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4972732,
+      "sha256": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4"
+    },
+    "tools/provenance.json": {
+      "size": 745,
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790761786.0,
+      "sha256": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a"
+    },
+    "tools/grasp_coverage.py": {
+      "size": 2530,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1791245780.4672987,
+      "sha256": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518"
+    },
+    "tools/trajectory_execution.py": {
+      "size": 27417,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4995291,
+      "sha256": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a"
+    },
+    "tools/ik.py": {
+      "size": 11347,
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790761786.0,
+      "sha256": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0"
+    },
+    "tools/fk.py": {
+      "size": 11646,
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790761786.0,
+      "sha256": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d"
+    },
+    "tools/recording.py": {
+      "size": 2197,
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4999409,
+      "sha256": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6"
+    },
+    "tools/robot_geometry.py": {
+      "size": 18807,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4990616,
+      "sha256": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e"
+    },
+    "tools/camd_client.py": {
+      "size": 5375,
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790761786.0,
+      "sha256": "6fb0b305174528d3cd5741972ccfa80c6bf548e7621ad3f7d08d0d9a3267d0ed"
+    },
+    "tools/robot_camera.py": {
+      "size": 5408,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4989278,
+      "sha256": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156"
+    },
+    "tools/robot_planning.py": {
+      "size": 13847,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.4992576,
+      "sha256": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca"
+    },
+    "tools/robot_motion.py": {
+      "size": 5759,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792655351.499131,
+      "sha256": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+    },
+    "gripper/60-wrist.jpg": {
+      "size": 76672,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.7330797,
+      "sha256": "ee3e8b639859312271e62205fc574887ece50d86f492dafd5ab7e55aff873a7c"
+    },
+    "gripper/0-wrist.jpg": {
+      "size": 77536,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.7328174,
+      "sha256": "10c3e4a020ff27afef43c1f2f6f468bed686b6fca439eb7e8455c126ceb17317"
+    },
+    "gripper/30-wrist.jpg": {
+      "size": 78696,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.732986,
+      "sha256": "4c0850d580775529bb88bb95531562e54f7f58271d816a933086d98cac72e653"
+    },
+    "gripper/README.md": {
+      "size": 3050,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.7331648,
+      "sha256": "3245ffc04ceba181626dc67885e8651bc7525838a9716bca412a7a59f156f7a6"
+    },
+    "gripper/15-wrist.jpg": {
+      "size": 78632,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792536948.732901,
+      "sha256": "9cf5680535b3b686b48d88cf0ead644a830c41e6688e5d2dd1e8d0344ffac639"
+    }
+  },
+  "guides": {
+    "/opt/armfarm/reset-baseline/TOOLS.md": "# Starting interfaces\n\n| File | Interface |\n|---|---|\n| `tools/ik.py` | `/opt/armfarm/ik-venv/bin/python tools/ik.py X Y Z`; metres in URDF `base_link` to five joint angles in degrees. Embedded URDF. Position-only solver. |\n| `tools/fk.py` | `/opt/armfarm/venv/bin/python tools/fk.py`; current motor positions to XYZ in `base_link`. `forward(joints)` is also importable. Embedded URDF. |\n| `tools/calibrate_workspace.py` | Supplied standalone calibration program. |\n| `home_pose.json` | Four home constraints in calibrated degrees: shoulder pan, shoulder lift, elbow flex and wrist flex. Wrist roll and gripper are unconstrained. |\n| `calibration/ready.json` | Saved calibration file paths, hashes and provenance. The supplied camera transform and tape targets are prototype estimates. |\n| `tools/camd_client.py` | `read_jpeg(role)` returns JPEG bytes and metadata; `read_frame(role)` returns BGR and metadata. Roles: `top` webcam, `wrist` Arducam. |\n| `tools/recording.py` | `start_recording(task=\"\")`, `stop_recording(success: bool, notes: str)`. Motion samples are captured automatically inside that episode. `request(\"status\")` reports recording health. |\n\nAll new tools belong in `tools/`. Every script, module, data file and log you create\nfor reuse goes in that folder, not in a scratch directory. `tools/` is published to the\nshared fleet repository automatically about once a minute; files anywhere else in the\nworkspace are never published and do not count as tooling activity.\n\nRobot/camera Python: `/opt/armfarm/venv/bin/python` (LeRobot 0.6.1, Feetech SDK,\nOpenCV, NumPy, SciPy). IK Python: `/opt/armfarm/ik-venv/bin/python` (Placo 0.9.25).\nThe environments are separate because their required NumPy versions conflict.\nSerial endpoint inside the agent service: `ARMFARM_SERIAL_PORT`.\nThe IK/FK tools compute/read coordinates; they do not command movement.\n\nHome controls only the four joints listed in `home_pose.json`. A return-home\noperation must send targets and enable torque only for those joints, and check\nhome completion only against those targets. Leave wrist-roll and gripper goals\nand torque states unchanged; the agent controls them separately for the task.\nWrist roll has physical travel limits that its 0..4095 calibration does not\ndescribe. Its motor calibration is not proof that every wrist angle is reachable.\nA pose is a goal, not a requirement: `calibrate_workspace.move()` and `settle()` watch\neach arm joint, and one that stops short of its command for half a second is held at\nthat physical stop (backed off half a degree), its overload flag is cleared, and the\nstop is remembered for the rest of the run (`report.physical_stops`). The gripper is\nexempt because it stalls on purpose when it grips the board. A joint resting slightly\noutside its calibrated range is eased back inside when torque is enabled.\n\nCalibration and home angle limits: read calibration from the connected motors and\npass requested targets through `calibrate_workspace.clamp_target(targets, bus.calibration)`.\nThis clips each command to that motor's minimum/maximum without editing the saved\nhome or motor calibration. `calibrate_workspace.move()` also applies this clipping.\nLoad the four home constraints with `calibrate_workspace.load_home(Path('home_pose.json'))`;\ndo not add wrist-roll or gripper targets. Accepted camera images and map quality\ndetermine calibration success; a position miss is recorded as a warning. Motor\nfaults and communication failures still stop calibration. Task/episode success\nremains a separate decision based on the task's success criteria.\n\nInside the installed agent service, normal arm device paths are routed through\nthe recorder's serial relay. Motor packets are forwarded unchanged. Movement\ncode may use LeRobot, the Feetech SDK or raw serial packets. For concurrent\nindependent motor clients, `recording.serial_port()` allocates a separate normal\nserial endpoint for each client; this keeps their replies separate.\n\nCompleted folders are returned by `stop_recording`. Agent success and recording\nquality are separate fields. Camera/feedback failures retain the episode with\nquality flags. The recorder never decides whether the task succeeded.\n\nWhen a laptop motor-calibration export is configured, `ARMFARM_ROBOT_ID`,\n`ARMFARM_MOTOR_CALIBRATION` (the JSON file), and `ARMFARM_MOTOR_CALIBRATION_DIR`\nidentify it. For LeRobot robot objects, use that robot ID and explicitly set\n`calibration_dir` to this directory. Low-level motor-bus code can load the JSON\nas LeRobot `MotorCalibration` objects. The supplied FK and workspace-calibration\ntools continue to read calibration from the physical motors. Importing the file\ndoes not write motor registers or certify that the connected arm matches it.\nMotor range calibration is separate from camera/workspace calibration.\n\n\n## Grasp coverage\n\nAfter each completed grasp episode, run `/opt/armfarm/venv/bin/python tools/grasp_coverage.py`\nfor current arm/task/experiment coverage and exact ranked XYZ targets in base_link metres.\nUse `--image` and view the returned PNG; `--scope lifetime` selects compatible task history;\n`--layer task` requires configured approach/lift collision geometry. Check status, timestamp,\nmap_version and assumptions. Updates are asynchronous, normally within a few seconds after\nextraction once the initial grid finishes. Estimated grasp height is explicitly labeled.\nWhite cells are untried, orange attempted without success, green successful, dark green\nrepeat-tested, hatched unknown, and gray excluded. Repeats do not inflate area coverage.\nUnknown/unlocated/incompatible evidence is reported separately. Suggestions require live\ncamera checks and a motion plan; kinematic reach does not certify collision clearance.\nDo not edit station-owned grasp_coverage data. This tool never moves the arm.\n\n\n## Robot resource catalog\n\n`ROBOT_RESOURCES.md` documents `python robot.py`, live state, camera geometry, explicit motion and effort-regulated jaw control. `README.md` is the same catalog. These assets contain no task loop or stored target positions.\n"
+  },
+  "assets_json": {
+    "cameras.json": {
+      "top": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+      "wrist": "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0"
+    },
+    "home_pose.json": {
+      "schema_version": 1,
+      "name": "home",
+      "coordinate_space": "lerobot_calibrated",
+      "units": {
+        "arm": "degrees"
+      },
+      "joints": {
+        "shoulder_pan": 13.054945054945055,
+        "shoulder_lift": -92.65934065934066,
+        "elbow_flex": 80.0,
+        "wrist_flex": 25.23076923076923
+      },
+      "unconstrained_joints": [
+        "wrist_roll",
+        "gripper"
+      ]
+    }
+  },
+  "environments": {
+    "/opt/armfarm/venv/bin/python": {
+      "code": 0,
+      "out": "{\"python\": \"3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]\", \"executable\": \"/opt/armfarm/venv/bin/python\", \"packages\": {\"numpy\": \"2.2.6\", \"scipy\": \"1.18.1\", \"opencv-python-headless\": \"4.13.0.92\", \"lerobot\": \"0.6.1\", \"feetech-servo-sdk\": \"1.0.0\", \"pyserial\": \"3.5\", \"torch\": \"2.11.0+cpu\"}, \"imports\": {\"numpy\": {\"ok\": true}, \"scipy\": {\"ok\": true}, \"cv2\": {\"ok\": true, \"aruco\": true}, \"placo\": {\"ok\": false, \"error\": \"No module named 'placo'\"}, \"lerobot\": {\"ok\": true}, \"serial\": {\"ok\": true}}}\n",
+      "err": ""
+    },
+    "/opt/armfarm/ik-venv/bin/python": {
+      "code": 0,
+      "out": "{\"python\": \"3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]\", \"executable\": \"/opt/armfarm/ik-venv/bin/python\", \"packages\": {\"numpy\": \"2.3.5\", \"placo\": \"0.9.25\", \"pin\": \"3.8.0\"}, \"imports\": {\"numpy\": {\"ok\": true}, \"scipy\": {\"ok\": false, \"error\": \"No module named 'scipy'\"}, \"cv2\": {\"ok\": false, \"error\": \"No module named 'cv2'\"}, \"placo\": {\"ok\": true}, \"lerobot\": {\"ok\": false, \"error\": \"No module named 'lerobot'\"}, \"serial\": {\"ok\": false, \"error\": \"No module named 'serial'\"}}}\n",
+      "err": ""
+    }
+  },
+  "camera_health": {
+    "healthy": true
+  },
+  "recent_errors": {
+    "code": 0,
+    "out": "-- No entries --\n",
+    "err": ""
+  }
+}

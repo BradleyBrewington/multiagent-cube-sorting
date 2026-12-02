@@ -1,0 +1,3 @@
+{'episode': '20261120T125921-b39f9d06'}
+{'requested': {'shoulder_pan': 35.690230800972145, 'shoulder_lift': 19.40621925234655, 'elbow_flex': 28.961186624281144, 'wrist_flex': -13.352705061916991, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': 35.73626373626374, 'shoulder_lift': 19.428571428571427, 'elbow_flex': 28.791208791208792, 'wrist_flex': -13.45054945054945, 'wrist_roll': -0.04395604395604396}}
+{'episode': '20261120T125921-b39f9d06', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T125921-b39f9d06', 'frames': 155, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Observed safe slide in progress.'}

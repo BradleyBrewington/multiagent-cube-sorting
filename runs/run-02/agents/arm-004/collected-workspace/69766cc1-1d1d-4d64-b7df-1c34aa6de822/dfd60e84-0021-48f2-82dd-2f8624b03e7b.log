@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/6f0725c6-61ed-43bd-8559-c5729cc4b1a5/69766cc1-1d1d-4d64-b7df-1c34aa6de822/dfd60e84-0021-48f2-82dd-2f8624b03e7b.py", line 5, in <module>
+    m=r.move(bus,p['joints'],6,precision=True)
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/6f0725c6-61ed-43bd-8559-c5729cc4b1a5/69766cc1-1d1d-4d64-b7df-1c34aa6de822/robot_resources.py", line 273, in move
+    raise RuntimeError("Target not reached within 5 degrees")
+RuntimeError: Target not reached within 5 degrees

@@ -1,0 +1,2610 @@
+{
+  "hostname": "arm-003",
+  "time": 1795023614.725111,
+  "model": "Raspberry Pi 5 Model B Rev 1.1",
+  "os": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "kernel": {
+    "code": 0,
+    "out": "Linux arm-003 6.18.50+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.18.50-1+rpt1 (2026-09-11) aarch64 GNU/Linux\n",
+    "err": ""
+  },
+  "uptime": "870.99 3311.40\n",
+  "memory": {
+    "code": 0,
+    "out": "               total        used        free      shared  buff/cache   available\nMem:            2010         511         794          12         779        1498\nSwap:           2009           0        2009\n",
+    "err": ""
+  },
+  "disk": {
+    "code": 0,
+    "out": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/mmcblk0p2   29G   12G   15G  45% /\n/dev/mmcblk0p2   29G   12G   15G  45% /\ntmpfs          1006M  224K 1005M   1% /dev/shm\n",
+    "err": ""
+  },
+  "thermal": {
+    "code": 0,
+    "out": "throttled=0x0\n",
+    "err": ""
+  },
+  "temperature": {
+    "code": 0,
+    "out": "temp=48.3'C\n",
+    "err": ""
+  },
+  "settings_metadata": {
+    "size": 4658,
+    "mode": "0o600",
+    "uid": 1000,
+    "gid": 1000,
+    "mtime": 1790284357.7954478,
+    "sha256": "93c46984db379249a05c3bd521a865b6446fb83fc217dff69bd603f3d81682f2"
+  },
+  "settings": {
+    "designation": "arm-003",
+    "workspace": "fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace",
+    "assets": {
+      "ik": "tools/ik.py",
+      "fk": "tools/fk.py",
+      "calibration_script": "tools/calibrate_workspace.py",
+      "home": "home_pose.json",
+      "calibration": "calibration/ready.json",
+      "camera": "tools/camd_client.py",
+      "recording": "tools/recording.py",
+      "motor_calibration": "config/motors/arm-003.json"
+    },
+    "recording": {
+      "device": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B61036318-if00",
+      "baudrate": 1000000,
+      "fps": 30,
+      "motion_ticks": 2,
+      "settle_s": 0.2,
+      "preroll_s": 0.2,
+      "camera_max_age": 0.15,
+      "image_size": [
+        640,
+        360
+      ],
+      "transaction_timeout_s": 0.025,
+      "cameras": "/dev/shm/so101_camd"
+    },
+    "cameras": {
+      "top": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+      "wrist": "/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0"
+    },
+    "calibration": {
+      "files": [
+        "calibration/ready.json"
+      ],
+      "manifest": "calibration/ready.json",
+      "command": [
+        "/usr/bin/python3",
+        "/opt/armfarm/runner/calibrate.py"
+      ]
+    },
+    "reset": null,
+    "commissioning": {
+      "auto_calibrate": true,
+      "require_activation": true
+    }
+  },
+  "workspace": "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace",
+  "devices": {
+    "code": 0,
+    "out": "/dev/serial/by-id:\ntotal 0\nlrwxrwxrwx 1 root root 13 Nov  9 08:37 usb-1a86_USB_Single_Serial_5B61036318-if00 -> ../../ttyACM0\n\n/dev/v4l/by-id:\ntotal 0\nlrwxrwxrwx 1 root root 12 Nov  9 08:37 usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0 -> ../../video2\nlrwxrwxrwx 1 root root 12 Nov  9 08:37 usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index1 -> ../../video3\nlrwxrwxrwx 1 root root 12 Nov  9 08:37 usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0 -> ../../video0\nlrwxrwxrwx 1 root root 12 Nov  9 08:37 usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index1 -> ../../video1\n",
+    "err": ""
+  },
+  "services": {
+    "code": 0,
+    "out": "UNIT                                 LOAD   ACTIVE     SUB          DESCRIPTION\narmfarm-agent@armfarm.service        masked inactive   dead         armfarm-agent@armfarm.service\narmfarm-benchmark-sync.service       loaded failed     failed       Sync the canonical ArmFarm policy benchmark\narmfarm-camera@armfarm.service       loaded active     running      ArmFarm camera daemon for armfarm\narmfarm-codex-access@armfarm.service masked inactive   dead         armfarm-codex-access@armfarm.service\narmfarm-devices@armfarm.service      loaded active     exited       ArmFarm device discovery for armfarm\narmfarm-install.service              loaded inactive   dead         ArmFarm first-card installation\narmfarm-monitor@armfarm.service      masked inactive   dead         armfarm-monitor@armfarm.service\narmfarm-placement.service            loaded activating auto-restart ArmFarm deterministic placement supervisor\narmfarm-recording@armfarm.service    loaded active     running      ArmFarm serial relay and motion recorder for armfarm\narmfarm-rental-camera.service        loaded active     running      ArmFarm rental camera snapshots (read existing frames only)\narmfarm-rental-live-video.service    loaded active     running      ArmFarm rental LiveKit camera publisher\narmfarm-rental-transport.service     loaded active     running      Outbound rental SSH and camera transport\narmfarm-setup.service                loaded active     exited       ArmFarm dependency setup and boot verification\narmfarm-ssh-access@armfarm.service   masked inactive   dead         armfarm-ssh-access@armfarm.service\narmfarm-upload@armfarm.service       masked inactive   dead         armfarm-upload@armfarm.service\narmfarm-web-command.service          loaded active     running      Warm ArmFarm website command worker\narmfarm-benchmark-sync.timer         loaded active     waiting      Keep the ArmFarm benchmark synchronized from GitHub\narmfarm-tools-sync@armfarm.timer     masked inactive   dead         armfarm-tools-sync@armfarm.timer\n\nLegend: LOAD   \u2192 Reflects whether the unit definition was properly loaded.\n        ACTIVE \u2192 The high-level unit activation state, i.e. generalization of SUB.\n        SUB    \u2192 The low-level unit activation state, values depend on unit type.\n\n18 loaded units listed.\nTo show all installed unit files use 'systemctl list-unit-files'.\n",
+    "err": ""
+  },
+  "locks": {
+    "code": 0,
+    "out": "COMMAND           PID PATH\nflock            1054 /tmp/armfarm-cameras.lock\ncron              621 /run/crond.pid\npython3          1193 /run...\npython           1179 /dev/ttyACM0\n",
+    "err": ""
+  },
+  "runtime_metadata": {
+    "/run/armfarm-recording-armfarm/agent.sock": {
+      "size": 0,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1794235059.542809
+    },
+    "/run/armfarm-recording-armfarm/control.sock": {
+      "size": 0,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1794235059.542809
+    },
+    "/dev/shm/so101_camd": {
+      "size": 80,
+      "mode": "0o755",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1795023614.7645078
+    },
+    "/var/lib/armfarm/stations/armfarm/state/PAUSED": {
+      "size": 283,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791842577.4883616,
+      "sha256": "aa9823f838937028760d7c469cfe6f576144a485472b1d2c5694d561058c1752"
+    }
+  },
+  "code": {
+    "/opt/armfarm/pens/station.py": {
+      "size": 16435,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1791836693.237128,
+      "sha256": "00a9ca9ff50eb765429e4e621fa5c3e32a05018807bed43b18c135e0e27d800a"
+    },
+    "/opt/armfarm/runner/station_config.py": {
+      "size": 14814,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790791569.1119337,
+      "sha256": "a1bc711ac0ab1206c10b1164346efae69150c5091bacc202c8ea7ea87ff8c699"
+    },
+    "/opt/armfarm/runner/reset_agent.py": {
+      "size": 23048,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1791245773.2712014,
+      "sha256": "aefd3608c1b699ec2b9141cfe4140dccd3e29163cb79ad2570209bba8e42425a"
+    },
+    "/opt/armfarm/runner/commissioning.py": {
+      "size": 14611,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1790978331.541113,
+      "sha256": "76aa026083b60855d62c41a816ffcee391c764b23478046d64c87364145d9e40"
+    },
+    "/opt/armfarm/recording/daemon.py": {
+      "missing": true
+    },
+    "/opt/armfarm/rental/home_motion.py": {
+      "missing": true
+    }
+  },
+  "workspace_files": {
+    "cameras.json": {
+      "size": 181,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790284357.8127992,
+      "sha256": "0c4fddb0cb97c8692d1dbb4b2597ef7f7bcd17e7216b1ea760136ba55fd9e65e"
+    },
+    "robot_geometry.json": {
+      "size": 2783,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.3738925,
+      "sha256": "37a2d0f30595aa7e82487cb994c3540625e7170436517fb00a731ee6174197e6"
+    },
+    "AGENTS.md": {
+      "size": 9943,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.4035122,
+      "sha256": "3c96ef9ceb80b9106567cc67034e64d49ea00603f2fdd8bb923819e554718cf2"
+    },
+    "ROBOT_RESOURCES.md": {
+      "size": 9825,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792597703.4138782,
+      "sha256": "537e280e264cb9a5e63fa70dcdb569872bb86cf3ee39c967061e846688ad7c1a"
+    },
+    "calibration-evidence.json": {
+      "size": 8051,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.359544,
+      "sha256": "c4ebda641fd7435df2321cdc06ab56b8aca1f69b5f19e366c068e1049fa6c997"
+    },
+    "TOOLS.md": {
+      "size": 6242,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5086184,
+      "sha256": "cc1bfbc144b6a6c99a08f5237ad3fff7fe55b111904705a836cf4777ea12126c"
+    },
+    "robot_resources.py": {
+      "size": 29193,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.3585238,
+      "sha256": "7770610fd8c445116901c225f8a28b1573394d1ea80d48521c7c422c0e4ab9a9"
+    },
+    "instructions.example.md": {
+      "size": 195,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 0.0,
+      "sha256": "4e827734deca9ee73c74c9cc088b2baa180d2d032efc5ad3a5790c7ef800de89"
+    },
+    "jaw-axis-evidence.json": {
+      "size": 1808,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.36339,
+      "sha256": "8a902db02d87eb99cac08673b0ca29d8d4bc4bbed83af7bf45f432df3d0e32d1"
+    },
+    "home_pose.json": {
+      "size": 340,
+      "mode": "0o755",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790006894.0,
+      "sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21"
+    },
+    "README.md": {
+      "size": 9943,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.3561418,
+      "sha256": "3c96ef9ceb80b9106567cc67034e64d49ea00603f2fdd8bb923819e554718cf2"
+    },
+    "robot.py": {
+      "size": 5130,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.3577068,
+      "sha256": "d5be0029019a7dd8ec415d8f7c4daba547c5be149923b1c75d3d87012db1943d"
+    },
+    "connection.json": {
+      "size": 49,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.41108,
+      "sha256": "9a81e86aaecce7481a52aa22723caa0bd32f3b147951cf452f58f3e57f3d3651"
+    },
+    "CLAUDE.md": {
+      "size": 460,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1793042178.5816152,
+      "sha256": "d72f9c62bf914231517ba5517832030de894d2d382666d83da04d26de7d76131"
+    },
+    "grasp_coverage/latest.json": {
+      "size": 676,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792182877.2256422,
+      "sha256": "d0c3322b0b0b2101fa56cb06cc85460485d2deb303aa3591d0214c98127f8033"
+    },
+    "tools/calibrate_workspace.py": {
+      "size": 232725,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792622429.7608285,
+      "sha256": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0"
+    },
+    "tools/robot_plan_store.py": {
+      "size": 2791,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3446934,
+      "sha256": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6"
+    },
+    "tools/motion_commands.py": {
+      "size": 5648,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.340103,
+      "sha256": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115"
+    },
+    "tools/rental_first_move.py": {
+      "size": 4993,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792607314.8014524,
+      "sha256": "7924a01c3854a57015d99c54b09c9cfa05e43097504e676741360d350bd71955"
+    },
+    "tools/robot_geometry.json": {
+      "size": 4221,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3434393,
+      "sha256": "6f91f118b3e4867cca41efbbf49cb77a67138382c1b91b9cef8e56d0e1ef5f55"
+    },
+    "tools/robot_collision.py": {
+      "size": 23373,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.343154,
+      "sha256": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7"
+    },
+    "tools/so101_collision_geometry.json": {
+      "size": 326689,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3470988,
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104"
+    },
+    "tools/robot_resources.py": {
+      "size": 37809,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3453891,
+      "sha256": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4"
+    },
+    "tools/provenance.json": {
+      "size": 745,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 0.0,
+      "sha256": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a"
+    },
+    "tools/grasp_coverage.py": {
+      "size": 2530,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245773.2727869,
+      "sha256": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518"
+    },
+    "tools/trajectory_execution.py": {
+      "size": 27417,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3490183,
+      "sha256": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a"
+    },
+    "tools/ik.py": {
+      "size": 11347,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 0.0,
+      "sha256": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0"
+    },
+    "tools/fk.py": {
+      "size": 11646,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 0.0,
+      "sha256": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d"
+    },
+    "tools/recording.py": {
+      "size": 2197,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792622429.7606547,
+      "sha256": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6"
+    },
+    "tools/robot_geometry.py": {
+      "size": 18807,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3439806,
+      "sha256": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e"
+    },
+    "tools/camd_client.py": {
+      "size": 5375,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 0.0,
+      "sha256": "6fb0b305174528d3cd5741972ccfa80c6bf548e7621ad3f7d08d0d9a3267d0ed"
+    },
+    "tools/robot_camera.py": {
+      "size": 5408,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3404002,
+      "sha256": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156"
+    },
+    "tools/robot_planning.py": {
+      "size": 13847,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.3450336,
+      "sha256": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca"
+    },
+    "tools/robot_motion.py": {
+      "size": 5759,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792632244.344195,
+      "sha256": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+    },
+    "gripper/README.md": {
+      "size": 1410,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1792615087.4030187,
+      "sha256": "a3f3374e33763bff599f0adb4a434e20b0659a1322c43bc25334140ce4e9f543"
+    },
+    "calibration/ready.json": {
+      "size": 4311,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790180180.9444883,
+      "sha256": "a6253e8853ed494c604867b5bd03c776e3c88ee764e104564794a4e8a4308424"
+    },
+    "hardware/RESET_REVIEW.md": {
+      "size": 3363,
+      "mode": "0o644",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790281604.0464222,
+      "sha256": "3517e2344dd49f1eee16e043cfa045ff826aedc9a2318cd317f27c1afec25638"
+    },
+    "config/motors/arm-003.json": {
+      "size": 958,
+      "mode": "0o755",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790006894.0,
+      "sha256": "376f936e68985493cbc0a655639598e75186580cf9d19f35b3e0637ad03e5e87"
+    },
+    "calibration/20261012T162244_408160836/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840172.5273154,
+      "sha256": "0e006e9865fdb6d5fa2d86627ce48747d60ed53dbc3eab2ae1f8c5ab9e8c419a"
+    },
+    "calibration/20261012T160719_068656730/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839247.268201,
+      "sha256": "e5beac558e296337284ef87b146a20365ff9cea83b1d83590609b657922f2c9d"
+    },
+    "calibration/20261012T154909_527948587/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838157.629245,
+      "sha256": "d68f5211dbd92820f7fe20ba9371df4cdaa489cdd8a219a84b340afb6eb9169e"
+    },
+    "calibration/20261012T161835_095660786/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839923.2535832,
+      "sha256": "c87aa5262b72569ac29b2ed0b71d7250e2902ac3d4cb261c167e58156ed33ba1"
+    },
+    "calibration/20261012T161524_056616246/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839732.2150948,
+      "sha256": "1d15ba83a3ad93baca8dfeb7b315a0c97763d1e3403855c0a4f951b055401720"
+    },
+    "calibration/20261012T155921_135272895/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838769.3827522,
+      "sha256": "204b291eee46cc39a3cebcae9255db7cea3e67cd64ea3224cb8c0f4396d9d39f"
+    },
+    "calibration/20261012T160232_311173335/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838960.547271,
+      "sha256": "b143b2352e5f48842f1742b37b6955fd921e307eb47cd1bb3b479c579825e5ff"
+    },
+    "calibration/20261012T154714_180576726/report.json": {
+      "size": 2279,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838042.5036542,
+      "sha256": "5d8801e832eb371a513bdb0aa57cf8d4fe815d1a97dc040df5f2cb3af1a06af1"
+    },
+    "calibration/20261012T155006_959591663/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838215.060512,
+      "sha256": "42d1b40be3e9d8fa9ddbdf65d0c8f6afa886f67d44ec3f41bb0e7e7c92cfb4c2"
+    },
+    "calibration/20261012T161640_552187021/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839808.6763546,
+      "sha256": "65ae039725f4b70c5af03064ccf3c880fdbaa69a82044960a2d822a827683ae6"
+    },
+    "calibration/20261012T162048_991738560/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840057.3180108,
+      "sha256": "17db9c7dfd994ab79f8bc2531251d588f22a5159034106f3351754a77b9998e2"
+    },
+    "calibration/20261012T160700_030879824/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839228.139152,
+      "sha256": "623b8125f0e59d6364f74148f8d9af4b1394c03ca47f5483ac7c73dd5de58029"
+    },
+    "calibration/20261012T155531_567464263/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838539.9148073,
+      "sha256": "f8ae744fc1886d54d378c2d1d00416c7e038f321e19e8cb146f890dcbafabaa5"
+    },
+    "calibration/20261012T160524_450993612/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839132.6263447,
+      "sha256": "490861d86c78f6feeebab98fb0d2568edd74dc2b274c16b43a1e5cdf6dd2168a"
+    },
+    "calibration/20261012T155940_315441939/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838788.6023588,
+      "sha256": "998c7e5b0875272d45a122455093616824074468bd8687f2f58b02e7e0056357"
+    },
+    "calibration/20261012T154811_902595959/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838100.1650932,
+      "sha256": "725ae0053cf2868131d095addfb815f3c4daffdb0dd6275ca51acc329f10ebb4"
+    },
+    "calibration/20261012T162108_246041773/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840076.362029,
+      "sha256": "96d7c218a36bf065b9d78489246a42169d15365e50962cb22108ccd7cae3a3a7"
+    },
+    "calibration/20261012T160855_047540693/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839343.1845303,
+      "sha256": "f7babda2d7a49514d7a6286b6348263c530d4d8c9e6166f79ddfb655005f640c"
+    },
+    "calibration/20261012T162029_909353216/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840038.0627077,
+      "sha256": "7ba99ca9fb43ebb8cd7390bcc06f404e5a9ef20f3e0489b9fec314fd49b78429"
+    },
+    "calibration/20261012T161815_889171308/report.json": {
+      "size": 2288,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839904.124386,
+      "sha256": "2725dfeec77ddccf251862cf66d96a234d3bd6a7cd7fad21242a621d296c288f"
+    },
+    "calibration/20261012T162458_197945194/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840306.2648532,
+      "sha256": "355da6e26e93f2568550a07f1d80b69b2cd7d23853738f041d71780fd9a0b146"
+    },
+    "calibration/20261012T155239_720484550/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838367.7841566,
+      "sha256": "e3c1e6d80443eefc947a7680006d28e112bd99d3e0a55ebdb7fca7b633f0f8f8"
+    },
+    "calibration/20261012T155707_437339265/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838635.7371662,
+      "sha256": "2856b3aba96994bdd417188fb741d092c5d77e0fda46363955e148803e86a72e"
+    },
+    "calibration/20261012T162547_373485203/report.json": {
+      "size": 2537,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840373.0007703,
+      "sha256": "47c0fb1cc8894cadad435b3b03b33805986326941b6835857e0bfd82d81d303c"
+    },
+    "calibration/20261012T161127_815558297/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839496.1740391,
+      "sha256": "85b9b08f9ea3f18a5c1b15f5cc28cc6aeb3d4229a6fb192b2fbc34064f2e5538"
+    },
+    "calibration/20261012T154947_761457533/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838195.9604197,
+      "sha256": "c06ae062cdbcd46bc6f30c6abccb38c1e58a74a109b830e8ca4731d681671ae1"
+    },
+    "calibration/20261012T155142_614972666/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838310.6909263,
+      "sha256": "517e688245fcf962097e7b7edd8412157e3c9efcc7b84bac82cf6a5a5f4b1d00"
+    },
+    "calibration/20261012T160621_750608751/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839190.0270185,
+      "sha256": "3753249cd0aa76077f0bc6d835a80068fb444d1e7e185aaf150a4ad9f424053d"
+    },
+    "calibration/20261012T155433_957734784/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838482.081564,
+      "sha256": "854e2846bf4c50524914000b9fada8901fe9bafbcc5585534c2899940011594c"
+    },
+    "calibration/20261012T161543_130235471/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839751.4113786,
+      "sha256": "1f09bc45514c4d6938daebc42738725522fc5440e20d0a7fc56e6d23a7443f22"
+    },
+    "calibration/20261012T154733_343296928/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838061.6255488,
+      "sha256": "6d199ae189ab37776e4c0b7518dd938df7bca1dcbdbbbaca7d9b1650f4d69ac4"
+    },
+    "calibration/20261012T160251_476061801/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838979.5613153,
+      "sha256": "f1fee1e2e45fa4a5f6a3a50b583ef7dfbb705b940c31cd984d637f80e2f6fb3a"
+    },
+    "calibration/20261012T160018_767420783/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838826.8478105,
+      "sha256": "4d7577ff78ce3e7ae57afba0c4c00907d0db91bd57b023ed949432c69b52ccd8"
+    },
+    "calibration/20261012T160543_528903437/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839151.797888,
+      "sha256": "a774286c660ae38bddcbebaf48ee603d463bd28f832900d85e4cb784c890780a"
+    },
+    "calibration/20261012T160037_708182457/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838846.0589695,
+      "sha256": "b78f44992829e2ede8d645def70e070f630d2f3a96d5dffd068cf4189b95032f"
+    },
+    "calibration/20261012T154850_442701152/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838138.6381607,
+      "sha256": "28bd2d7d1afbc37e620c2eee1b232c1204d397916d0619e593b3896ab230c863"
+    },
+    "calibration/20261012T161147_079887103/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839515.1820989,
+      "sha256": "30ec59a26b907bff4e6e6ba49bf29b201c3945856f8ecb2973b73b1b00d320da"
+    },
+    "calibration/20261012T154928_593136904/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838176.8057795,
+      "sha256": "04b9d33b53f319fada416b522bf5b9358c37f59c4f09dc006cb46eb6d5994047"
+    },
+    "calibration/20261012T155726_608295864/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838654.9663024,
+      "sha256": "2795cc647aa4114be06902e3620851c4adba512f9ee6a4f5de5e8ae5da3a9fef"
+    },
+    "calibration/20261012T160738_135913486/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839266.394283,
+      "sha256": "4938183ee8441ba78527d896a47a1cf368dc047105768f217f65595a36e68254"
+    },
+    "calibration/20261012T170231_960195157/report.json": {
+      "size": 2540,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791842577.4886065,
+      "sha256": "a1fc6ca7493c249152bde17ec77d2150ad966042fc12381d4809707e89bc4bc0"
+    },
+    "calibration/20261012T155336_746087208/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838424.85735,
+      "sha256": "68d3ce1d1114d680b07e1d63cd8cfe4dbbc3885db28094f00947290dc38ee71f"
+    },
+    "calibration/20261012T155959_574247031/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838807.807821,
+      "sha256": "5a682cf297fa7bc97f764119b6807868667adf35ea64cbd020aca9433b7f782c"
+    },
+    "calibration/20261012T160757_304427958/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839285.5243185,
+      "sha256": "34e0480c88550d20ff15608b20210db00d77661fa0376b3ddd3b364f3cee2934"
+    },
+    "calibration/20261012T161402_136284515/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839650.1836753,
+      "sha256": "7c9e764cc91e440ebe50fb43e0dfda41d5288e3cf4e4511981fd98617a68cef8"
+    },
+    "calibration/20261012T165538_399773275/report.json": {
+      "size": 2538,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791842163.7990537,
+      "sha256": "f73412b619083d842120c44b5d287192e5bcd54c7a98ec417b91d8e0f4e296fe"
+    },
+    "calibration/20261012T161659_542126661/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839827.7195742,
+      "sha256": "5b7f89ff0cc1fc89f5c2111f23045ca974731e5a03e362365f9da70968f243dc"
+    },
+    "calibration/20261012T162146_593071620/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840114.9523842,
+      "sha256": "0bdd108cf667e9c8303beb5ced3737bb7e96b7893517344510fd9366ac2a53c0"
+    },
+    "calibration/20261012T161011_415234991/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839419.5077407,
+      "sha256": "6db90f0ebdc2446a565db7f60bb66385a64ecf1197527e01dc20684b0cbead06"
+    },
+    "calibration/20261012T155843_030452428/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838731.1895597,
+      "sha256": "171c2b34131abc2502cdde34f6a6f8ecd1299178fa555b53f1c605015bcb56a6"
+    },
+    "calibration/20261012T162400_984682498/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840249.1834536,
+      "sha256": "206583600858ad25217ebcec6a7942f72fd847d83ce9dd8526a96fd31b140f7b"
+    },
+    "calibration/20261012T162439_124258461/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840287.2087355,
+      "sha256": "c26a6bf6488ba6591c8d21c3bbf023307968f766f4c9f71c69bb1dba027713f7"
+    },
+    "calibration/20261012T160952_338831663/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839400.4276836,
+      "sha256": "49194309d45748e3eca69f0338e1f424a774e63ebc813cae0472eba6bf3fc8bc"
+    },
+    "calibration/20261012T162517_155364037/report.json": {
+      "size": 2241,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840320.3202455,
+      "sha256": "be5f7f5899e50435a07b72de8076b79c7f0889963eb920c8beb8fa770a5a8257"
+    },
+    "calibration/20261012T160933_282994476/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839381.42766,
+      "sha256": "13696c4ed0f18e73b82afa1cf5ef93df08ac5f6619f2b36b5f134de54be65d16"
+    },
+    "calibration/20261012T162010_845580416/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840019.0375242,
+      "sha256": "9aa467d5df0cc217b71901451947c35803410cf8a7deee90545dc3852700fa96"
+    },
+    "calibration/20261012T154831_071184698/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838119.4910767,
+      "sha256": "30f8429fed3186382434c6e64dfa2f1e6500a6236aeba5b0fc023583700f9e2b"
+    },
+    "calibration/20261012T160602_685791388/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839170.8689458,
+      "sha256": "1c7c5a7e292cc6d2066761e94889bae9e6049edbae739b3c78b685f1b5286e29"
+    },
+    "calibration/20261012T154635_441986214/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838003.9624486,
+      "sha256": "dcf0ab4d98cfd92952f41d7dfc8600e55f6c09c01afc525574976cdc4c300638"
+    },
+    "calibration/20261012T155104_185726282/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838272.390932,
+      "sha256": "9b88b903c321ffd7cac8817053249e7cd6464b295f41a27c7fd8ad0ccc92f7e8"
+    },
+    "calibration/20260923T111448_101227706/report.json": {
+      "size": 4664,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790180180.3086185,
+      "sha256": "bab5c65cdaa76bc432b2b8144471925e243af18dc4eae9d0bf3b0c14d09feac3"
+    },
+    "calibration/20260923T111448_101227706/workspace_map.json": {
+      "size": 1456,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790180174.2770567,
+      "sha256": "b66028c082d30e9758c94e377e14b41e70eaa0963663779bd3675ba9d25837a6"
+    },
+    "calibration/20260923T111448_101227706/intrinsics.json": {
+      "size": 2180,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1790180174.2769673,
+      "sha256": "fe40dbfe2fb5c6774405574953282db9359aa0321d7ef5170d2f35776ba33375"
+    },
+    "calibration/20261012T160446_322137893/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839094.4067478,
+      "sha256": "3cede6836b1aa226b913357e45ce33abe5eb32edf8beb0030fb334de41876470"
+    },
+    "calibration/20261012T162341_718109059/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840230.0744436,
+      "sha256": "a25f94fe64aba3556299a0c82e2651379db0d30dfa0ac8b1230ee530b2c25d96"
+    },
+    "calibration/20261012T155123_347940116/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838291.5798526,
+      "sha256": "da30ff73cc0ab59577a7d4f8913b9630f14664948dd1a3e0aeeb9d95eef4ba18"
+    },
+    "calibration/20261012T160505_375457186/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839113.4637675,
+      "sha256": "8f2c8c6b77e23aa62c6b99fd4ea4fd59bfb320b96b0f81171c35131e733b316e"
+    },
+    "calibration/20261012T155902_067853120/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838750.2625737,
+      "sha256": "0b58eb8515b29643a68f907799719e314b8e05986f15378dd3276dca2d001363"
+    },
+    "calibration/20261012T160056_975353655/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838865.1149457,
+      "sha256": "83a04112183d801262be6b0f10a3df26a7c44a5c11edb30de136a43f29de9a2f"
+    },
+    "calibration/20261012T161718_584813412/report.json": {
+      "size": 2287,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839846.702904,
+      "sha256": "1578626c681eb78177696e5b2423d52d43d24ffc44ca5d81ddb3606841a43246"
+    },
+    "calibration/20261012T155258_694080314/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838386.7632136,
+      "sha256": "c235e8a20e5a80b1d4443417c245fd1d32ca3b353953634828c7f44116b827b7"
+    },
+    "calibration/20261012T160329_529652506/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839017.6324286,
+      "sha256": "880829f36e443ff9ae8e4292f6ffa6e836d2598d9c5882e601cb9f6087699fad"
+    },
+    "calibration/20261012T155453_131674329/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838501.2966914,
+      "sha256": "27ac95f2d18f9b99112aa9b2bd3704a32c20315fbdfc667c3a062a1d4c27cd64"
+    },
+    "calibration/20261012T161225_451344897/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839553.5962026,
+      "sha256": "1a33da9dbb074461542966ec0d787190702cb47e63aafad7774859a7992f4102"
+    },
+    "calibration/20261012T161244_535969034/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839572.7292457,
+      "sha256": "fadfad4335a57232f6005ee22f256f3d22dab455c08c99f253b8adbcd108f3bf"
+    },
+    "calibration/20261012T161343_063877067/report.json": {
+      "size": 2288,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839631.2174716,
+      "sha256": "ad3fcd218c001341effc3721cd5bf74399e1a288b26b76696029b88040ff800e"
+    },
+    "calibration/20261012T162322_687293303/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840210.7974648,
+      "sha256": "a5ae3fbc2a90396bc8b4e1a8fb605096f319d56232235983054564be2857b856"
+    },
+    "calibration/20261012T161206_250959522/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839534.4741223,
+      "sha256": "cdbd6ca46aa32dd60e3b5db674327815627218b69c6b123760e1115a730b362e"
+    },
+    "calibration/20261012T160407_861349045/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839056.0905826,
+      "sha256": "4e5683da27a92070a320b95dd6ab42c7fe8314417a5d16907027846636d50bc3"
+    },
+    "calibration/20261012T160640_917790339/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839209.0022094,
+      "sha256": "0e5cfbb75ffd755142af5325ae9f94ff81c6643fa30827646127f31c46ccf78e"
+    },
+    "calibration/20261012T155045_034701475/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838253.2146783,
+      "sha256": "5a38ab7f633e0159fd347ae780513c412c3eed84ec485251ef7778fe95938295"
+    },
+    "calibration/20261012T161932_584436395/report.json": {
+      "size": 2288,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839980.6652033,
+      "sha256": "2eadef4d3cb13f814ad5a9edf1488ac2c9b477f81882db2f029af8d1849ea10b"
+    },
+    "calibration/20261012T154752_625513685/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838080.8818681,
+      "sha256": "73215e30c38b027243da2730eef58a637fba04f23f0e30d32ed5e34d8ea7f1bd"
+    },
+    "calibration/20261012T155824_028134758/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838712.1211178,
+      "sha256": "4eeee34269ddfe7a5b7cb15fb722472b91c6e146e182afcec6178d6800499bf7"
+    },
+    "calibration/20261012T162420_076091535/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840268.1835673,
+      "sha256": "7b11e3747aee97a22b0f0c11df9ec5972157bc857403f2a33a4e886efd418f2b"
+    },
+    "calibration/20261012T155550_831239723/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838559.1288705,
+      "sha256": "7ddbc1b785eca10a92edc4aabcddb6d354af58a1d9953db6dec91232072980ec"
+    },
+    "calibration/20261012T162225_134015236/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840153.475712,
+      "sha256": "50c722cd558528dabd1e640d32785a1a714b8db4404129b867317a21b6a3b75a"
+    },
+    "calibration/20261012T155629_168922063/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838597.2640867,
+      "sha256": "359e1ccec2521760bc6e89a701133ecfe821746798d7061f1814bfd20102a0f0"
+    },
+    "calibration/20261012T160154_089512222/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838922.1821365,
+      "sha256": "6ca4ad5a420ffae97bbab7df165ac03cb5391c628b4f98ab19f0fff425454d66"
+    },
+    "calibration/20261012T160816_499319449/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839304.6114743,
+      "sha256": "bf2fb425475b81e2b1987e1c4292b8c9d88ac195e6fc0cbdd4a3985b3f5aaf31"
+    },
+    "calibration/20261012T155201_580424516/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838329.7291188,
+      "sha256": "b4acbe17d76b2e7efaefafcbc5f0631717a3683d89debb6be707e3daa25562d7"
+    },
+    "calibration/20261012T161421_113543189/report.json": {
+      "size": 2242,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839668.277405,
+      "sha256": "d00033e99f926eede25ce11f5cffd07c9e026032d292fa35107fc71cda7e9bb9"
+    },
+    "calibration/20261012T160427_030935852/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839075.3286579,
+      "sha256": "95bbb8f9e3b812568195a559eb14f5dd77fb08c14419aa73ae0045738f92b9d4"
+    },
+    "calibration/20261012T154654_923075508/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838023.3145497,
+      "sha256": "70e86d4ec98a0dd840510f25860930d3a7900ab9025079278a45d530c79a2488"
+    },
+    "calibration/20261012T161504_863786417/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839713.076995,
+      "sha256": "eee323f45f8d1f0118b767033020292a905d931e11972f00124322ceaea6ca91"
+    },
+    "calibration/20261012T155512_297158845/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838520.6277413,
+      "sha256": "4af3e3f43d3a6a56579c4240167b4e6089b9842c8a84f1ce8bf18faac02fdc51"
+    },
+    "calibration/20261012T161303_687746068/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839592.0233262,
+      "sha256": "55de609415611d6918c008cd0b551e2ae09ecd33cf29de660865f74eb6487cc6"
+    },
+    "calibration/20261012T160835_772028259/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839324.0578544,
+      "sha256": "f251dbe046a66e8f04a976d85a0336a28e05469c7606be54db3e9ee2021330ef"
+    },
+    "calibration/20261012T161913_421269743/report.json": {
+      "size": 2288,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839961.5251486,
+      "sha256": "04dabae0e3f436cbae445e50d93b39c5e1fe045f46479f33467f1b9d7e5d625a"
+    },
+    "calibration/20261012T162205_865902431/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840134.2746835,
+      "sha256": "463736caa50f26e2491917fad5e04542f16282f2a7225094de1e830d93acd786"
+    },
+    "calibration/20261012T155317_773169617/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838405.8282814,
+      "sha256": "52fe54ca16a344a7beaa90a3be1aeba0d5586589e29eedc0cd6233943fefe762"
+    },
+    "calibration/20261012T160914_108962213/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839362.301591,
+      "sha256": "365459b7a21e3ad3955f7b631e1132d40c09310900e913596b06ff8a7366c94d"
+    },
+    "calibration/20261012T162127_338658833/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840095.7132244,
+      "sha256": "a3280a7518b7880ac4e902417e686e33ea8186fc6dc19e6ae0d60453c077c543"
+    },
+    "calibration/20261012T161108_743987594/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839476.914047,
+      "sha256": "ddb53ce0df426698c300d645a6a10e56ac2ec67bdfd8cadd9fec94dd177e5c7c"
+    },
+    "calibration/20261012T160348_489657397/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839036.928518,
+      "sha256": "adad6a80e739aca32282fa4db43216525dc16e53ea08bf8ef39e4b427a18535c"
+    },
+    "calibration/20261012T160310_464205243/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838998.5473545,
+      "sha256": "2c7515fb98121bc6ae095a3148360580b4e7fd2ec2238e67d6d893b0bff02e4b"
+    },
+    "calibration/20261012T155745_903183586/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838673.9473004,
+      "sha256": "c8efe51ff8be1949bd1a2658584aa1593985928bf9e84b6ee3fb762aab2afd14"
+    },
+    "calibration/20261012T155414_982519377/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838463.046644,
+      "sha256": "477da1f7edb7f7ec4da9c07bac8c0fc20147d4863f1257a6f60e2e417b4caa9c"
+    },
+    "calibration/20261012T160134_997293388/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838903.0960705,
+      "sha256": "ee901051cff0054b1837cbb69c826f8f8acdcd495060f4e76fd731c80ac0c20d"
+    },
+    "calibration/20261012T161049_650682932/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839457.8398736,
+      "sha256": "50ca7c34b476324e473859d1733afd763d71e8a835f891edc5c5363b21b860c5"
+    },
+    "calibration/20261012T161445_788347079/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839693.9729357,
+      "sha256": "0d17b722a70d684718a5764a6a5d4ce0fb0cbe2cbf739dd1521217db3580ee78"
+    },
+    "calibration/20261012T161854_141500684/report.json": {
+      "size": 2288,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839942.4318042,
+      "sha256": "1e427881dccbc7090638f1a728ad8a1b0f3cbed7b6f8253d109ea5d74c9d4421"
+    },
+    "calibration/20261012T155220_671963996/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838348.83139,
+      "sha256": "7c7b383944a879e2cd55b9982892e52995c83c20fc8ff36e8f99bba6151fc473"
+    },
+    "calibration/20261012T161030_501186281/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839438.738811,
+      "sha256": "b28f8a9c1efd4eeb7b64997fdb5d7f070318aa1384702b3159f801b1c62471b3"
+    },
+    "calibration/20261012T160213_169910192/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838941.4232194,
+      "sha256": "77b98c2a340f87fe90540bea99a61c5be60d221124e56f7174513d834abd886f"
+    },
+    "calibration/20261012T155648_290905410/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838616.5240958,
+      "sha256": "34ece3e0c64323f563181f1eefed1f3c957c9a4abfd77d96944978a7500e1233"
+    },
+    "calibration/20261012T155025_932479830/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838234.1465724,
+      "sha256": "6bb496e126bbfad098404883a3f7b2c55e18502cb3a7cd597037004d78d920ec"
+    },
+    "calibration/20261012T161602_406361904/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839770.505083,
+      "sha256": "e78fb6826081d242cd6fcf2679c5e6cb2a5bb2151712edbec71cce0db27c74ee"
+    },
+    "calibration/20261012T155355_709964649/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838444.0464306,
+      "sha256": "a76786bca8f2f9276257c7b843876d51c83b9de5a35c2c373dffb41d8a565759"
+    },
+    "calibration/20261012T162303_474416341/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791840191.6779954,
+      "sha256": "80b14f24d9cb048f4f68871de3ef84420be5aaea16ead03328a16bc75fd9f97e"
+    },
+    "calibration/20261012T161737_645573124/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839865.90701,
+      "sha256": "69595011e6da6787280ff3abbc5834d89ea40e1c1622aff03ced3b006dae6c29"
+    },
+    "calibration/20261012T161951_689098228/report.json": {
+      "size": 2289,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839999.8863397,
+      "sha256": "2a418c8d32fcbdad91e27c6e7cbf88708abcc420fd663fc7d35c04e9b86d1cb3"
+    },
+    "calibration/20261012T160116_043075069/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838884.1270144,
+      "sha256": "652b89f86ecfd4f35539e41a3fbc3caea233ad23ca00b1e0d591307462a8f08f"
+    },
+    "calibration/20261012T161756_924580458/report.json": {
+      "size": 2288,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839884.9723048,
+      "sha256": "21b992c5d6a42b246b5b2946d353a2e6f2bd4575e2a5ee0f4f7e287cc1a6da72"
+    },
+    "calibration/20261012T155609_995387006/report.json": {
+      "size": 2291,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838578.2369957,
+      "sha256": "4d72aa462b95b064381dd5ca1810030c0359841e3bfaf983ec0ef747c858aa2e"
+    },
+    "calibration/20261012T161621_501729366/report.json": {
+      "size": 2290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791839789.6162636,
+      "sha256": "5e5f5749ed597b6e36fdb3a6b76baccdffdb66de440c6f2a02fafe5c4b6fddb0"
+    },
+    "calibration/20261012T155804_856666330/report.json": {
+      "size": 2292,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791838692.9915583,
+      "sha256": "494288b14c4cd6171c80f116aef9f50b6f2a0dfc4ed702d2bb2b324897010e86"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/grid.json": {
+      "size": 1071290,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246297.632122,
+      "sha256": "b327acc61eed2d338a913cbd79bf8b1cfe3759c3045db131653feb7f5b9238ef"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/current-kinematic.json": {
+      "size": 5134,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246297.9956965,
+      "sha256": "4f3b91370b029cb2f1cdd2b791233331f17990b7fbbf1ea60b9759a2e96ca8bd"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/current-kinematic-cells.json": {
+      "size": 610909,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246297.972875,
+      "sha256": "1cdab618e512f8563761c9bd2bf407762784303e338a60535a255a4f58d27ccf"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/lifetime-kinematic-cells.json": {
+      "size": 611532,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246298.605162,
+      "sha256": "b8f231d0da05f2a4cb1075313277f4729ca1a0bec61bd1ccc4cd89b48cda2371"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/lifetime-task.json": {
+      "size": 2454,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246298.845917,
+      "sha256": "6c61e89cbc5f5353d32de04ab770f3569c663131c04e176945a45fee21887515"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/complete.json": {
+      "size": 88,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246298.8534374,
+      "sha256": "48667094c2b759c1b4af23e9627b3d3b66e1abfc4e899fbf1cc729fa6522fb90"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/lifetime-kinematic.json": {
+      "size": 5146,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246298.6249073,
+      "sha256": "33d0671e5c90562381a1585c9077aba6da94a9546602939d2d7b62a19930c9d3"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/current-task-cells.json": {
+      "size": 609591,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246298.1292474,
+      "sha256": "1e79fb73d6dd28c3c30ba51536b84fad70472dff7ad5acd33a17847a482570ed"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/current-task.json": {
+      "size": 2448,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246298.1493526,
+      "sha256": "259543f2eee37ebcc800bc8faee00298d61ee33218d6a5193a2b0477c75b7859"
+    },
+    "grasp_coverage/0cef9fb67433fc09ab4fc99a/lifetime-task-cells.json": {
+      "size": 609591,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791246298.8246198,
+      "sha256": "1e79fb73d6dd28c3c30ba51536b84fad70472dff7ad5acd33a17847a482570ed"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/grid.json": {
+      "size": 1048154,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245923.5126572,
+      "sha256": "303197d881e30a5e224e83a26aa85b971fe1b4f85069dadb2d2d4c1fdaea5a98"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/current-kinematic.json": {
+      "size": 5136,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245923.9919767,
+      "sha256": "09e6952b22b24e13ed914e21d6ea77868769f5dde1bfd7ae49c28aebefbaac15"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/current-kinematic-cells.json": {
+      "size": 610909,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245923.970201,
+      "sha256": "1cdab618e512f8563761c9bd2bf407762784303e338a60535a255a4f58d27ccf"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/lifetime-kinematic-cells.json": {
+      "size": 611532,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245924.615283,
+      "sha256": "b8f231d0da05f2a4cb1075313277f4729ca1a0bec61bd1ccc4cd89b48cda2371"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/lifetime-task.json": {
+      "size": 2454,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245924.8649607,
+      "sha256": "eecda7367d5a588b03da6dea141add2f380a00b02893e937dfe62fc2f7d4422a"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/complete.json": {
+      "size": 88,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245924.8777835,
+      "sha256": "83cecb920afcb9d5f4ef8429eaece16faef2de1772835134a892796441509edd"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/lifetime-kinematic.json": {
+      "size": 5146,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245924.6394596,
+      "sha256": "938efb08c6e3c0b71043139673c64f6a50f84413b828eb430ee44e37491bcbb5"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/current-task-cells.json": {
+      "size": 609591,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245924.1301854,
+      "sha256": "1e79fb73d6dd28c3c30ba51536b84fad70472dff7ad5acd33a17847a482570ed"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/current-task.json": {
+      "size": 2449,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245924.1546361,
+      "sha256": "45c3602e7c849be5b66e7a3f2100fe2ea583fc3f6aa41ad184e5b55de8ccf8db"
+    },
+    "grasp_coverage/4cff82f19da24f88d98b41d1/lifetime-task-cells.json": {
+      "size": 609591,
+      "mode": "0o600",
+      "uid": 1000,
+      "gid": 1000,
+      "mtime": 1791245924.8405528,
+      "sha256": "1e79fb73d6dd28c3c30ba51536b84fad70472dff7ad5acd33a17847a482570ed"
+    }
+  },
+  "baseline_manifest": {
+    "version": 1,
+    "files": {
+      "TOOLS.md": "cc1bfbc144b6a6c99a08f5237ad3fff7fe55b111904705a836cf4777ea12126c",
+      "instructions.example.md": "4e827734deca9ee73c74c9cc088b2baa180d2d032efc5ad3a5790c7ef800de89",
+      "tools/ik.py": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0",
+      "tools/fk.py": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d",
+      "tools/camd_client.py": "6fb0b305174528d3cd5741972ccfa80c6bf548e7621ad3f7d08d0d9a3267d0ed",
+      "tools/recording.py": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6",
+      "tools/calibrate_workspace.py": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0",
+      "tools/provenance.json": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a",
+      "tools/grasp_coverage.py": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518",
+      "README.md": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea",
+      "robot.py": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c",
+      "robot_resources.py": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4",
+      "calibration-evidence.json": "c4ebda641fd7435df2321cdc06ab56b8aca1f69b5f19e366c068e1049fa6c997",
+      "camera-coordinate-reference.png": "d3ecd0eaae5c4f30e0be6f676248454f0f9211653cdb77faf1e58274a5c08536",
+      "jaw-axis-evidence.json": "8a902db02d87eb99cac08673b0ca29d8d4bc4bbed83af7bf45f432df3d0e32d1",
+      "robot_geometry.json": "6f91f118b3e4867cca41efbbf49cb77a67138382c1b91b9cef8e56d0e1ef5f55",
+      "gripper/0-wrist.jpg": "361bdaa08ad2a54bef610a1beb2dfeb6d301c2cf29cb524ff5c02dbff91fc4ac",
+      "gripper/15-wrist.jpg": "14ebd0c3242e7e64c92f5d7827162a6e41fb4546c83f1abd1d58304a0259d7dc",
+      "gripper/30-wrist.jpg": "871fc21dceaede26475df14b9f8586ded8d9819fd091d81cdf596e9eba8358f4",
+      "gripper/60-wrist.jpg": "c23733ca33b714b6623e3dd1edd6bbfc2dd68399ef3c3f2ec3619e18f6398d50",
+      "gripper/README.md": "1f0267be167eefdbae15fae9527761009242030ccdb66ee28ac9f1ed954c7fb3",
+      "ROBOT_RESOURCES.md": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea",
+      "tools/robot_resources.py": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4",
+      "tools/robot_geometry.json": "6f91f118b3e4867cca41efbbf49cb77a67138382c1b91b9cef8e56d0e1ef5f55",
+      "connection.json": "9a81e86aaecce7481a52aa22723caa0bd32f3b147951cf452f58f3e57f3d3651",
+      "robot_plan_store.py": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6",
+      "motion_commands.py": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115",
+      "robot_collision.py": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7",
+      "so101_collision_geometry.json": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "trajectory_execution.py": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a",
+      "robot_geometry.py": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e",
+      "robot_camera.py": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156",
+      "robot_planning.py": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca",
+      "robot_motion.py": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c",
+      "gripper/empty-wrist-reference.png": "a3a9fefa48656a3fa44e3e86afa221b016da290c61a2fab07c126d96d4ad1c1e",
+      "tools/robot_plan_store.py": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6",
+      "tools/motion_commands.py": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115",
+      "tools/robot_collision.py": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7",
+      "tools/so101_collision_geometry.json": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104",
+      "tools/trajectory_execution.py": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a",
+      "tools/robot_geometry.py": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e",
+      "tools/robot_camera.py": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156",
+      "tools/robot_planning.py": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca",
+      "tools/robot_motion.py": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+    },
+    "sha256": "57b5a9ef83304e7705a1889b0eb5dae68ad1b00d760422648684c4627154e566"
+  },
+  "baseline_files": {
+    "robot_plan_store.py": {
+      "size": 2791,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.443408,
+      "sha256": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6"
+    },
+    "motion_commands.py": {
+      "size": 5648,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4434683,
+      "sha256": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115"
+    },
+    "robot_geometry.json": {
+      "size": 4221,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4379833,
+      "sha256": "6f91f118b3e4867cca41efbbf49cb77a67138382c1b91b9cef8e56d0e1ef5f55"
+    },
+    "ROBOT_RESOURCES.md": {
+      "size": 15244,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4390671,
+      "sha256": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea"
+    },
+    "calibration-evidence.json": {
+      "size": 8051,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5045288,
+      "sha256": "c4ebda641fd7435df2321cdc06ab56b8aca1f69b5f19e366c068e1049fa6c997"
+    },
+    "robot_collision.py": {
+      "size": 23373,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4435866,
+      "sha256": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7"
+    },
+    "so101_collision_geometry.json": {
+      "size": 326689,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.443722,
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104"
+    },
+    "TOOLS.md": {
+      "size": 6242,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.505549,
+      "sha256": "cc1bfbc144b6a6c99a08f5237ad3fff7fe55b111904705a836cf4777ea12126c"
+    },
+    "robot_resources.py": {
+      "size": 37809,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.437719,
+      "sha256": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4"
+    },
+    "instructions.example.md": {
+      "size": 195,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 0.0,
+      "sha256": "4e827734deca9ee73c74c9cc088b2baa180d2d032efc5ad3a5790c7ef800de89"
+    },
+    "jaw-axis-evidence.json": {
+      "size": 1808,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5047064,
+      "sha256": "8a902db02d87eb99cac08673b0ca29d8d4bc4bbed83af7bf45f432df3d0e32d1"
+    },
+    "trajectory_execution.py": {
+      "size": 27417,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4440475,
+      "sha256": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a"
+    },
+    "README.md": {
+      "size": 15244,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4348426,
+      "sha256": "3b8baa052935bc871c121aa01afcf11ca1694037588144b7bdc9be340f0374ea"
+    },
+    "camera-coordinate-reference.png": {
+      "size": 161301,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5045848,
+      "sha256": "d3ecd0eaae5c4f30e0be6f676248454f0f9211653cdb77faf1e58274a5c08536"
+    },
+    "robot.py": {
+      "size": 6021,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.435026,
+      "sha256": "936f5fd7fe74d2807c865a02202a80e89dd1ce375ff34978491a5b57d851605c"
+    },
+    "connection.json": {
+      "size": 49,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5055072,
+      "sha256": "9a81e86aaecce7481a52aa22723caa0bd32f3b147951cf452f58f3e57f3d3651"
+    },
+    "robot_geometry.py": {
+      "size": 18807,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4442017,
+      "sha256": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e"
+    },
+    "robot_camera.py": {
+      "size": 5408,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4442735,
+      "sha256": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156"
+    },
+    "robot_planning.py": {
+      "size": 13847,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.444336,
+      "sha256": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca"
+    },
+    "robot_motion.py": {
+      "size": 5759,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4444041,
+      "sha256": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+    },
+    "manifest.json": {
+      "size": 4362,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4509864,
+      "sha256": "3ea1ce76c270f205c1796f4f004c0f9ec052f7ea294874c76d21e588601bc234"
+    },
+    "tools/calibrate_workspace.py": {
+      "size": 232725,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.445972,
+      "sha256": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0"
+    },
+    "tools/robot_plan_store.py": {
+      "size": 2791,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4452004,
+      "sha256": "4556074b141e9a52aae3e5bfc51558c429a19add1a57a41f91b091c0ffaf31c6"
+    },
+    "tools/motion_commands.py": {
+      "size": 5648,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4452612,
+      "sha256": "de6b8e191aad861c750f9795b3e709badc1da9c42a5f00969d6e8337e5a3e115"
+    },
+    "tools/robot_geometry.json": {
+      "size": 4221,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4426045,
+      "sha256": "6f91f118b3e4867cca41efbbf49cb77a67138382c1b91b9cef8e56d0e1ef5f55"
+    },
+    "tools/robot_collision.py": {
+      "size": 23373,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4453242,
+      "sha256": "dca8cab485ac113c43d7e01167ee094d9f1730ff6d2ab1cca24dbfe6ab44c6f7"
+    },
+    "tools/so101_collision_geometry.json": {
+      "size": 326689,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4453943,
+      "sha256": "d45d1a3bd81bee4e9b452160e13cf8dc2f1bff82354dc63fe850d7eabea70104"
+    },
+    "tools/robot_resources.py": {
+      "size": 37809,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.439276,
+      "sha256": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4"
+    },
+    "tools/provenance.json": {
+      "size": 745,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 0.0,
+      "sha256": "a452a8befb2077c4d56e71297c6cfadc2c0357393dac0f86c6e92d92aef2f93a"
+    },
+    "tools/grasp_coverage.py": {
+      "size": 2530,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1791245773.2735062,
+      "sha256": "c11f6010b40c10a50ebfe5c90147daab25cad2c081ad93462d9a9f317bf68518"
+    },
+    "tools/trajectory_execution.py": {
+      "size": 27417,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.445603,
+      "sha256": "cd102157d4792935e7c2c9a2f0ab82003e25edb68a8dd77895dcd7843094ef0a"
+    },
+    "tools/ik.py": {
+      "size": 11347,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 0.0,
+      "sha256": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0"
+    },
+    "tools/fk.py": {
+      "size": 11646,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 0.0,
+      "sha256": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d"
+    },
+    "tools/recording.py": {
+      "size": 2197,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4462514,
+      "sha256": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6"
+    },
+    "tools/robot_geometry.py": {
+      "size": 18807,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4456782,
+      "sha256": "14b3e531c0b5adecb20f48c5aa3e92a387c0299156394bc4a8e4fd488709ef4e"
+    },
+    "tools/camd_client.py": {
+      "size": 5375,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 0.0,
+      "sha256": "6fb0b305174528d3cd5741972ccfa80c6bf548e7621ad3f7d08d0d9a3267d0ed"
+    },
+    "tools/robot_camera.py": {
+      "size": 5408,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.445776,
+      "sha256": "23f7c467020847c6990739e3ff5b8e9bc425f5b0c1e8971ec644f501c0ee2156"
+    },
+    "tools/robot_planning.py": {
+      "size": 13847,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4458427,
+      "sha256": "bad2dbe6d406ed6a864a8837ad63236e440860b850c7b77b5d57658451d1f4ca"
+    },
+    "tools/robot_motion.py": {
+      "size": 5759,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4459078,
+      "sha256": "fbebe663944efaa649bc671254ad1251dae1318d1439f19cc308caf41db38a1c"
+    },
+    "gripper/60-wrist.jpg": {
+      "size": 119688,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5051663,
+      "sha256": "c23733ca33b714b6623e3dd1edd6bbfc2dd68399ef3c3f2ec3619e18f6398d50"
+    },
+    "gripper/0-wrist.jpg": {
+      "size": 124576,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5048394,
+      "sha256": "361bdaa08ad2a54bef610a1beb2dfeb6d301c2cf29cb524ff5c02dbff91fc4ac"
+    },
+    "gripper/30-wrist.jpg": {
+      "size": 123432,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5050578,
+      "sha256": "871fc21dceaede26475df14b9f8586ded8d9819fd091d81cdf596e9eba8358f4"
+    },
+    "gripper/README.md": {
+      "size": 1953,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.4387748,
+      "sha256": "1f0267be167eefdbae15fae9527761009242030ccdb66ee28ac9f1ed954c7fb3"
+    },
+    "gripper/empty-wrist-reference.png": {
+      "size": 1257972,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792653456.444482,
+      "sha256": "a3a9fefa48656a3fa44e3e86afa221b016da290c61a2fab07c126d96d4ad1c1e"
+    },
+    "gripper/15-wrist.jpg": {
+      "size": 124312,
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1792598399.5049393,
+      "sha256": "14ebd0c3242e7e64c92f5d7827162a6e41fb4546c83f1abd1d58304a0259d7dc"
+    }
+  },
+  "guides": {
+    "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace/AGENTS.md": "# Robot resources\n\nThis directory connects to one SO-101 arm through `connection.json`.\nOn Windows the command is `py robot.py`; on the Pi it is `python robot.py`.\n`py robot.py --help` lists the interface on Windows.\nCommands execute on the Pi using\nits recording relay and active motor calibration. Camera files download here.\nThe interface has no task loop, detector, saved object location or grasp routine.\n\n| Command | Result |\n| --- | --- |\n| `python robot.py snapshot` | Current state and both fresh camera images in one call. Returns unique image paths and capture ages. |\n| `python robot.py status` | Current joints, live limits, faults, goals, torque limits and nominal tool pose. Read only. |\n| `python robot.py grip` | Explicit effort-regulated jaw closure using the station's existing controller, followed by a stable contact hold (up to 35 seconds). Returns state and fresh images. No object localization, arm motion, lift or automatic fault reset. |\n| `python robot.py camera top` | Fresh overhead image; returns the unique image filename and capture metadata. |\n| `python robot.py camera wrist` | Fresh wrist image; returns the unique image filename and capture metadata. |\n| `python robot.py view IMAGE --crop LEFT TOP RIGHT BOTTOM --scale 4 --grid 10` | Inspect any saved image locally. Produces both a plain enlargement and a grid labeled in original-image U,V pixels, ready for geometry commands. No new capture or robot connection. |\n| `python robot.py move-to X Y Z --tilt DEGREES --roll DEGREES --offset DX DY DZ --seconds SECONDS` | Resolve and execute an explicit Cartesian target in one call, with bounded encoder settling and fresh images returned first. Tilt is from downward toward radial-horizontal; `--axis AX AY AZ` is also accepted. Omitted orientation preserves the current direction; omitted roll preserves roll. No automatic grasp or target selection. |\n| `python robot.py shift DX DY DZ --frame base --seconds SECONDS` | Explicit relative translation, preserving current tool direction and roll. Frame can be `base` or `tool`. Maximum translation is 0.1 m per call. Returns fresh images and measured state. |\n| `python robot.py move JOINT=VALUE ... --seconds SECONDS --precision` | Explicit joint targets with encoder settling. Returns measured state and both fresh images. Omitted joints keep their goals. |\n| `python robot.py ik-options X Y Z --offset DX DY DZ` | Feasible orientations at a chosen tool point, from downward to horizontal in 10-degree steps. Returns a `solutions` list with `joints`, `axis` and `tilt_from_down_deg`; does not move or select a task strategy. |\n| `python robot.py ik X Y Z --axis AX AY AZ --roll DEGREES --offset DX DY DZ` | Joint solution for a chosen tool point and optional direction/roll. Does not move. Reports residual and whether tolerances were met. |\n| `python robot.py ik-many --file queries.json` | Batch of up to 24 IK queries using one live state read. The local JSON file is a list of objects with `xyz`, optional `axis`, optional `roll`, optional `offset`. Inline JSON is also accepted. |\n| `python robot.py project U V --height Z` | Raw overhead pixel to a horizontal plane at caller-supplied height Z. Reports calibration quality. Does not move. |\n| `python robot.py measure-height BASE_U BASE_V TOP_U TOP_V --base-height Z` | Height from the two ends of a visible vertical edge. The lower end must lie on the supplied height plane, and both ends must have the same base X,Y. Returns height, endpoints and alignment residual; no object detection or movement. |\n\nJoint names: `shoulder_pan`, `shoulder_lift`, `elbow_flex`, `wrist_flex`,\n`wrist_roll`, `gripper`. Angles are calibrated degrees; gripper is percent,\n0 closed and 100 open. Values are rejected outside live motor limits and any\nnarrower measured operating envelope in the station profile. `status.limits`\nand IK use their intersection. This envelope does not certify obstacle clearance.\nIncreasing shoulder_pan rotates the nominal tool toward negative base Y.\nPhysical stops, especially wrist roll, can be narrower than encoder limits.\n\nGeometry uses metres in URDF `base_link`; +Z is up. The tool point is\n`gripper_frame_link` plus the station's fitted `tool_reference` translation;\nits +Z axis points outward along the fingers. An axis\nvector describes this direction in base coordinates.\nCamera image axes are different from these world axes: an edge running upward\nin the image may lie entirely in the tabletop plane. `measure-height` returns\na `world_vertical_ruler`: the image pixels of a fixed base X,Y at several\nknown heights. This is a geometric reference, not an estimate of an object's\ndimensions. A rejected vertical-edge measurement cannot establish height.\n`camera-coordinate-reference.png`, when present, is a projected world grid\nwith 50 mm X/Y/Z arrows in the overhead camera's pixel frame. It contains no\nscene observations or object locations.\nIK preserves the measured wrist roll unless `--roll` explicitly specifies another\nangle; direction alone does not determine roll.\nThe tool origin is the fitted empty fixed-fingertip reference, not the center of the\nchanging aperture. The profile's `tool_reference.aperture_axis_tool` unit vector\npoints across the aperture from the fixed jaw toward the movable jaw.\n`status` reports it in both tool and base coordinates. Its direction is measured\nper arm; wrist assembly orientation can reverse it. Camera left/right and CAD\njaw-body axes are not substitutes for this measured tool-frame direction.\n`ik --offset DX DY DZ` targets a point offset from the tool origin in tool-frame\nmetres; `ik-many` accepts the same vector in `offset`. This allows any chosen\ntool/contact point to be represented without changing the robot model.\nFor two parallel contact surfaces separated by width W along aperture unit\nvector A, their midpoint is at tool-frame offset `A * W/2` relative to the\nfixed surface. For example A=`[0,-1,0]` gives `[0,-W/2,0]`, whereas\nA=`[0,1,0]` gives `[0,W/2,0]`.\nThe fixed fingertip and the aperture midpoint are different Cartesian points.\nW is a caller-supplied geometric dimension; there is no preset object width.\nThe arm has five positioning joints. A position and arbitrary direction are\nnot always simultaneously reachable. `ik-options` enumerates reachable radial\ndirections; `ik-many` returns the `solutions` list in query order, including\nunreachable entries marked `usable_kinematically: false`.\nIK reports nominal\ngeometry, not measured Cartesian accuracy or a collision-free path.\nJoint interpolation is not a straight Cartesian path. Motion is bounded to\n12 degrees/second peak (40 percent/second gripper), stops on motor faults or\nlarge arm tracking errors, and leaves torque enabled on disconnect.\nGripper position commands are position targets, not force commands. A closing\ntarget beyond contact can overload the motor. `grip` regulates closing effort\nusing the station's existing generic controller and its configured volatile output\nceiling (reported in the result). It leaves that ceiling\nand the stable contact target active after returning. It does not change EEPROM,\ncalibration or protection thresholds, or reset faults. `move gripper=VALUE`\nremains an explicit position command, including for opening the jaws.\nContact and motor effort alone do not establish that an object is held;\ncamera observations must verify retention.\nMovement results include measured joint tracking errors and the resulting\nnominal tool-position error. The joint settling tolerance is not a guarantee\nof millimetre Cartesian accuracy.\n`--precision` adds bounded encoder feedback to reach the requested arm angles\nwithin 0.4 degrees, compensating static servo error. It takes up to seven\nadditional seconds and never offsets a goal more than four degrees. At its\nbound it holds the last bounded goal and reports `precision.reached: false`\nalongside measured state and errors. It excludes the gripper and does\nnot change motor configuration. Without this flag, joint tolerance is five\ndegrees; on this arm that has produced centimetres of tool-position error.\nSettling error is not a contact sensor: static servo error and friction also\ncause it. Motor faults and large tracking gaps still stop motion.\n`move-to` and `shift` reject unreachable endpoints before movement and reject\njoint paths that dip more than 5 mm below both endpoint heights. This is a\nkinematic check, not obstacle detection. Relative shifts requiring over 30 degrees\nat any joint are rejected. IK prefers nearby feasible joint solutions.\n\n`robot_geometry.json` contains this arm's camera geometry, provenance and\nvalidation results. A `projection` entry provides a camera-ray/plane intersection\nat any supplied height; it does not estimate the height of the pictured surface.\nA legacy `planes` entry supports only its stored heights.\nHeight assumptions matter because of parallax. The old checkerboard calibration\ndid not establish a robot/table transform. Live images, joint feedback, and\nobserved clearance remain necessary for planning and checking movements.\n`measure-height` uses camera geometry and caller-selected edge correspondences;\nit does not infer height from an object's name or apparent image width. Its\nvertical-edge assumption and the supplied lower-plane height must hold.\nThis station's `surface_reference` records the tabletop estimate, its source,\nand uncertainty. A provisional estimate is not a contact-calibrated plane or a\nguarantee of clearance. Object height is separate from surface height.\n\n`gripper/README.md`, when present, describes the selected station's observed\njaw geometry and includes empty-gripper camera reference images.\n\nAll state and geometry queries are read only. `move`, `move-to` and `shift`\ncommand explicit motion.\n`robot_resources.py` is the complete source for the interface.\n",
+    "/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/workspace/TOOLS.md": "# Starting interfaces\n\n| File | Interface |\n|---|---|\n| `tools/ik.py` | `/opt/armfarm/ik-venv/bin/python tools/ik.py X Y Z`; metres in URDF `base_link` to five joint angles in degrees. Embedded URDF. Position-only solver. |\n| `tools/fk.py` | `/opt/armfarm/venv/bin/python tools/fk.py`; current motor positions to XYZ in `base_link`. `forward(joints)` is also importable. Embedded URDF. |\n| `tools/calibrate_workspace.py` | Supplied standalone calibration program. |\n| `home_pose.json` | Four home constraints in calibrated degrees: shoulder pan, shoulder lift, elbow flex and wrist flex. Wrist roll and gripper are unconstrained. |\n| `calibration/ready.json` | Saved calibration file paths, hashes and provenance. The supplied camera transform and tape targets are prototype estimates. |\n| `tools/camd_client.py` | `read_jpeg(role)` returns JPEG bytes and metadata; `read_frame(role)` returns BGR and metadata. Roles: `top` webcam, `wrist` Arducam. |\n| `tools/recording.py` | `start_recording(task=\"\")`, `stop_recording(success: bool, notes: str)`. Motion samples are captured automatically inside that episode. `request(\"status\")` reports recording health. |\n\nAll new tools belong in `tools/`. Every script, module, data file and log you create\nfor reuse goes in that folder, not in a scratch directory. `tools/` is published to the\nshared fleet repository automatically about once a minute; files anywhere else in the\nworkspace are never published and do not count as tooling activity.\n\nRobot/camera Python: `/opt/armfarm/venv/bin/python` (LeRobot 0.6.1, Feetech SDK,\nOpenCV, NumPy, SciPy). IK Python: `/opt/armfarm/ik-venv/bin/python` (Placo 0.9.25).\nThe environments are separate because their required NumPy versions conflict.\nSerial endpoint inside the agent service: `ARMFARM_SERIAL_PORT`.\nThe IK/FK tools compute/read coordinates; they do not command movement.\n\nHome controls only the four joints listed in `home_pose.json`. A return-home\noperation must send targets and enable torque only for those joints, and check\nhome completion only against those targets. Leave wrist-roll and gripper goals\nand torque states unchanged; the agent controls them separately for the task.\nWrist roll has physical travel limits that its 0..4095 calibration does not\ndescribe. Its motor calibration is not proof that every wrist angle is reachable.\nA pose is a goal, not a requirement: `calibrate_workspace.move()` and `settle()` watch\neach arm joint, and one that stops short of its command for half a second is held at\nthat physical stop (backed off half a degree), its overload flag is cleared, and the\nstop is remembered for the rest of the run (`report.physical_stops`). The gripper is\nexempt because it stalls on purpose when it grips the board. A joint resting slightly\noutside its calibrated range is eased back inside when torque is enabled.\n\nCalibration and home angle limits: read calibration from the connected motors and\npass requested targets through `calibrate_workspace.clamp_target(targets, bus.calibration)`.\nThis clips each command to that motor's minimum/maximum without editing the saved\nhome or motor calibration. `calibrate_workspace.move()` also applies this clipping.\nLoad the four home constraints with `calibrate_workspace.load_home(Path('home_pose.json'))`;\ndo not add wrist-roll or gripper targets. Accepted camera images and map quality\ndetermine calibration success; a position miss is recorded as a warning. Motor\nfaults and communication failures still stop calibration. Task/episode success\nremains a separate decision based on the task's success criteria.\n\nInside the installed agent service, normal arm device paths are routed through\nthe recorder's serial relay. Motor packets are forwarded unchanged. Movement\ncode may use LeRobot, the Feetech SDK or raw serial packets. For concurrent\nindependent motor clients, `recording.serial_port()` allocates a separate normal\nserial endpoint for each client; this keeps their replies separate.\n\nCompleted folders are returned by `stop_recording`. Agent success and recording\nquality are separate fields. Camera/feedback failures retain the episode with\nquality flags. The recorder never decides whether the task succeeded.\n\nWhen a laptop motor-calibration export is configured, `ARMFARM_ROBOT_ID`,\n`ARMFARM_MOTOR_CALIBRATION` (the JSON file), and `ARMFARM_MOTOR_CALIBRATION_DIR`\nidentify it. For LeRobot robot objects, use that robot ID and explicitly set\n`calibration_dir` to this directory. Low-level motor-bus code can load the JSON\nas LeRobot `MotorCalibration` objects. The supplied FK and workspace-calibration\ntools continue to read calibration from the physical motors. Importing the file\ndoes not write motor registers or certify that the connected arm matches it.\nMotor range calibration is separate from camera/workspace calibration.\n\n## Reviewed station hardware\n\nBefore using hardware, read and follow `hardware/RESET_REVIEW.md`.\nThese station-specific constraints are preserved across agent resets.\n\n\n## Grasp coverage\n\nAfter each completed grasp episode, run `/opt/armfarm/venv/bin/python tools/grasp_coverage.py`\nfor current arm/task/experiment coverage and exact ranked XYZ targets in base_link metres.\nUse `--image` and view the returned PNG; `--scope lifetime` selects compatible task history;\n`--layer task` requires configured approach/lift collision geometry. Check status, timestamp,\nmap_version and assumptions. Updates are asynchronous, normally within a few seconds after\nextraction once the initial grid finishes. Estimated grasp height is explicitly labeled.\nWhite cells are untried, orange attempted without success, green successful, dark green\nrepeat-tested, hatched unknown, and gray excluded. Repeats do not inflate area coverage.\nUnknown/unlocated/incompatible evidence is reported separately. Suggestions require live\ncamera checks and a motion plan; kinematic reach does not certify collision clearance.\nDo not edit station-owned grasp_coverage data. This tool never moves the arm.\n\n\n## Robot resource catalog\n\n`ROBOT_RESOURCES.md` documents `python robot.py`, live state, camera geometry, explicit motion and effort-regulated jaw control. `README.md` is the same catalog. These assets contain no task loop or stored target positions.\n",
+    "/opt/armfarm/reset-baseline/TOOLS.md": "# Starting interfaces\n\n| File | Interface |\n|---|---|\n| `tools/ik.py` | `/opt/armfarm/ik-venv/bin/python tools/ik.py X Y Z`; metres in URDF `base_link` to five joint angles in degrees. Embedded URDF. Position-only solver. |\n| `tools/fk.py` | `/opt/armfarm/venv/bin/python tools/fk.py`; current motor positions to XYZ in `base_link`. `forward(joints)` is also importable. Embedded URDF. |\n| `tools/calibrate_workspace.py` | Supplied standalone calibration program. |\n| `home_pose.json` | Four home constraints in calibrated degrees: shoulder pan, shoulder lift, elbow flex and wrist flex. Wrist roll and gripper are unconstrained. |\n| `calibration/ready.json` | Saved calibration file paths, hashes and provenance. The supplied camera transform and tape targets are prototype estimates. |\n| `tools/camd_client.py` | `read_jpeg(role)` returns JPEG bytes and metadata; `read_frame(role)` returns BGR and metadata. Roles: `top` webcam, `wrist` Arducam. |\n| `tools/recording.py` | `start_recording(task=\"\")`, `stop_recording(success: bool, notes: str)`. Motion samples are captured automatically inside that episode. `request(\"status\")` reports recording health. |\n\nAll new tools belong in `tools/`. Every script, module, data file and log you create\nfor reuse goes in that folder, not in a scratch directory. `tools/` is published to the\nshared fleet repository automatically about once a minute; files anywhere else in the\nworkspace are never published and do not count as tooling activity.\n\nRobot/camera Python: `/opt/armfarm/venv/bin/python` (LeRobot 0.6.1, Feetech SDK,\nOpenCV, NumPy, SciPy). IK Python: `/opt/armfarm/ik-venv/bin/python` (Placo 0.9.25).\nThe environments are separate because their required NumPy versions conflict.\nSerial endpoint inside the agent service: `ARMFARM_SERIAL_PORT`.\nThe IK/FK tools compute/read coordinates; they do not command movement.\n\nHome controls only the four joints listed in `home_pose.json`. A return-home\noperation must send targets and enable torque only for those joints, and check\nhome completion only against those targets. Leave wrist-roll and gripper goals\nand torque states unchanged; the agent controls them separately for the task.\nWrist roll has physical travel limits that its 0..4095 calibration does not\ndescribe. Its motor calibration is not proof that every wrist angle is reachable.\nA pose is a goal, not a requirement: `calibrate_workspace.move()` and `settle()` watch\neach arm joint, and one that stops short of its command for half a second is held at\nthat physical stop (backed off half a degree), its overload flag is cleared, and the\nstop is remembered for the rest of the run (`report.physical_stops`). The gripper is\nexempt because it stalls on purpose when it grips the board. A joint resting slightly\noutside its calibrated range is eased back inside when torque is enabled.\n\nCalibration and home angle limits: read calibration from the connected motors and\npass requested targets through `calibrate_workspace.clamp_target(targets, bus.calibration)`.\nThis clips each command to that motor's minimum/maximum without editing the saved\nhome or motor calibration. `calibrate_workspace.move()` also applies this clipping.\nLoad the four home constraints with `calibrate_workspace.load_home(Path('home_pose.json'))`;\ndo not add wrist-roll or gripper targets. Accepted camera images and map quality\ndetermine calibration success; a position miss is recorded as a warning. Motor\nfaults and communication failures still stop calibration. Task/episode success\nremains a separate decision based on the task's success criteria.\n\nInside the installed agent service, normal arm device paths are routed through\nthe recorder's serial relay. Motor packets are forwarded unchanged. Movement\ncode may use LeRobot, the Feetech SDK or raw serial packets. For concurrent\nindependent motor clients, `recording.serial_port()` allocates a separate normal\nserial endpoint for each client; this keeps their replies separate.\n\nCompleted folders are returned by `stop_recording`. Agent success and recording\nquality are separate fields. Camera/feedback failures retain the episode with\nquality flags. The recorder never decides whether the task succeeded.\n\nWhen a laptop motor-calibration export is configured, `ARMFARM_ROBOT_ID`,\n`ARMFARM_MOTOR_CALIBRATION` (the JSON file), and `ARMFARM_MOTOR_CALIBRATION_DIR`\nidentify it. For LeRobot robot objects, use that robot ID and explicitly set\n`calibration_dir` to this directory. Low-level motor-bus code can load the JSON\nas LeRobot `MotorCalibration` objects. The supplied FK and workspace-calibration\ntools continue to read calibration from the physical motors. Importing the file\ndoes not write motor registers or certify that the connected arm matches it.\nMotor range calibration is separate from camera/workspace calibration.\n\n## Reviewed station hardware\n\nBefore using hardware, read and follow `hardware/RESET_REVIEW.md`.\nThese station-specific constraints are preserved across agent resets.\n\n\n## Grasp coverage\n\nAfter each completed grasp episode, run `/opt/armfarm/venv/bin/python tools/grasp_coverage.py`\nfor current arm/task/experiment coverage and exact ranked XYZ targets in base_link metres.\nUse `--image` and view the returned PNG; `--scope lifetime` selects compatible task history;\n`--layer task` requires configured approach/lift collision geometry. Check status, timestamp,\nmap_version and assumptions. Updates are asynchronous, normally within a few seconds after\nextraction once the initial grid finishes. Estimated grasp height is explicitly labeled.\nWhite cells are untried, orange attempted without success, green successful, dark green\nrepeat-tested, hatched unknown, and gray excluded. Repeats do not inflate area coverage.\nUnknown/unlocated/incompatible evidence is reported separately. Suggestions require live\ncamera checks and a motion plan; kinematic reach does not certify collision clearance.\nDo not edit station-owned grasp_coverage data. This tool never moves the arm.\n\n\n## Robot resource catalog\n\n`ROBOT_RESOURCES.md` documents `python robot.py`, live state, camera geometry, explicit motion and effort-regulated jaw control. `README.md` is the same catalog. These assets contain no task loop or stored target positions.\n"
+  },
+  "assets_json": {
+    "cameras.json": {
+      "top": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+      "wrist": "/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0"
+    },
+    "robot_geometry.json": {
+      "camera_matrix": [
+        [
+          834.1823280549017,
+          0.0,
+          653.7149634522805
+        ],
+        [
+          0.0,
+          830.6941965646412,
+          366.73434478057726
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        -0.15956921063148805,
+        -0.1634168758310756,
+        0.0030571543310669346,
+        -0.005685455795857684,
+        0.293071105306516
+      ],
+      "image_size": [
+        1280,
+        720
+      ],
+      "robot_id": "arm-003",
+      "projection": {
+        "R_base_to_camera": [
+          [
+            -0.001855554692473671,
+            0.9965743814163819,
+            0.08268046456896185
+          ],
+          [
+            0.9626877097973621,
+            0.024154315533531645,
+            -0.26953467763205685
+          ],
+          [
+            -0.27060844466108863,
+            0.07909533074501121,
+            -0.9594347285419909
+          ]
+        ],
+        "t_base_to_camera_m": [
+          -0.034127984330149096,
+          -0.26597933784306665,
+          0.6185989153268295
+        ],
+        "camera_origin_base_m": [
+          0.423389803605722,
+          -0.008492662081813214,
+          0.5246363449198667
+        ]
+      },
+      "provenance": "Empty fixed-fingertip observations only; no target locations or dimensions.",
+      "validation": {
+        "date": "2026-10-21",
+        "fit_points": 6,
+        "fit_xy_rms_m": 0.0015663183593812885,
+        "held_out_points": 4,
+        "held_out_xy_errors_m": [
+          0.002305868284537717,
+          0.003089748551853625,
+          0.009846843768945667,
+          0.0061123924524510344
+        ],
+        "limitations": "Manual visual points and nominal joint kinematics; held-out observations and physical review required before deployment. Accuracy varies with pose; low-pose errors are included."
+      },
+      "surface_reference": {
+        "name": "white tabletop",
+        "approximate_base_z_m": 0,
+        "status": "Provisional robot-base/table prior, not contact-calibrated. No guaranteed clearance.",
+        "method": "Nominal base/table relation; low empty-tool observations only.",
+        "observation_date": "2026-10-21"
+      },
+      "operating_limits_deg": {
+        "wrist_roll": [
+          -45,
+          12
+        ]
+      },
+      "operating_limits_provenance": "Intersection of observed empty-tool traversal and retained 2026-09-24 hardware restriction (-95 to +12 degrees). Tracking stop near +23 degrees reconfirmed without motor fault; do not probe or force past it.",
+      "tool_reference": {
+        "translation_from_urdf_m": [
+          -0.020698088109031617,
+          -0.005126423089744574,
+          0.001978511940800688
+        ],
+        "aperture_axis_tool": [
+          0.8827607898283312,
+          0.4698227196950578,
+          0.0
+        ],
+        "definition": "Empty fixed-fingertip visual reference",
+        "orientation": "Nominal live tool axes; aperture direction is the measured lateral vector.",
+        "date": "2026-10-21"
+      }
+    },
+    "calibration-evidence.json": {
+      "offset_tool_m": [
+        -0.020698088109031617,
+        -0.005126423089744574,
+        0.001978511940800688
+      ],
+      "R_base_to_camera": [
+        [
+          -0.001855554692473671,
+          0.9965743814163819,
+          0.08268046456896185
+        ],
+        [
+          0.9626877097973621,
+          0.024154315533531645,
+          -0.26953467763205685
+        ],
+        [
+          -0.27060844466108863,
+          0.07909533074501121,
+          -0.9594347285419909
+        ]
+      ],
+      "t_base_to_camera_m": [
+        -0.034127984330149096,
+        -0.26597933784306665,
+        0.6185989153268295
+      ],
+      "jacobian_singular_values": [
+        6222.132990193888,
+        5035.93739413669,
+        2503.9118381506332,
+        1380.1669624054505,
+        544.3088941867982,
+        278.3983395170441,
+        119.87764875618302,
+        83.47384972908397,
+        41.52272804477498
+      ],
+      "fit_full_rank": true,
+      "offset_at_bound": false,
+      "samples": [
+        {
+          "id": "cal-01",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": 0.13186813186813187,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            373,
+            170
+          ],
+          "split": "fit",
+          "prediction": [
+            371.8175998578342,
+            170.8034709514868
+          ],
+          "pixel_error": 1.4295578568483438,
+          "reference_xyz_m": [
+            0.2300770131070078,
+            -0.11303992649945015,
+            0.17121008082247152
+          ],
+          "xy_error_m": 0.0006785686231160586
+        },
+        {
+          "id": "jaw-open-minus45",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": -44.7032967032967,
+            "gripper": 49.75643702157272
+          },
+          "uv": [
+            372,
+            164
+          ],
+          "split": "fit",
+          "prediction": [
+            369.330127951065,
+            161.11630792381933
+          ],
+          "pixel_error": 3.9298723577123513,
+          "reference_xyz_m": [
+            0.2217331489178765,
+            -0.11654713454640028,
+            0.1657349470925504
+          ],
+          "xy_error_m": 0.002193731160263648
+        },
+        {
+          "id": "jaw-heldout",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": -20.35164835164835,
+            "gripper": 49.75643702157272
+          },
+          "uv": [
+            373,
+            167
+          ],
+          "split": "validation",
+          "prediction": [
+            368.5380800871317,
+            165.94167131883228
+          ],
+          "pixel_error": 4.585715746340269,
+          "reference_xyz_m": [
+            0.22633821077367597,
+            -0.11555410556739341,
+            0.1692039898074627
+          ],
+          "xy_error_m": 0.002305868284537717
+        },
+        {
+          "id": "cal-03",
+          "joints": {
+            "shoulder_pan": -25.494505494505493,
+            "shoulder_lift": -30.065934065934066,
+            "elbow_flex": 15.340659340659341,
+            "wrist_flex": 60.26373626373626,
+            "wrist_roll": 0.21978021978021978,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            820,
+            263
+          ],
+          "split": "fit",
+          "prediction": [
+            818.4949176395139,
+            263.4076494421696
+          ],
+          "pixel_error": 1.559311059265454,
+          "reference_xyz_m": [
+            0.2664356570077209,
+            0.10178702784370793,
+            0.16110243447174094
+          ],
+          "xy_error_m": 0.0008164230293489177
+        },
+        {
+          "id": "cal-04",
+          "joints": {
+            "shoulder_pan": -26.197802197802197,
+            "shoulder_lift": -90.10989010989012,
+            "elbow_flex": 74.41758241758242,
+            "wrist_flex": 46.10989010989011,
+            "wrist_roll": 0.04395604395604396,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            750,
+            205
+          ],
+          "split": "fit",
+          "prediction": [
+            750.6369542326983,
+            205.7564034434109
+          ],
+          "pixel_error": 0.9888664539542731,
+          "reference_xyz_m": [
+            0.21345967829315102,
+            0.07908815300096189,
+            0.11506224477075061
+          ],
+          "xy_error_m": 0.00056557080121694
+        },
+        {
+          "id": "cal-05",
+          "joints": {
+            "shoulder_pan": 1.054945054945055,
+            "shoulder_lift": -19.252747252747252,
+            "elbow_flex": 23.956043956043956,
+            "wrist_flex": 30.10989010989011,
+            "wrist_roll": -39.956043956043956,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            565,
+            394
+          ],
+          "split": "fit",
+          "prediction": [
+            566.4259026935962,
+            393.3665412527713
+          ],
+          "pixel_error": 1.5602783328769945,
+          "reference_xyz_m": [
+            0.3287854026114986,
+            -0.018128817671493356,
+            0.13893415323217298
+          ],
+          "xy_error_m": 0.0007383301076451294
+        },
+        {
+          "id": "cal-06",
+          "joints": {
+            "shoulder_pan": 22.417582417582416,
+            "shoulder_lift": -53.714285714285715,
+            "elbow_flex": 51.38461538461539,
+            "wrist_flex": 37.934065934065934,
+            "wrist_roll": -20.0,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            414,
+            235
+          ],
+          "split": "fit",
+          "prediction": [
+            419.31836236613435,
+            235.88966654791332
+          ],
+          "pixel_error": 5.392261568580495,
+          "reference_xyz_m": [
+            0.2453438391066021,
+            -0.09607411879064164,
+            0.13052833770767366
+          ],
+          "xy_error_m": 0.00281347813141036
+        },
+        {
+          "id": "cal-08",
+          "joints": {
+            "shoulder_pan": -10.637362637362637,
+            "shoulder_lift": -35.42857142857143,
+            "elbow_flex": 49.45054945054945,
+            "wrist_flex": 21.054945054945055,
+            "wrist_roll": -30.285714285714285,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            674,
+            348
+          ],
+          "split": "validation",
+          "prediction": [
+            673.3402958231966,
+            342.39028160082665
+          ],
+          "pixel_error": 5.648375883288562,
+          "reference_xyz_m": [
+            0.29308990607674207,
+            0.03591165591342711,
+            0.11066638757514925
+          ],
+          "xy_error_m": 0.003089748551853625
+        },
+        {
+          "id": "cal-10",
+          "joints": {
+            "shoulder_pan": 25.406593406593405,
+            "shoulder_lift": -26.98901098901099,
+            "elbow_flex": 54.285714285714285,
+            "wrist_flex": 17.978021978021978,
+            "wrist_roll": 0.13186813186813187,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            395,
+            316
+          ],
+          "split": "validation",
+          "prediction": [
+            408.96849556081224,
+            305.9352677555021
+          ],
+          "pixel_error": 17.21678551257079,
+          "reference_xyz_m": [
+            0.26102013724086176,
+            -0.11229456603548432,
+            0.06666070425662933
+          ],
+          "xy_error_m": 0.009846843768945667
+        },
+        {
+          "id": "cal-11",
+          "joints": {
+            "shoulder_pan": 16.967032967032967,
+            "shoulder_lift": 3.868131868131868,
+            "elbow_flex": -3.2967032967032965,
+            "wrist_flex": 59.91208791208791,
+            "wrist_roll": -0.21978021978021978,
+            "gripper": 0.3479471120389701
+          },
+          "uv": [
+            421,
+            393
+          ],
+          "split": "validation",
+          "prediction": [
+            429.6158076442715,
+            384.9773243871112
+          ],
+          "pixel_error": 11.772657531446677,
+          "reference_xyz_m": [
+            0.3155308795898957,
+            -0.0908864896768134,
+            0.09675419289871008
+          ],
+          "xy_error_m": 0.0061123924524510344
+        }
+      ],
+      "limitations": "Manual visual points and nominal joint kinematics; held-out observations and physical review required before deployment."
+    },
+    "jaw-axis-evidence.json": {
+      "vector_tool_m": [
+        0.07579171045870595,
+        0.04033784457618959,
+        -0.014036003056930962
+      ],
+      "samples": [
+        {
+          "name": "jaw-open0",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": 0.13186813186813187,
+            "gripper": 49.61725817675713
+          },
+          "uv": [
+            525,
+            160
+          ],
+          "prediction": [
+            525.64484400361,
+            156.2194022389357
+          ],
+          "pixel_error": 3.8351979375198275
+        },
+        {
+          "name": "jaw-open-minus45",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": -44.7032967032967,
+            "gripper": 49.75643702157272
+          },
+          "uv": [
+            545,
+            200
+          ],
+          "prediction": [
+            543.4717658924274,
+            203.10806064803694
+          ],
+          "pixel_error": 3.463457878973578
+        },
+        {
+          "name": "jaw-heldout",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": -20.35164835164835,
+            "gripper": 49.75643702157272
+          },
+          "uv": [
+            545,
+            182
+          ],
+          "prediction": [
+            543.1751944190463,
+            178.97238516111273
+          ],
+          "pixel_error": 3.5350200877689737
+        }
+      ],
+      "limitations": "Manual moving-tip labels and nominal FK. Two fitted views and one held-out rotation; not a calibrated width or force model."
+    },
+    "home_pose.json": {
+      "schema_version": 1,
+      "name": "home",
+      "coordinate_space": "lerobot_calibrated",
+      "units": {
+        "arm": "degrees"
+      },
+      "joints": {
+        "shoulder_pan": 13.054945054945055,
+        "shoulder_lift": -92.65934065934066,
+        "elbow_flex": 80.0,
+        "wrist_flex": 25.23076923076923
+      },
+      "unconstrained_joints": [
+        "wrist_roll",
+        "gripper"
+      ]
+    },
+    "connection.json": {
+      "transport": "workspace",
+      "robot_id": "arm-003"
+    }
+  },
+  "environments": {
+    "/opt/armfarm/venv/bin/python": {
+      "code": 0,
+      "out": "{\"python\": \"3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]\", \"executable\": \"/opt/armfarm/venv/bin/python\", \"packages\": {\"numpy\": \"2.2.6\", \"scipy\": \"1.18.1\", \"opencv-python-headless\": \"4.13.0.92\", \"lerobot\": \"0.6.1\", \"feetech-servo-sdk\": \"1.0.0\", \"pyserial\": \"3.5\", \"torch\": \"2.11.0+cpu\"}, \"imports\": {\"numpy\": {\"ok\": true}, \"scipy\": {\"ok\": true}, \"cv2\": {\"ok\": true, \"aruco\": true}, \"placo\": {\"ok\": false, \"error\": \"No module named 'placo'\"}, \"lerobot\": {\"ok\": true}, \"serial\": {\"ok\": true}}}\n",
+      "err": ""
+    },
+    "/opt/armfarm/ik-venv/bin/python": {
+      "code": 0,
+      "out": "{\"python\": \"3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]\", \"executable\": \"/opt/armfarm/ik-venv/bin/python\", \"packages\": {\"numpy\": \"2.3.5\", \"placo\": \"0.9.25\", \"pin\": \"3.8.0\"}, \"imports\": {\"numpy\": {\"ok\": true}, \"scipy\": {\"ok\": false, \"error\": \"No module named 'scipy'\"}, \"cv2\": {\"ok\": false, \"error\": \"No module named 'cv2'\"}, \"placo\": {\"ok\": true}, \"lerobot\": {\"ok\": false, \"error\": \"No module named 'lerobot'\"}, \"serial\": {\"ok\": false, \"error\": \"No module named 'serial'\"}}}\n",
+      "err": ""
+    }
+  },
+  "camera_health": {
+    "healthy": true
+  },
+  "recent_errors": {
+    "code": 0,
+    "out": "-- No entries --\n",
+    "err": ""
+  }
+}

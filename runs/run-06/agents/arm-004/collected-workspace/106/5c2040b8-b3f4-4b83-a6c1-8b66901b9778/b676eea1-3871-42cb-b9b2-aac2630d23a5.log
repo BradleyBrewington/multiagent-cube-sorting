@@ -1,0 +1,5 @@
+{'episode': '20261120T135643-7cb74796'}
+{'requested': {'gripper': 45}, 'final': {'gripper': 44.49760765550239}}
+{'requested': {'shoulder_pan': 19.639322343228834, 'shoulder_lift': 8.022438798948059, 'elbow_flex': -12.664506801596747, 'wrist_flex': 94.64253824231254, 'wrist_roll': 15.0}, 'final': {'shoulder_pan': 19.560439560439562, 'shoulder_lift': 8.219780219780219, 'elbow_flex': -13.054945054945055, 'wrist_flex': 94.63736263736264, 'wrist_roll': 14.989010989010989}}
+{'requested': {'shoulder_pan': 19.62980965347651, 'shoulder_lift': -20.777928378457187, 'elbow_flex': -2.836196210495211, 'wrist_flex': 88.72210975783788, 'wrist_roll': 15.0}, 'final': {'shoulder_pan': 19.560439560439562, 'shoulder_lift': -20.439560439560438, 'elbow_flex': -2.5054945054945055, 'wrist_flex': 88.65934065934066, 'wrist_roll': 15.076923076923077}}
+{'episode': '20261120T135643-7cb74796', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T135643-7cb74796', 'frames': 429, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Cube2 released between1 and3; verify final four-number order'}

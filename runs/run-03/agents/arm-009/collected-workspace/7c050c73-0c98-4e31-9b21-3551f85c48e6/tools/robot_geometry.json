@@ -1,0 +1,110 @@
+{
+  "robot_id": "arm-009",
+  "camera_matrix": [
+    [
+      1063.6372258397087,
+      0.0,
+      746.2024602650093
+    ],
+    [
+      0.0,
+      1068.1930108631348,
+      340.3564357672993
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    -0.19200254055496027,
+    -1.1523760996607233,
+    -0.002685819077041492,
+    -0.008510399683463132,
+    2.3771072349640145
+  ],
+  "image_size": [
+    1280,
+    720
+  ],
+  "projection": {
+    "R_base_to_camera": [
+      [
+        0.10115986824979328,
+        0.9948697815025512,
+        0.0008938169557818204
+      ],
+      [
+        0.9630327210867783,
+        -0.097697082883902,
+        -0.25104433495335343
+      ],
+      [
+        -0.2496690993532839,
+        0.02625638682381827,
+        -0.9679751768403352
+      ]
+    ],
+    "t_base_to_camera_m": [
+      -0.02706635087194692,
+      -0.2172760907696521,
+      0.674287843234169
+    ],
+    "camera_origin_base_m": [
+      0.380330851934348,
+      -0.01200410811312217,
+      0.5981721549506918
+    ]
+  },
+  "provenance": "2026-10-20 empty fixed-fingertip camera and tool translation fit. No object locations or dimensions.",
+  "validation": {
+    "date": "2026-10-20",
+    "fit_points": 6,
+    "fit_xy_rms_m": 0.001572294887334408,
+    "held_out_points": 3,
+    "held_out_xy_errors_m": [
+      0.0022743835845600016,
+      0.006444444839523011,
+      0.0016645876105925144
+    ],
+    "observed_xyz_min_m": [
+      0.19333822860229236,
+      -0.0904114963305595,
+      0.07502461273803875
+    ],
+    "observed_xyz_max_m": [
+      0.31162299232404406,
+      0.11163299307240397,
+      0.1674342617418726
+    ],
+    "limitations": "Manual fingertip pixel labels and nominal joint kinematics; not external metrology. Fitted tool-point translation. Camera mounting changes invalidate profile. Not a collision model."
+  },
+  "surface_reference": {
+    "name": "white tabletop",
+    "approximate_base_z_m": 0.004,
+    "status": "Provisional historical plane estimate; not contact-calibrated or external metrology. No guaranteed clearance.",
+    "method": "Existing station single-plane map height; not independently remeasured.",
+    "observation_date": "2026-10-20"
+  },
+  "tool_reference": {
+    "translation_from_urdf_m": [
+      -0.006570932401380719,
+      0.011976490997673212,
+      -0.005371757254622293
+    ],
+    "orientation": "Nominal live tool axes; physical aperture opens toward tool -Y",
+    "definition": "Empty fixed-fingertip visual reference",
+    "date": "2026-10-20",
+    "method": "Joint camera-extrinsic and rigid tool-point translation fit to empty-tool observations; no target-object observations.",
+    "aperture_axis_tool": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "sorting_review_20261118": {
+    "scope": "Current cameras, empty movement, parking; coarse geometry with visual alignment",
+    "limitations": "Nominal FK and visually labeled points are not external metrology. Projection is coarse. Table heights remain nominal priors; no arbitrary-path collision acceptance."
+  }
+}

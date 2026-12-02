@@ -1,0 +1,7 @@
+{'episode': '20261120T123019-0c101e3f'}
+{'requested': {'shoulder_pan': 55.671229016569235, 'shoulder_lift': -3.6299444688144975, 'elbow_flex': -15.042094913190825, 'wrist_flex': 88.73078113788982, 'wrist_roll': 40.0}, 'final': {'shoulder_pan': 55.78021978021978, 'shoulder_lift': -3.4725274725274726, 'elbow_flex': -15.340659340659341, 'wrist_flex': 88.83516483516483, 'wrist_roll': 40.043956043956044}}
+{'requested': {'gripper': 40}, 'final': {'gripper': 40.12303485987697}}
+{'requested': {'shoulder_pan': 54.84008005167558, 'shoulder_lift': -0.9793098964541612, 'elbow_flex': -18.854576006395117, 'wrist_flex': 89.87327228258829, 'wrist_roll': 55.0}, 'final': {'shoulder_pan': 54.637362637362635, 'shoulder_lift': -0.6593406593406593, 'elbow_flex': -18.593406593406595, 'wrist_flex': 89.97802197802197, 'wrist_roll': 55.07692307692308}}
+{'requested': {'shoulder_pan': 54.842674054913594, 'shoulder_lift': 8.799296046700372, 'elbow_flex': -3.0744520624778153, 'wrist_flex': 74.29629784081366, 'wrist_roll': 55.0}, 'final': {'shoulder_pan': 54.637362637362635, 'shoulder_lift': 9.010989010989011, 'elbow_flex': -2.9450549450549453, 'wrist_flex': 74.32967032967034, 'wrist_roll': 55.16483516483517}}
+tip [0.17264951573600273, -0.20017995437173852, 0.05182951965566422]
+{'episode': '20261120T123019-0c101e3f', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T123019-0c101e3f', 'frames': 456, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Reduced jaw clearance near cube1'}

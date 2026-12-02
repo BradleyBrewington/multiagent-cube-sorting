@@ -1,0 +1,18 @@
+{
+  "id": "ce4d3762-29c0-46a5-833d-767ab7caa157",
+  "arm": "arm-004",
+  "target": {
+    "shoulder_lift": -65,
+    "elbow_flex": 45,
+    "wrist_flex": 45
+  },
+  "expected": {
+    "shoulder_pan": 34.15384615384615,
+    "shoulder_lift": -91.64835164835165,
+    "elbow_flex": 80.3956043956044,
+    "wrist_flex": 26.24175824175824,
+    "wrist_roll": 39.42857142857143,
+    "gripper": 49.62406015037594
+  },
+  "deadline": 1795034921.4682162
+}

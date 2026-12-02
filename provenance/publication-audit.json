@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-12-01T23:59:47.999884+00:00",
+  "scope": "Six principal runs; extra saved launch/chat records retained separately",
+  "scans": {
+    "raw-secret-scan.json": {
+      "scanner": "gitleaks 8.30.1",
+      "findings": 0
+    },
+    "repo-secret-scan.json": {
+      "scanner": "gitleaks 8.30.1",
+      "findings": 0
+    },
+    "remote-secret-scan-final.json": {
+      "scanner": "gitleaks 8.30.1",
+      "findings": 0
+    },
+    "repo-secret-scan-final.json": {
+      "scanner": "gitleaks 8.30.1",
+      "findings": 0
+    }
+  },
+  "opaque_token_check_findings": 0,
+  "exact_starting_files_verified_in_git": 1133,
+  "exclusions": [
+    "Runtime MCP capability configuration files",
+    "Private SSH keys and provider authentication stores",
+    "Browser profiles and unrelated local files",
+    "Recompilable Python bytecode and lock files from release packages",
+    "Incomplete transport streams; recovered complete files were retained and remaining files fetched again"
+  ],
+  "media_policy": "Per-run raw archives plus the current edited report and videos. Older derived editing drafts remain preserved locally.",
+  "groupchat_messages": 835,
+  "saved_reasoning_records": 2217,
+  "starting_state_limitation": "Run 1 has partial preflight-hash recovery and no complete pristine launch manifest; runs 2–6 have all launch inventory hashes matched."
+}

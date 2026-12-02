@@ -1,0 +1,12 @@
+{
+  "arm-003": {
+    "code": 255,
+    "out": "",
+    "err": "Pseudo-terminal will not be allocated because stdin is not a terminal.\nssh: connect to host arm-003.local port 22: No route to host\n"
+  },
+  "arm-004": {
+    "code": 255,
+    "out": "",
+    "err": "Pseudo-terminal will not be allocated because stdin is not a terminal.\nssh: connect to host arm-004.local port 22: No route to host\n"
+  }
+}

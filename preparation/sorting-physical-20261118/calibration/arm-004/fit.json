@@ -1,0 +1,234 @@
+{
+  "projection": {
+    "R_base_to_camera": [
+      [
+        -0.05271546690358808,
+        0.9968742498613797,
+        0.05884564140570284
+      ],
+      [
+        0.8885815472510045,
+        0.07371518275718802,
+        -0.45275700515407336
+      ],
+      [
+        -0.455679617093137,
+        0.028421854168689926,
+        -0.8896899936334374
+      ]
+    ],
+    "t_base_to_camera_m": [
+      -0.0773101929062772,
+      -0.14048368816676293,
+      0.7401308068855482
+    ],
+    "camera_origin_base_m": [
+      0.4580182927597301,
+      0.06638843144864454,
+      0.5994313668273005
+    ]
+  },
+  "samples": [
+    {
+      "episode": "20261118T140854-85ef1fba",
+      "joints": {
+        "shoulder_pan": 13.67032967032967,
+        "shoulder_lift": -91.38461538461539,
+        "elbow_flex": 80.3956043956044,
+        "wrist_flex": 26.24175824175824,
+        "wrist_roll": 39.42857142857143,
+        "gripper": 49.62406015037594
+      },
+      "image_metadata": {
+        "file": "top.mjpg",
+        "offset": 8774106,
+        "length": 20470,
+        "sha256": "c62ebd7f6b10a0459357ea05e855cc9cd109d77d37f3cc0cfa59f2e74d9d77df",
+        "cam": "top",
+        "seq": 10694868,
+        "t_wall": 1795032550.9617527,
+        "t_mono": 392932.768731584,
+        "w": 640,
+        "h": 360,
+        "fps": 27.2,
+        "raw": true,
+        "source_w": 1280,
+        "source_h": 720
+      },
+      "uv": [
+        506,
+        378
+      ],
+      "split": "fit",
+      "label_uncertainty_px": 6,
+      "prediction": [
+        517.0700584798388,
+        392.68831598183823
+      ],
+      "pixel_error": 18.392738271648852
+    },
+    {
+      "episode": "20261118T140737-df223a2f",
+      "joints": {
+        "shoulder_pan": 68.79120879120879,
+        "shoulder_lift": -91.38461538461539,
+        "elbow_flex": 80.3956043956044,
+        "wrist_flex": 26.24175824175824,
+        "wrist_roll": 39.42857142857143,
+        "gripper": 0.8885850991114149
+      },
+      "image_metadata": {
+        "file": "top.mjpg",
+        "offset": 10289354,
+        "length": 19734,
+        "sha256": "df6080c76e393ebd21de5cb305cbd799ad8fe384c841a22c42282d9c4c0e8fff",
+        "cam": "top",
+        "seq": 10692865,
+        "t_wall": 1795032477.3818579,
+        "t_mono": 392859.1888366,
+        "w": 640,
+        "h": 360,
+        "fps": 27.2,
+        "raw": true,
+        "source_w": 1280,
+        "source_h": 720
+      },
+      "uv": [
+        336,
+        186
+      ],
+      "split": "fit",
+      "label_uncertainty_px": 6,
+      "prediction": [
+        334.10790348546675,
+        182.11730668057103
+      ],
+      "pixel_error": 4.319182403308201
+    },
+    {
+      "id": "arm-004-1795034761242",
+      "joints": {
+        "shoulder_pan": -11.296703296703297,
+        "shoulder_lift": -91.64835164835165,
+        "elbow_flex": 80.3956043956044,
+        "wrist_flex": 26.24175824175824,
+        "wrist_roll": 39.42857142857143,
+        "gripper": 49.62406015037594
+      },
+      "uv": [
+        683,
+        405
+      ],
+      "split": "validation",
+      "label_uncertainty_px": 5,
+      "prediction": [
+        687.0539181856185,
+        413.37820164688276
+      ],
+      "pixel_error": 9.307444090163386
+    },
+    {
+      "id": "arm-004-1795034821930",
+      "joints": {
+        "shoulder_pan": 34.15384615384615,
+        "shoulder_lift": -91.64835164835165,
+        "elbow_flex": 80.3956043956044,
+        "wrist_flex": 26.24175824175824,
+        "wrist_roll": 39.42857142857143,
+        "gripper": 49.62406015037594
+      },
+      "uv": [
+        408,
+        321
+      ],
+      "split": "fit",
+      "label_uncertainty_px": 5,
+      "prediction": [
+        408.25799980500807,
+        329.81971548567066
+      ],
+      "pixel_error": 8.823488264148311
+    },
+    {
+      "id": "arm-004-1795034915941",
+      "joints": {
+        "shoulder_pan": 34.15384615384615,
+        "shoulder_lift": -65.18681318681318,
+        "elbow_flex": 47.16483516483517,
+        "wrist_flex": 45.05494505494506,
+        "wrist_roll": 39.42857142857143,
+        "gripper": 49.62406015037594
+      },
+      "uv": [
+        382,
+        309
+      ],
+      "split": "fit",
+      "label_uncertainty_px": 5,
+      "prediction": [
+        384.4667038977148,
+        308.70053234226725
+      ],
+      "pixel_error": 2.484815686731989
+    },
+    {
+      "id": "arm-004-1795034990094",
+      "joints": {
+        "shoulder_pan": -11.296703296703297,
+        "shoulder_lift": -65.18681318681318,
+        "elbow_flex": 47.16483516483517,
+        "wrist_flex": 45.05494505494506,
+        "wrist_roll": 39.42857142857143,
+        "gripper": 49.62406015037594
+      },
+      "uv": [
+        688,
+        399
+      ],
+      "split": "fit",
+      "label_uncertainty_px": 5,
+      "prediction": [
+        686.6620898529998,
+        398.3132491613643
+      ],
+      "pixel_error": 1.503871761757969
+    },
+    {
+      "id": "arm-004-1795035068794",
+      "joints": {
+        "shoulder_pan": 12.527472527472527,
+        "shoulder_lift": -40.043956043956044,
+        "elbow_flex": 22.197802197802197,
+        "wrist_flex": 59.91208791208791,
+        "wrist_roll": 39.42857142857143,
+        "gripper": 49.62406015037594
+      },
+      "uv": [
+        504,
+        420
+      ],
+      "split": "fit",
+      "label_uncertainty_px": 5,
+      "prediction": [
+        498.6888577292987,
+        408.2781685357879
+      ],
+      "pixel_error": 12.868937994062374
+    }
+  ],
+  "fit_full_rank": true,
+  "jacobian_singular_values": [
+    3515.0350428370766,
+    3064.406962494559,
+    536.5016472507209,
+    218.36612903169404,
+    67.48872923130946,
+    51.65983065287689
+  ],
+  "fixed_tool_offset_m": [
+    -0.0044074663226587,
+    -0.005982988643334316,
+    0.00603386332393895
+  ],
+  "method": "Manual empty fixed-tip observations; six-parameter camera fit with existing rigid tool offset held fixed. No cube measurements used."
+}

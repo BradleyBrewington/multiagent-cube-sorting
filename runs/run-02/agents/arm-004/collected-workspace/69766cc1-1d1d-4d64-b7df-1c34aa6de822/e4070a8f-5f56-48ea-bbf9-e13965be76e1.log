@@ -1,0 +1,3 @@
+precision {'reached': True, 'error_deg': {'shoulder_pan': -0.1925168284348402, 'shoulder_lift': -0.10505685117421315, 'elbow_flex': -0.25653252894787926, 'wrist_flex': 0.014270123824015712, 'wrist_roll': 0.1318681318681314}}
+tip [0.2838975844281003, 0.09679544982513279, 0.0435454470949826]
+faults {'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}

@@ -1,0 +1,3 @@
+precision {'reached': False, 'reason': '4-degree compensation bound', 'error_deg': {'shoulder_pan': -0.3346795020771367, 'shoulder_lift': -0.5825159187518487, 'elbow_flex': -0.3237810726089825, 'wrist_flex': -0.011150395437034888, 'wrist_roll': -0.0439560439560438}, 'holding_goal': {'shoulder_pan': 62.08678558020691, 'shoulder_lift': 16.64825331201738, 'elbow_flex': -2.342601082052271, 'wrist_flex': 34.93261347403372, 'wrist_roll': 15.736263736263737}}
+tip [0.18447241711451984, -0.2808282715307393, 0.030814232992692193]
+faults {'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}

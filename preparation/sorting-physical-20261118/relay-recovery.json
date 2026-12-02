@@ -1,0 +1,10 @@
+{
+  "before": "MainPID=948541\nNRestarts=37\n",
+  "after": "MainPID=1443107\nNRestarts=0\n",
+  "checks": {
+    "22003": "timed out",
+    "22004": "timed out",
+    "22008": "[Errno 111] Connection refused",
+    "22009": "timed out"
+  }
+}

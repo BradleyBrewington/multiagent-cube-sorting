@@ -1,0 +1,6 @@
+import robot_resources as r,recording,json
+recording.start_recording('Cube4 third restaging approach to80mm')
+with r.hardware() as bus:
+ o=r.move(bus,{'shoulder_pan':-59.895223,'shoulder_lift':14.471988,'elbow_flex':24.163468,'wrist_flex':-18.610483,'wrist_roll':16},5,precision=True)
+ print(json.dumps({'precision':o['precision'],'q':o['state']['joints'],'xyz':o['state']['tip_xyz_m'],'faults':o['state']['faults']}))
+recording.stop_recording(False,'Approach only')

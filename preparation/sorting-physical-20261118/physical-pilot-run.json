@@ -1,0 +1,82 @@
+{
+  "pen_id": "5d1ad5cb-d425-42f8-8139-a72433b16835",
+  "revision": 1,
+  "run_id": "b53a2da5-c142-4249-87fc-d3e045a19168",
+  "state": "queued",
+  "config": {
+    "name": "Four-arm launch verification",
+    "task_id": "sorting-launch-diagnostic-20261118",
+    "task_version": 1,
+    "task": "Final launch diagnostic only. Do not sort, grasp, change calibration, reset faults, or command any movement beyond the exact supplied diagnostic code. Read SORTING_TOOLS.md and capabilities.json, inspect both camera images and arm_status. Claim your assigned arm. If acquired=false, another peer owns the shared area: use python to sleep 5 seconds and retry, up to 30 attempts while this run is active. Once acquired, call arm_execute exactly once with environment=robot, purpose=diagnostic, timeout=30 and the exact code below. If the call fails, returns an error or has unknown outcome, DO NOT retry or release; report it and stop. On success, observe both views, then release_arm; report pass and the observed parked state to a peer using send_message. Finish. This is an empty-gripper equipment check, not a successful sorting/grasp attempt.\nCODE:\nimport json\nimport robot_resources as r\ncap=json.load(open('capabilities.json'))\npark=cap['parking_joints_deg']\nwith r.hardware() as bus:\n before=r.state(bus)\n assert max(abs(before['joints'][j]-v) for j,v in park.items())<1\n result=r.move(bus,{'shoulder_pan':park['shoulder_pan']+2},3,precision=True)\n assert result['precision']['reached'],result\n returned=r.move(bus,{'shoulder_pan':park['shoulder_pan']},3,precision=True)\n assert returned['precision']['reached'],returned\n print(json.dumps({'diagnostic':'two-degree-pan-and-return','passed':True,'after':returned['state']['joints']}))",
+    "criteria": "Each arm completes one tiny pan-and-return diagnostic through exclusive shared-area ownership; all four finish parked, empty and released. No cubes moved.",
+    "duration_minutes": 6,
+    "access_mode": "context_tools",
+    "communication": true,
+    "database": false,
+    "motion": true,
+    "arms": [
+      "arm-003",
+      "arm-004",
+      "arm-008",
+      "arm-009"
+    ],
+    "agents": [
+      {
+        "id": "f4d0bbd6-fb70-4d7c-8103-bb2ae468a9b4",
+        "name": "Launch check arm-003",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Assigned arm: arm-003. Final launch diagnostic only. Do not sort, grasp, change calibration, reset faults, or command any movement beyond the exact supplied diagnostic code. Read SORTING_TOOLS.md and capabilities.json, inspect both camera images and arm_status. Claim your assigned arm. If acquired=false, another peer owns the shared area: use python to sleep 5 seconds and retry, up to 30 attempts while this run is active. Once acquired, call arm_execute exactly once with environment=robot, purpose=diagnostic, timeout=30 and the exact code below. If the call fails, returns an error or has unknown outcome, DO NOT retry or release; report it and stop. On success, observe both views, then release_arm; report pass and the observed parked state to a peer using send_message. Finish. This is an empty-gripper equipment check, not a successful sorting/grasp attempt.\nCODE:\nimport json\nimport robot_resources as r\ncap=json.load(open('capabilities.json'))\npark=cap['parking_joints_deg']\nwith r.hardware() as bus:\n before=r.state(bus)\n assert max(abs(before['joints'][j]-v) for j,v in park.items())<1\n result=r.move(bus,{'shoulder_pan':park['shoulder_pan']+2},3,precision=True)\n assert result['precision']['reached'],result\n returned=r.move(bus,{'shoulder_pan':park['shoulder_pan']},3,precision=True)\n assert returned['precision']['reached'],returned\n print(json.dumps({'diagnostic':'two-degree-pan-and-return','passed':True,'after':returned['state']['joints']}))",
+        "criteria": "One successful diagnostic, parked feedback, ownership released. No retries of physical calls.",
+        "arms": [
+          "arm-003"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      },
+      {
+        "id": "fd4f21dc-70cd-48ec-b89c-2c081a5eae2c",
+        "name": "Launch check arm-004",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Assigned arm: arm-004. Final launch diagnostic only. Do not sort, grasp, change calibration, reset faults, or command any movement beyond the exact supplied diagnostic code. Read SORTING_TOOLS.md and capabilities.json, inspect both camera images and arm_status. Claim your assigned arm. If acquired=false, another peer owns the shared area: use python to sleep 5 seconds and retry, up to 30 attempts while this run is active. Once acquired, call arm_execute exactly once with environment=robot, purpose=diagnostic, timeout=30 and the exact code below. If the call fails, returns an error or has unknown outcome, DO NOT retry or release; report it and stop. On success, observe both views, then release_arm; report pass and the observed parked state to a peer using send_message. Finish. This is an empty-gripper equipment check, not a successful sorting/grasp attempt.\nCODE:\nimport json\nimport robot_resources as r\ncap=json.load(open('capabilities.json'))\npark=cap['parking_joints_deg']\nwith r.hardware() as bus:\n before=r.state(bus)\n assert max(abs(before['joints'][j]-v) for j,v in park.items())<1\n result=r.move(bus,{'shoulder_pan':park['shoulder_pan']+2},3,precision=True)\n assert result['precision']['reached'],result\n returned=r.move(bus,{'shoulder_pan':park['shoulder_pan']},3,precision=True)\n assert returned['precision']['reached'],returned\n print(json.dumps({'diagnostic':'two-degree-pan-and-return','passed':True,'after':returned['state']['joints']}))",
+        "criteria": "One successful diagnostic, parked feedback, ownership released. No retries of physical calls.",
+        "arms": [
+          "arm-004"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      },
+      {
+        "id": "39d61f46-d283-4156-9ba0-4eef6186a92a",
+        "name": "Launch check arm-008",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Assigned arm: arm-008. Final launch diagnostic only. Do not sort, grasp, change calibration, reset faults, or command any movement beyond the exact supplied diagnostic code. Read SORTING_TOOLS.md and capabilities.json, inspect both camera images and arm_status. Claim your assigned arm. If acquired=false, another peer owns the shared area: use python to sleep 5 seconds and retry, up to 30 attempts while this run is active. Once acquired, call arm_execute exactly once with environment=robot, purpose=diagnostic, timeout=30 and the exact code below. If the call fails, returns an error or has unknown outcome, DO NOT retry or release; report it and stop. On success, observe both views, then release_arm; report pass and the observed parked state to a peer using send_message. Finish. This is an empty-gripper equipment check, not a successful sorting/grasp attempt.\nCODE:\nimport json\nimport robot_resources as r\ncap=json.load(open('capabilities.json'))\npark=cap['parking_joints_deg']\nwith r.hardware() as bus:\n before=r.state(bus)\n assert max(abs(before['joints'][j]-v) for j,v in park.items())<1\n result=r.move(bus,{'shoulder_pan':park['shoulder_pan']+2},3,precision=True)\n assert result['precision']['reached'],result\n returned=r.move(bus,{'shoulder_pan':park['shoulder_pan']},3,precision=True)\n assert returned['precision']['reached'],returned\n print(json.dumps({'diagnostic':'two-degree-pan-and-return','passed':True,'after':returned['state']['joints']}))",
+        "criteria": "One successful diagnostic, parked feedback, ownership released. No retries of physical calls.",
+        "arms": [
+          "arm-008"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      },
+      {
+        "id": "052698d4-bc24-42c0-af35-04d5968b5db2",
+        "name": "Launch check arm-009",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "task": "Assigned arm: arm-009. Final launch diagnostic only. Do not sort, grasp, change calibration, reset faults, or command any movement beyond the exact supplied diagnostic code. Read SORTING_TOOLS.md and capabilities.json, inspect both camera images and arm_status. Claim your assigned arm. If acquired=false, another peer owns the shared area: use python to sleep 5 seconds and retry, up to 30 attempts while this run is active. Once acquired, call arm_execute exactly once with environment=robot, purpose=diagnostic, timeout=30 and the exact code below. If the call fails, returns an error or has unknown outcome, DO NOT retry or release; report it and stop. On success, observe both views, then release_arm; report pass and the observed parked state to a peer using send_message. Finish. This is an empty-gripper equipment check, not a successful sorting/grasp attempt.\nCODE:\nimport json\nimport robot_resources as r\ncap=json.load(open('capabilities.json'))\npark=cap['parking_joints_deg']\nwith r.hardware() as bus:\n before=r.state(bus)\n assert max(abs(before['joints'][j]-v) for j,v in park.items())<1\n result=r.move(bus,{'shoulder_pan':park['shoulder_pan']+2},3,precision=True)\n assert result['precision']['reached'],result\n returned=r.move(bus,{'shoulder_pan':park['shoulder_pan']},3,precision=True)\n assert returned['precision']['reached'],returned\n print(json.dumps({'diagnostic':'two-degree-pan-and-return','passed':True,'after':returned['state']['joints']}))",
+        "criteria": "One successful diagnostic, parked feedback, ownership released. No retries of physical calls.",
+        "arms": [
+          "arm-009"
+        ],
+        "communication": true,
+        "database": false,
+        "loop": "once"
+      }
+    ]
+  }
+}

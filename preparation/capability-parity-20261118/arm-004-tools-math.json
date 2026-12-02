@@ -1,0 +1,88 @@
+{
+  "code": 0,
+  "result": {
+    "root": "/var/lib/armfarm/stations/armfarm/workspace/tools",
+    "tests": {
+      "position_and_axis_ik": {
+        "ok": true,
+        "result": {
+          "position_error_m": 1.2161472151562445e-14,
+          "axis_error_deg": 8.537736462515939e-07,
+          "usable_kinematically": true,
+          "motion_commanded": false,
+          "collision_checked": false
+        },
+        "seconds": 0.9217559439712204
+      },
+      "geometry_and_planning_capabilities": {
+        "ok": true,
+        "result": {
+          "geometry": {
+            "camera_intrinsics": true,
+            "pixel_projection": "camera_extrinsics",
+            "tool_point": "profile_offset",
+            "aperture_axis": true,
+            "surface_reference": true,
+            "operating_limits": true
+          },
+          "planning": {
+            "configured": false,
+            "reason": "station_collision_configuration_missing"
+          },
+          "aperture_midpoint": {
+            "available": false,
+            "reason": "missing_opening_dependent_midpoint_calibration",
+            "offset_from_reference_tool_m": null,
+            "motion_commanded": false
+          },
+          "operating_limits": {
+            "wrist_roll": [
+              0,
+              80
+            ]
+          }
+        },
+        "seconds": 0.008149992965627462
+      },
+      "pixel_projection": {
+        "ok": true,
+        "result": {
+          "xyz_m": [
+            0.28252652549376733,
+            -0.02657134757988783,
+            0.0
+          ],
+          "frame": "base_link",
+          "plane_z_m": 0,
+          "pixel_noise_covariance_m2": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "absolute_position_uncertainty_m": null,
+          "height_is_caller_supplied": true,
+          "uncertainty_excludes": [
+            "camera_calibration",
+            "plane_height",
+            "tool_reference",
+            "joint_kinematics"
+          ],
+          "motion_commanded": false
+        },
+        "seconds": 0.03106696397298947
+      }
+    }
+  }
+}

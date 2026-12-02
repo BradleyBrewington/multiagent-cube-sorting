@@ -1,0 +1,26 @@
+[fault] gripper: status bits 32 at connect
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/ad13684f-fb69-4315-a5d9-cc040fdb1613.py", line 3, in <module>
+    with r.hardware() as b: print(r.grip(b))
+         ~~~~~~~~~~^^
+  File "/usr/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/robot_resources.py", line 196, in hardware
+    with connected_bus(serial_port()) as bus:
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/tools/calibrate_workspace.py", line 1255, in connected_bus
+    bus.calibration = bus.read_calibration()
+                      ~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/motors/feetech/feetech.py", line 250, in read_calibration
+    mins[motor] = self.read("Min_Position_Limit", motor, normalize=False)
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/utils/decorators.py", line 29, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/motors/motors_bus.py", line 1021, in read
+    value, _, _ = self._read(addr, length, id_, num_retry=num_retry, raise_on_error=True, err_msg=err_msg)
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/motors/motors_bus.py", line 1062, in _read
+    raise RuntimeError(f"{err_msg} {self.packet_handler.getRxPacketError(error)}")
+RuntimeError: Failed to read 'Min_Position_Limit' on id_=6 after 1 tries. [RxPacketError] Overload error!

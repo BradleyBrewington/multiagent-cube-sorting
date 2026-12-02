@@ -1,0 +1,4 @@
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.75643702157272}}
+{'requested': {'shoulder_pan': 13.05, 'shoulder_lift': -92.66, 'elbow_flex': 80, 'wrist_flex': 25.23, 'wrist_roll': -20}, 'final': {'shoulder_pan': 13.098901098901099, 'shoulder_lift': -92.48351648351648, 'elbow_flex': 80.21978021978022, 'wrist_flex': 25.274725274725274, 'wrist_roll': -20.0}}
+{'shoulder_pan': 13.098901098901099, 'shoulder_lift': -92.48351648351648, 'elbow_flex': 80.21978021978022, 'wrist_flex': 25.274725274725274, 'wrist_roll': -20.0, 'gripper': 49.75643702157272}
+{'episode': '20261119T193734-74b2716d', 'folder': '/var/lib/armfarm/stations/armfarm/fresh-starts/e91699d2-793b-4dd3-ac6f-45a792249be9/episodes/completed/20261119T193734-74b2716d', 'frames': 498, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Parked empty; cube1 leftmost, cube3 on table at right overlap after slip'}

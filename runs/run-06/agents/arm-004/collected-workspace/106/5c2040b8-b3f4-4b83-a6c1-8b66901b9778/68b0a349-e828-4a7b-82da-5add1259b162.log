@@ -1,0 +1,5 @@
+{'episode': '20261120T121407-b3506228'}
+{'requested': {'shoulder_pan': 48.39268167536411, 'shoulder_lift': 28.954309714751105, 'elbow_flex': -41.889326581157036, 'wrist_flex': 57.98290251082794, 'wrist_roll': 10.0}, 'final': {'shoulder_pan': 48.57142857142857, 'shoulder_lift': 29.318681318681318, 'elbow_flex': -41.89010989010989, 'wrist_flex': 58.065934065934066, 'wrist_roll': 9.978021978021978}}
+{'requested': {'shoulder_pan': 48.39269580877277, 'shoulder_lift': 26.63617123889481, 'elbow_flex': -16.826002676455197, 'wrist_flex': 35.237717666990875, 'wrist_roll': 10.0}, 'final': {'shoulder_pan': 48.30769230769231, 'shoulder_lift': 27.736263736263737, 'elbow_flex': -16.571428571428573, 'wrist_flex': 35.472527472527474, 'wrist_roll': 9.978021978021978}}
+tip [0.2682037324986292, -0.26767760495255255, 0.06019011398350194]
+{'episode': '20261120T121407-b3506228', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T121407-b3506228', 'frames': 691, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Cube3 pregrasp alignment'}

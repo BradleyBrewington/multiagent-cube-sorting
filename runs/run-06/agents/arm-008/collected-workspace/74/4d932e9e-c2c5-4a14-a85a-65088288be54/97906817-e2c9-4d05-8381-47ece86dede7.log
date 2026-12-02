@@ -1,0 +1,3 @@
+{'episode': '20261120T125325-4e71e5a3'}
+{'requested': {'shoulder_pan': 28.187043786690896, 'shoulder_lift': 24.96735942536693, 'elbow_flex': -19.0645476121866, 'wrist_flex': 43.723712491041304, 'wrist_roll': -75.0}, 'final': {'shoulder_pan': 28.52747252747253, 'shoulder_lift': 25.054945054945055, 'elbow_flex': -18.76923076923077, 'wrist_flex': 43.78021978021978, 'wrist_roll': -75.03296703296704}}
+{'episode': '20261120T125325-4e71e5a3', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T125325-4e71e5a3', 'frames': 210, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Short inward lift completed; checking retention visually.'}

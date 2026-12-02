@@ -1,0 +1,9 @@
+min_z 0.13804027238942687
+[feedback] Motor response missing; retrying 1/2.
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/7d5cb652-4dc0-4eec-9c74-c9153f3f4cc1.py", line 5, in <module>
+    print(r.move(b,{**q,'gripper':50},9,precision=True))
+          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/0eb4265e-e3c7-4975-988a-55c9e924c731/787b29ff-eb6c-4b5b-8a07-77c945bf0505/robot_resources.py", line 257, in move
+    raise RuntimeError(f"{j}: motor fault")
+RuntimeError: shoulder_pan: motor fault

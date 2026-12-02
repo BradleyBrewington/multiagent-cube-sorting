@@ -1,0 +1,3 @@
+{'episode': '20261120T134735-1e6f5447'}
+{'requested': {'shoulder_pan': -64.28375458153941, 'shoulder_lift': 27.63970718381898, 'elbow_flex': 17.76653312841247, 'wrist_flex': -15.40163915623805, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -62.54945054945055, 'shoulder_lift': 28.87912087912088, 'elbow_flex': 16.571428571428573, 'wrist_flex': -15.340659340659341, 'wrist_roll': 0.13186813186813187}}
+{'episode': '20261120T134735-1e6f5447', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T134735-1e6f5447', 'frames': 96, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Observed backward slide into clear lane'}

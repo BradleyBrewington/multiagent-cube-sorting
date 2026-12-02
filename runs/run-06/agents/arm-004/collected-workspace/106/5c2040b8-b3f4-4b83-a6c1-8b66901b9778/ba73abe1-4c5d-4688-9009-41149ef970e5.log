@@ -1,0 +1,5 @@
+{'episode': '20261120T122849-638aec87'}
+{'requested': {'shoulder_pan': 54.623580683023924, 'shoulder_lift': -7.605672974814038, 'elbow_flex': -11.714445997822482, 'wrist_flex': 89.34315607259711, 'wrist_roll': 70.0}, 'final': {'shoulder_pan': 54.54945054945055, 'shoulder_lift': -7.516483516483516, 'elbow_flex': -11.384615384615385, 'wrist_flex': 89.53846153846153, 'wrist_roll': 70.1978021978022}}
+{'requested': {'shoulder_pan': 54.625873602244745, 'shoulder_lift': 2.0803849668603642, 'elbow_flex': -1.05176561965617, 'wrist_flex': 78.98380045299605, 'wrist_roll': 70.0}, 'final': {'shoulder_pan': 54.37362637362637, 'shoulder_lift': 2.241758241758242, 'elbow_flex': -0.8351648351648352, 'wrist_flex': 79.34065934065934, 'wrist_roll': 70.1978021978022}}
+tip [0.1673329833522631, -0.18923686205552948, 0.06746924019641141]
+{'episode': '20261120T122849-638aec87', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T122849-638aec87', 'frames': 499, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Improved relay pregrasp'}

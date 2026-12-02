@@ -1,0 +1,4 @@
+{'requested': {'gripper': 55}, 'final': {'gripper': 54.61380724538619}}
+axis [-0.9288138035052617, 0.37054626593986634, 0.0006190445143561573]
+{'requested': {'shoulder_pan': -68.26296278336022, 'shoulder_lift': 40.412535554195664, 'elbow_flex': -29.36735690095248, 'wrist_flex': 8.972893970024828, 'wrist_roll': 16.0}, 'final': {'shoulder_pan': -68.35164835164835, 'shoulder_lift': 41.45054945054945, 'elbow_flex': -29.23076923076923, 'wrist_flex': 8.923076923076923, 'wrist_roll': 15.956043956043956}}
+{'episode': '20261119T165917-de436798', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T165917-de436798', 'frames': 435, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'High approach with horizontal aperture; no grasp yet'}

@@ -1,0 +1,4 @@
+{'episode': '20261120T124022-df3e1205'}
+{'requested': {'shoulder_pan': 1.2747041664556098, 'shoulder_lift': -3.915472822072027, 'elbow_flex': 19.911863357640318, 'wrist_flex': 44.17943364006087, 'wrist_roll': -20.0}, 'final': {'shoulder_pan': 1.2747252747252746, 'shoulder_lift': -3.5164835164835164, 'elbow_flex': 20.087912087912088, 'wrist_flex': 44.48351648351648, 'wrist_roll': -20.0}}
+[0.2981103682191669, 0.004558519824705075, 0.06159093443237192]
+{'episode': '20261120T124022-df3e1205', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T124022-df3e1205', 'frames': 151, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': '35mm lift performed; awaiting camera verification of cube retention.'}

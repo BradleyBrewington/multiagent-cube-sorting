@@ -1,0 +1,20 @@
+{'requested': {'shoulder_pan': 55.67826084218175, 'shoulder_lift': -29.8416068951242, 'elbow_flex': 24.052337099772465, 'wrist_flex': 55.81297081221051, 'wrist_roll': 72.4}, 'final': {'shoulder_pan': 55.604395604395606, 'shoulder_lift': -29.714285714285715, 'elbow_flex': 24.395604395604394, 'wrist_flex': 55.73626373626374, 'wrist_roll': 72.3956043956044}}
+minimum park path tip height 0.11907080808136601
+{'requested': {'shoulder_pan': 13.05, 'shoulder_lift': -92.66, 'elbow_flex': 80, 'wrist_flex': 25.23, 'wrist_roll': 0.22}, 'final': {'shoulder_pan': 12.967032967032967, 'shoulder_lift': -92.65934065934066, 'elbow_flex': 80.13186813186813, 'wrist_flex': 25.23076923076923, 'wrist_roll': 0.13186813186813187}}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/e03e6aec-4e4a-4931-9152-f6f1bd10c730/3f1c900a-2f2e-4d18-b602-b21eb3d542cb/b94e1338-a172-4439-9184-83cd686c1da1.py", line 7, in <module>
+    print(r.move(bus,target,8,precision=True));print(r.move(bus,{'gripper':50},1,precision=True));print(r.state(bus)['joints'])
+                                                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/e03e6aec-4e4a-4931-9152-f6f1bd10c730/3f1c900a-2f2e-4d18-b602-b21eb3d542cb/robot_resources.py", line 271, in move
+    settle_position(bus, target)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/e03e6aec-4e4a-4931-9152-f6f1bd10c730/3f1c900a-2f2e-4d18-b602-b21eb3d542cb/robot_resources.py", line 205, in settle_position
+    return {"requested": dict(wanted), "final": dict(bus.sync_read("Present_Position", list(wanted)))}
+                                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/e03e6aec-4e4a-4931-9152-f6f1bd10c730/3f1c900a-2f2e-4d18-b602-b21eb3d542cb/tools/calibrate_workspace.py", line 1277, in read
+    return original(*args, **kwargs)
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/utils/decorators.py", line 29, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/armfarm/venv/lib/python3.13/site-packages/lerobot/motors/motors_bus.py", line 1157, in sync_read
+    model = next(iter(models))
+StopIteration

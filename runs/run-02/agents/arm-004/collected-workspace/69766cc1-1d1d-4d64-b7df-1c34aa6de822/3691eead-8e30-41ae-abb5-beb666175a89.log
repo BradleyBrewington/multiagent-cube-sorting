@@ -1,0 +1,3 @@
+precision {'reached': True, 'error_deg': {'shoulder_pan': 0.140050694303969, 'shoulder_lift': -0.2522559248331375, 'elbow_flex': -0.11058222123692918, 'wrist_flex': 0.14969729077316885, 'wrist_roll': 0.0439560439560438}}
+joints {'shoulder_pan': 2.857142857142857, 'shoulder_lift': -3.5604395604395602, 'elbow_flex': 6.813186813186813, 'wrist_flex': 57.010989010989015, 'wrist_roll': 15.956043956043956, 'gripper': 29.254955570745047}
+faults {'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}

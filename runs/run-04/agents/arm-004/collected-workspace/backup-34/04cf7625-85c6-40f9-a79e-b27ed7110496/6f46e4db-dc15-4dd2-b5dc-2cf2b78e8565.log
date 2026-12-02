@@ -1,0 +1,4 @@
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+{'outcome': 'unknown', 'object_held_verified': False, 'effort_is_force': False, 'reason': 'ambiguous_or_unstable_feedback', 'samples_available': 75, 'controller_contact_detected': False, 'controller_stable_seconds_required': 5.0, 'control_error_type': 'CalibrationRetry', 'control_error_message': 'Gripper reached closed limit without establishing object contact', 'control_error_message_truncated': False, 'control_completed': False}
+{'shoulder_pan': -78.72527472527473, 'shoulder_lift': 39.956043956043956, 'elbow_flex': -28.703296703296704, 'wrist_flex': 44.61538461538461, 'wrist_roll': 0.21978021978021978, 'gripper': 0.7518796992481203}
+[0.11278912715417548, 0.33917324733656423, 0.024776844495468252]

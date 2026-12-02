@@ -1,0 +1,4 @@
+{'episode': '20261120T120606-963db1a6'}
+{'requested': {'shoulder_pan': -28.41964802590549, 'shoulder_lift': -37.852669143883155, 'elbow_flex': 14.005171257864044, 'wrist_flex': 68.96171120387672, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': -28.263736263736263, 'shoulder_lift': -38.02197802197802, 'elbow_flex': 14.10989010989011, 'wrist_flex': 69.05494505494505, 'wrist_roll': 29.934065934065934}}
+tip [0.23667359775331653, 0.09808908003566176, 0.1646158850230442]
+{'episode': '20261120T120606-963db1a6', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T120606-963db1a6', 'frames': 219, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Cube1 above central sorting area'}

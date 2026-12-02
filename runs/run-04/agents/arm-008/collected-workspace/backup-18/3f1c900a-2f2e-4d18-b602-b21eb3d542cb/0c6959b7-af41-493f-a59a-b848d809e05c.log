@@ -1,0 +1,3 @@
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.69778374748153}}
+{'requested': {'shoulder_pan': 27.296712831107584, 'shoulder_lift': -2.735863265573837, 'elbow_flex': -1.957053205312144, 'wrist_flex': 84.7280146147261, 'wrist_roll': 40.0}, 'final': {'shoulder_pan': 27.296703296703296, 'shoulder_lift': -2.4615384615384617, 'elbow_flex': -1.8021978021978022, 'wrist_flex': 84.57142857142857, 'wrist_roll': 40.043956043956044}}
+{'episode': '20261119T200726-0e2351e6', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261119T200726-0e2351e6', 'frames': 248, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Open/retract for fresh cube localization after possible slip'}

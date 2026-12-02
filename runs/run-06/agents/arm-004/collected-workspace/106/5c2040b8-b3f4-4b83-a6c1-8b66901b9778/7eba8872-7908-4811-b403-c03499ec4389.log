@@ -1,0 +1,5 @@
+{'episode': '20261120T120628-6c4eed3f'}
+{'requested': {'shoulder_pan': 19.303146375597304, 'shoulder_lift': -42.26603305808338, 'elbow_flex': 16.53661663373952, 'wrist_flex': 70.85469964419312, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': 19.384615384615383, 'shoulder_lift': -42.065934065934066, 'elbow_flex': 16.747252747252748, 'wrist_flex': 70.98901098901099, 'wrist_roll': 29.934065934065934}}
+{'requested': {'shoulder_pan': 41.13021393730104, 'shoulder_lift': -27.32256443700258, 'elbow_flex': 32.738420647232005, 'wrist_flex': 39.66986563999697, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': 41.010989010989015, 'shoulder_lift': -27.032967032967033, 'elbow_flex': 33.010989010989015, 'wrist_flex': 39.51648351648352, 'wrist_roll': 29.934065934065934}}
+tip [0.22611788808888766, -0.17252302980865025, 0.1026627617814846]
+{'episode': '20261120T120628-6c4eed3f', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T120628-6c4eed3f', 'frames': 389, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Above final slot1'}

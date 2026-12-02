@@ -1,0 +1,5 @@
+{'episode': '20261120T120658-dab09a34'}
+{'requested': {'shoulder_pan': 41.130234474343524, 'shoulder_lift': -21.619140953220725, 'elbow_flex': 47.710585097492, 'wrist_flex': 18.994278647002016, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': 40.92307692307692, 'shoulder_lift': -21.406593406593405, 'elbow_flex': 47.956043956043956, 'wrist_flex': 19.384615384615383, 'wrist_roll': 29.934065934065934}}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.62406015037594}}
+{'requested': {'shoulder_pan': 41.13019565210553, 'shoulder_lift': -25.525181961521543, 'elbow_flex': 14.1696475903908, 'wrist_flex': 56.44125509936608, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': 41.18681318681319, 'shoulder_lift': -25.274725274725274, 'elbow_flex': 14.54945054945055, 'wrist_flex': 56.48351648351648, 'wrist_roll': 29.934065934065934}}
+{'episode': '20261120T120658-dab09a34', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T120658-dab09a34', 'frames': 371, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Cube1 placed left of cube4; task still awaits2 and3'}

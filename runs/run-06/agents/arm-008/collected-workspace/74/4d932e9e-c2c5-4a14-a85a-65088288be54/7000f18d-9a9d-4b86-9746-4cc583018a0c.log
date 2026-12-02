@@ -1,0 +1,10 @@
+{'episode': '20261120T124930-0d9c0908'}
+{'requested': {'shoulder_pan': 27.1200861644918, 'shoulder_lift': 39.98404855367242, 'elbow_flex': -55.90399538146725, 'wrist_flex': 84.9748918216156, 'wrist_roll': 90.0}, 'final': {'shoulder_pan': 27.208791208791208, 'shoulder_lift': 40.43956043956044, 'elbow_flex': -56.043956043956044, 'wrist_flex': 85.27472527472527, 'wrist_roll': 89.97802197802197}}
+{'requested': {'shoulder_pan': 26.949647027853892, 'shoulder_lift': -10.441231658260664, 'elbow_flex': -1.8203847718102821, 'wrist_flex': 62.26293808128994, 'wrist_roll': 90.0}, 'final': {'shoulder_pan': 26.945054945054945, 'shoulder_lift': -10.373626373626374, 'elbow_flex': -1.6263736263736264, 'wrist_flex': 62.15384615384615, 'wrist_roll': 89.97802197802197}}
+{'requested': {'gripper': 45}, 'final': {'gripper': 44.72800537273338}}
+[0.29, -0.14, 0.14] {'requested': {'shoulder_pan': 29.794362413550488, 'shoulder_lift': -5.33524499573414, 'elbow_flex': -2.640562577979909, 'wrist_flex': 47.97796205984423, 'wrist_roll': -90.0}, 'final': {'shoulder_pan': 29.054945054945055, 'shoulder_lift': -5.274725274725275, 'elbow_flex': -1.098901098901099, 'wrist_flex': 48.967032967032964, 'wrist_roll': -77.93406593406593}}
+Traceback (most recent call last):
+  File "/var/lib/armfarm/stations/armfarm/pen-workspaces/d7e42c7c-010e-4d66-bf09-8564f8017b28/4d932e9e-c2c5-4a14-a85a-65088288be54/7000f18d-9a9d-4b86-9746-4cc583018a0c.py", line 9, in <module>
+    if max(abs(o['requested'][j]-o['final'][j]) for j in o['requested'])>4:raise RuntimeError('Tracking')
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Tracking

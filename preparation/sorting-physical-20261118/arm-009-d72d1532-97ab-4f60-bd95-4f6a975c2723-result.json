@@ -1,0 +1,5 @@
+{
+  "outcome_unknown": true,
+  "error": "arm-009: client_loop: send disconnect: Connection reset\nConnection closed by UNKNOWN port 65535\n",
+  "operation": "d72d1532-97ab-4f60-bd95-4f6a975c2723"
+}

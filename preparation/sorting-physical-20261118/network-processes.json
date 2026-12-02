@@ -1,0 +1,34 @@
+{
+  "processes": {
+    "948613": {
+      "Name": "sshd-session",
+      "State": "S (sleeping)",
+      "PPid": "948592",
+      "Threads": "1",
+      "wchan": "poll_schedule_timeout.constprop.0"
+    },
+    "948616": {
+      "Name": "sshd-session",
+      "State": "S (sleeping)",
+      "PPid": "948600",
+      "Threads": "1",
+      "wchan": "poll_schedule_timeout.constprop.0"
+    },
+    "1248286": {
+      "Name": "sshd-session",
+      "State": "S (sleeping)",
+      "PPid": "1248262",
+      "Threads": "1",
+      "wchan": "poll_schedule_timeout.constprop.0"
+    },
+    "1245676": {
+      "Name": "sshd-session",
+      "State": "S (sleeping)",
+      "PPid": "1245665",
+      "Threads": "1",
+      "wchan": "poll_schedule_timeout.constprop.0"
+    }
+  },
+  "tailscale": [],
+  "ssh_unit": ""
+}

@@ -1,0 +1,3 @@
+{'episode': '20261120T134920-ced0edbb'}
+{'requested': {'shoulder_pan': -73.26587921614079, 'shoulder_lift': 21.954556399045057, 'elbow_flex': 27.804515889995706, 'wrist_flex': -19.754067343486113, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -73.89010989010988, 'shoulder_lift': 22.725274725274726, 'elbow_flex': 26.32967032967033, 'wrist_flex': -19.824175824175825, 'wrist_roll': 0.3956043956043956}}
+{'episode': '20261120T134920-ced0edbb', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T134920-ced0edbb', 'frames': 110, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Short observed lateral slide'}

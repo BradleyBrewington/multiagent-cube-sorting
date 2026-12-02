@@ -1,0 +1,2 @@
+{'requested': {'shoulder_pan': 73.15999844018744, 'shoulder_lift': 45.461508784688874, 'elbow_flex': -16.01207187540328, 'wrist_flex': 0.5512050961041481, 'wrist_roll': 90.0}, 'final': {'shoulder_pan': 73.01098901098901, 'shoulder_lift': 45.62637362637363, 'elbow_flex': -15.956043956043956, 'wrist_flex': 0.43956043956043955, 'wrist_roll': 89.97802197802197}}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.696969696969695}}

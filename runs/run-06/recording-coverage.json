@@ -1,0 +1,10 @@
+{
+  "expected_episodes": 192,
+  "collected_episodes": 192,
+  "missing": [],
+  "cameras": {
+    "top.mjpg": 192,
+    "wrist.mjpg": 192
+  },
+  "source": "read-only station retrieval and original saved run events"
+}

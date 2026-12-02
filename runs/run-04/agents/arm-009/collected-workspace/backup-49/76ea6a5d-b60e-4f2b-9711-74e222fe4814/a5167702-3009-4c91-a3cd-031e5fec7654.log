@@ -1,0 +1,11 @@
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+[grip] Stable adaptive hold: {"goal_raw": 2499, "measured_raw": 2542, "load_raw": 184, "temperature": 36, "overload_recoveries": 0, "stable_seconds": 5.0}
+refresh {'goal_raw': 2499, 'measured_raw': 2542, 'load_raw': 184, 'temperature': 36, 'overload_recoveries': 0, 'stable_seconds': 5.0} 35.21885521885522
+[0.135, -0.275, 0.06] {'requested': {'shoulder_pan': 74.51241596256709, 'shoulder_lift': 5.903976263643495, 'elbow_flex': 14.822939933572707, 'wrist_flex': 34.33196264478552, 'wrist_roll': 170.0}, 'final': {'shoulder_pan': 74.50549450549451, 'shoulder_lift': 6.153846153846154, 'elbow_flex': 15.076923076923077, 'wrist_flex': 34.54945054945055, 'wrist_roll': 170.06593406593407}}
+opening 35.21885521885522
+[0.13, -0.3, 0.06] {'requested': {'shoulder_pan': 76.61564249798066, 'shoulder_lift': 16.579916099590285, 'elbow_flex': 0.08298171583477851, 'wrist_flex': 38.387949877175004, 'wrist_roll': 170.0}, 'final': {'shoulder_pan': 76.61538461538461, 'shoulder_lift': 17.23076923076923, 'elbow_flex': 0.21978021978021978, 'wrist_flex': 38.24175824175824, 'wrist_roll': 169.8021978021978}}
+opening 35.21885521885522
+[0.125, -0.325, 0.06] {'requested': {'shoulder_pan': 78.43292672976781, 'shoulder_lift': 28.778252063323116, 'elbow_flex': -18.481260420207708, 'wrist_flex': 44.747243315970806, 'wrist_roll': 170.0}, 'final': {'shoulder_pan': 78.37362637362638, 'shoulder_lift': 29.36263736263736, 'elbow_flex': -18.681318681318682, 'wrist_flex': 44.83516483516483, 'wrist_roll': 170.24175824175825}}
+opening 35.21885521885522
+[0.12, -0.35, 0.06] {'requested': {'shoulder_pan': 80.01526058296228, 'shoulder_lift': 46.32624959689006, 'elbow_flex': -47.81248804398767, 'wrist_flex': 56.52499076347661, 'wrist_roll': 170.0}, 'final': {'shoulder_pan': 80.04395604395604, 'shoulder_lift': 47.032967032967036, 'elbow_flex': -47.51648351648352, 'wrist_flex': 56.7032967032967, 'wrist_roll': 169.97802197802199}}
+opening 35.21885521885522

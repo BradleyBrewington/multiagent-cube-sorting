@@ -1,0 +1,176 @@
+[
+  {
+    "root": "/opt/armfarm/reset-baseline",
+    "environment": "venv",
+    "code": 0,
+    "result": {
+      "root": "/opt/armfarm/reset-baseline",
+      "tests": {
+        "position_and_axis_ik": {
+          "ok": true,
+          "result": {
+            "position_error_m": 2.6480096510316385e-14,
+            "axis_error_deg": 0.0,
+            "usable_kinematically": true,
+            "motion_commanded": false,
+            "collision_checked": false
+          },
+          "seconds": 0.7202780350344256
+        },
+        "geometry_and_planning_capabilities": {
+          "ok": true,
+          "result": {
+            "geometry": {
+              "camera_intrinsics": true,
+              "pixel_projection": "camera_extrinsics",
+              "tool_point": "profile_offset",
+              "aperture_axis": true,
+              "surface_reference": true,
+              "operating_limits": false
+            },
+            "planning": {
+              "configured": false,
+              "reason": "station_collision_configuration_missing"
+            },
+            "aperture_midpoint": {
+              "available": false,
+              "reason": "missing_opening_dependent_midpoint_calibration",
+              "offset_from_reference_tool_m": null,
+              "motion_commanded": false
+            },
+            "operating_limits": {}
+          },
+          "seconds": 0.005150509008672088
+        },
+        "pixel_projection": {
+          "ok": true,
+          "result": {
+            "xyz_m": [
+              0.23249142272642856,
+              -0.05772177688387863,
+              0.0040000000000000036
+            ],
+            "frame": "base_link",
+            "plane_z_m": 0.004,
+            "pixel_noise_covariance_m2": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "absolute_position_uncertainty_m": null,
+            "height_is_caller_supplied": true,
+            "uncertainty_excludes": [
+              "camera_calibration",
+              "plane_height",
+              "tool_reference",
+              "joint_kinematics"
+            ],
+            "motion_commanded": false
+          },
+          "seconds": 0.024281836987938732
+        }
+      }
+    }
+  },
+  {
+    "root": "/opt/armfarm/reset-baseline",
+    "environment": "ik-venv",
+    "code": 0,
+    "result": {
+      "root": "/opt/armfarm/reset-baseline",
+      "tests": {
+        "placo_ik_fk_roundtrip": {
+          "ok": true,
+          "result": {
+            "target_m": {
+              "x": 0.23853634882334732,
+              "y": -0.035222540886593566,
+              "z": 0.056351180018947594
+            },
+            "joints": {
+              "shoulder_pan": 10.000004165401105,
+              "shoulder_lift": -30.000000093901885,
+              "elbow_flex": 45.000000064232076,
+              "wrist_flex": 45.00000016416638,
+              "wrist_roll": -0.0001067158676785307
+            },
+            "fk_residual_m": 2.338113975345674e-10
+          },
+          "seconds": 0.21074571897042915
+        }
+      }
+    }
+  },
+  {
+    "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace",
+    "environment": "venv",
+    "code": 0,
+    "result": {
+      "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace",
+      "tests": {
+        "position_and_axis_ik": {
+          "ok": true,
+          "result": {
+            "position_error_m": 6.747303007816722e-13,
+            "axis_error_deg": 8.537736462515939e-07,
+            "usable_kinematically": true,
+            "motion_commanded": false,
+            "collision_checked": false
+          },
+          "seconds": 0.4286216530017555
+        },
+        "geometry_and_planning_capabilities": {
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace/robot_geometry.json'",
+          "seconds": 0.004703142971266061
+        },
+        "pixel_projection": {
+          "ok": false,
+          "error": "[Errno 2] No such file or directory: '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace/robot_geometry.json'",
+          "seconds": 2.638797741383314e-05
+        }
+      }
+    }
+  },
+  {
+    "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace",
+    "environment": "ik-venv",
+    "code": 0,
+    "result": {
+      "root": "/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/workspace",
+      "tests": {
+        "placo_ik_fk_roundtrip": {
+          "ok": true,
+          "result": {
+            "target_m": {
+              "x": 0.23853634882334732,
+              "y": -0.035222540886593566,
+              "z": 0.056351180018947594
+            },
+            "joints": {
+              "shoulder_pan": 10.000004165401105,
+              "shoulder_lift": -30.000000093901885,
+              "elbow_flex": 45.000000064232076,
+              "wrist_flex": 45.00000016416638,
+              "wrist_roll": -0.0001067158676785307
+            },
+            "fk_residual_m": 2.338113975345674e-10
+          },
+          "seconds": 0.16046106000430882
+        }
+      }
+    }
+  }
+]

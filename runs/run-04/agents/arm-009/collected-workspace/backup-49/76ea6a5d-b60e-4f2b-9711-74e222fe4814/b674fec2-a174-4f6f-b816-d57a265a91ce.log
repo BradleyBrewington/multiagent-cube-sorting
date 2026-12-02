@@ -1,0 +1,2 @@
+{'shoulder_pan': -68.80000570548383, 'shoulder_lift': 43.80529142102964, 'elbow_flex': -43.88821770156436, 'wrist_flex': 90.08358252082661, 'wrist_roll': 23.988761697762868}
+{'requested': {'shoulder_pan': -68.80000570548383, 'shoulder_lift': 43.80529142102964, 'elbow_flex': -43.88821770156436, 'wrist_flex': 90.08358252082661, 'wrist_roll': 23.988761697762868}, 'final': {'shoulder_pan': -68.96703296703296, 'shoulder_lift': 44.13186813186813, 'elbow_flex': -43.824175824175825, 'wrist_flex': 90.28571428571429, 'wrist_roll': 23.956043956043956}}

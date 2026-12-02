@@ -1,0 +1,107 @@
+{
+  "arm-003": {
+    "sha256": "a1a394559adeaf55b75d1ea678ca588a756b715b51eaa249f19054d19d2dced1",
+    "previews": {
+      "top": {
+        "bytes": 4822,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "86"
+      },
+      "wrist": {
+        "bytes": 4267,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "22"
+      }
+    }
+  },
+  "arm-004": {
+    "sha256": "a1a394559adeaf55b75d1ea678ca588a756b715b51eaa249f19054d19d2dced1",
+    "previews": {
+      "top": {
+        "bytes": 4577,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "126"
+      },
+      "wrist": {
+        "bytes": 3582,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "24"
+      }
+    }
+  },
+  "arm-006": {
+    "sha256": "a1a394559adeaf55b75d1ea678ca588a756b715b51eaa249f19054d19d2dced1",
+    "previews": {
+      "top": {
+        "bytes": 3876,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "140"
+      },
+      "wrist": {
+        "bytes": 4709,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "11"
+      }
+    }
+  },
+  "arm-008": {
+    "sha256": "a1a394559adeaf55b75d1ea678ca588a756b715b51eaa249f19054d19d2dced1",
+    "previews": {
+      "top": {
+        "bytes": 3819,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "87"
+      },
+      "wrist": {
+        "bytes": 3836,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "19"
+      }
+    }
+  },
+  "arm-009": {
+    "sha256": "a1a394559adeaf55b75d1ea678ca588a756b715b51eaa249f19054d19d2dced1",
+    "previews": {
+      "top": {
+        "bytes": 3865,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "73"
+      },
+      "wrist": {
+        "bytes": 5160,
+        "size": [
+          320,
+          180
+        ],
+        "age_ms": "36"
+      }
+    }
+  }
+}

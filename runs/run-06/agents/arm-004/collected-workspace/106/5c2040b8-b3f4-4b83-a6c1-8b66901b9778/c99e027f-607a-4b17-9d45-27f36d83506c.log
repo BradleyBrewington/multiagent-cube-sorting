@@ -1,0 +1,7 @@
+{'episode': '20261120T120338-b4fe4941'}
+{'requested': {'shoulder_pan': -64.02381650014068, 'shoulder_lift': 54.127817227724144, 'elbow_flex': -36.36809933309205, 'wrist_flex': 12.268885818760683, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': -64.04395604395604, 'shoulder_lift': 54.37362637362637, 'elbow_flex': -36.175824175824175, 'wrist_flex': 12.43956043956044, 'wrist_roll': 30.021978021978022}}
+tip [0.22485529223558098, 0.36549253812760424, 0.037777467728226266]
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+[grip] Stable adaptive hold: {"goal_raw": 2029, "measured_raw": 2071, "load_raw": 180, "temperature": 35, "overload_recoveries": 0, "stable_seconds": 5.0}
+grip {'outcome': 'contact_candidate', 'object_held_verified': False, 'effort_is_force': False, 'samples_available': 91, 'controller_contact_detected': True, 'controller_stable_seconds_required': 5.0, 'control_completed': True} 31.305536568694464
+{'episode': '20261120T120338-b4fe4941', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T120338-b4fe4941', 'frames': 270, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Second closure; inspect before lifting'}

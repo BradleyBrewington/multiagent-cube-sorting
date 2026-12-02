@@ -1,0 +1,6 @@
+{'episode': '20261120T123218-b3ecbf09'}
+{'requested': {'shoulder_pan': 60.74693147228042, 'shoulder_lift': -8.79252542449982, 'elbow_flex': -10.657354278341014, 'wrist_flex': 89.4612590695347, 'wrist_roll': 80.0}, 'final': {'shoulder_pan': 59.73626373626374, 'shoulder_lift': -4.8791208791208796, 'elbow_flex': -10.417582417582418, 'wrist_flex': 89.18681318681318, 'wrist_roll': 79.6043956043956}}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.62406015037594}}
+{'requested': {'shoulder_pan': 60.749173508492845, 'shoulder_lift': 16.789241008805664, 'elbow_flex': -20.52474681635746, 'wrist_flex': 93.73577955066241, 'wrist_roll': 80.0}, 'final': {'shoulder_pan': 59.73626373626374, 'shoulder_lift': 17.01098901098901, 'elbow_flex': -18.24175824175824, 'wrist_flex': 93.14285714285714, 'wrist_roll': 79.6043956043956}}
+tip [0.14771300661518727, -0.19649599193327394, 0.05880530764849151]
+{'episode': '20261120T123218-b3ecbf09', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T123218-b3ecbf09', 'frames': 268, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Direct overhead cube3 pregrasp'}

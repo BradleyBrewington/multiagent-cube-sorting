@@ -1,0 +1,311 @@
+{
+  "time": 1795023972.9816859,
+  "available": [
+    "arm-003",
+    "arm-006",
+    "arm-009"
+  ],
+  "arm-003": {
+    "station": {
+      "id": "arm-003",
+      "healthy": 1,
+      "operator_ready": 1
+    },
+    "holds": [],
+    "latest_session": {
+      "state": "ended",
+      "created": 1793730005.6983733,
+      "ended": 1793735411.1789274
+    }
+  },
+  "arm-004": {
+    "station": {
+      "id": "arm-004",
+      "healthy": 1,
+      "operator_ready": 0
+    },
+    "holds": [],
+    "latest_session": {
+      "state": "active",
+      "created": 1793660229.2759032,
+      "ended": null
+    }
+  },
+  "arm-008": {
+    "station": {
+      "id": "arm-008",
+      "healthy": 0,
+      "operator_ready": 0
+    },
+    "holds": [
+      {
+        "key": "fleet-guard:arm-008",
+        "value": "operator-hold-20261105:shoulder-pan-overcurrent"
+      }
+    ],
+    "latest_session": {
+      "state": "ended",
+      "created": 1793372778.7092571,
+      "ended": 1793372787.8330154
+    }
+  },
+  "arm-009": {
+    "station": {
+      "id": "arm-009",
+      "healthy": 1,
+      "operator_ready": 1
+    },
+    "holds": [],
+    "latest_session": {
+      "state": "ended",
+      "created": 1795022558.8727052,
+      "ended": 1795022846.5309765
+    }
+  },
+  "addresses": {
+    "arm-003": {
+      "addresses": [
+        {
+          "ifindex": 3,
+          "ifname": "usb0",
+          "flags": [
+            "NO-CARRIER",
+            "BROADCAST",
+            "MULTICAST",
+            "UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "DOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.12.194.1",
+              "prefixlen": 28,
+              "broadcast": "10.12.194.15",
+              "scope": "global",
+              "noprefixroute": true,
+              "label": "usb0",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 4,
+          "ifname": "wlan0",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "192.168.1.30",
+              "prefixlen": 23,
+              "broadcast": "192.168.1.255",
+              "scope": "global",
+              "dynamic": true,
+              "noprefixroute": true,
+              "label": "wlan0",
+              "valid_life_time": 85187,
+              "preferred_life_time": 85187
+            }
+          ]
+        }
+      ]
+    },
+    "arm-004": {
+      "addresses": [
+        {
+          "ifindex": 3,
+          "ifname": "usb0",
+          "flags": [
+            "NO-CARRIER",
+            "BROADCAST",
+            "MULTICAST",
+            "UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "DOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.12.194.1",
+              "prefixlen": 28,
+              "broadcast": "10.12.194.15",
+              "scope": "global",
+              "noprefixroute": true,
+              "label": "usb0",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 4,
+          "ifname": "wlan0",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "192.168.1.135",
+              "prefixlen": 23,
+              "broadcast": "192.168.1.255",
+              "scope": "global",
+              "dynamic": true,
+              "noprefixroute": true,
+              "label": "wlan0",
+              "valid_life_time": 81467,
+              "preferred_life_time": 81467
+            }
+          ]
+        }
+      ]
+    },
+    "arm-008": {
+      "addresses": [
+        {
+          "ifindex": 3,
+          "ifname": "usb0",
+          "flags": [
+            "NO-CARRIER",
+            "BROADCAST",
+            "MULTICAST",
+            "UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "DOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.12.194.1",
+              "prefixlen": 28,
+              "broadcast": "10.12.194.15",
+              "scope": "global",
+              "noprefixroute": true,
+              "label": "usb0",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 4,
+          "ifname": "wlan0",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "192.168.1.108",
+              "prefixlen": 23,
+              "broadcast": "192.168.1.255",
+              "scope": "global",
+              "dynamic": true,
+              "noprefixroute": true,
+              "label": "wlan0",
+              "valid_life_time": 86322,
+              "preferred_life_time": 86322
+            }
+          ]
+        }
+      ]
+    },
+    "arm-009": {
+      "addresses": [
+        {
+          "ifindex": 3,
+          "ifname": "usb0",
+          "flags": [
+            "NO-CARRIER",
+            "BROADCAST",
+            "MULTICAST",
+            "UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "DOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.12.194.1",
+              "prefixlen": 28,
+              "broadcast": "10.12.194.15",
+              "scope": "global",
+              "noprefixroute": true,
+              "label": "usb0",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 4,
+          "ifname": "wlan0",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "192.168.1.75",
+              "prefixlen": 23,
+              "broadcast": "192.168.1.255",
+              "scope": "global",
+              "dynamic": true,
+              "noprefixroute": true,
+              "label": "wlan0",
+              "valid_life_time": 78833,
+              "preferred_life_time": 78833
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

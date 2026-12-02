@@ -1,0 +1,4 @@
+{'episode': '20261120T135355-c0ac1bf9'}
+{'requested': {'shoulder_pan': -63.2916751139158, 'shoulder_lift': 14.24644404935653, 'elbow_flex': -21.178329516093815, 'wrist_flex': 96.93254262414872, 'wrist_roll': 15.0}, 'final': {'shoulder_pan': -63.252747252747255, 'shoulder_lift': 14.461538461538462, 'elbow_flex': -21.406593406593405, 'wrist_flex': 96.92307692307692, 'wrist_roll': 14.989010989010989}}
+tip [0.14266609375124312, 0.19052236678273146, 0.07482306922932337]
+{'episode': '20261120T135355-c0ac1bf9', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T135355-c0ac1bf9', 'frames': 197, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': '45mm test lift, verify retention'}

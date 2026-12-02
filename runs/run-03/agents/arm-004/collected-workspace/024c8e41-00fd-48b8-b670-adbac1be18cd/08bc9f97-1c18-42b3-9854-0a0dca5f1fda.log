@@ -1,0 +1,3 @@
+{'requested': {'shoulder_pan': 60.85562931460894, 'shoulder_lift': 13.309590574050466, 'elbow_flex': 7.130170841542623, 'wrist_flex': 29.5964119792026, 'wrist_roll': 39.43}, 'final': {'shoulder_pan': 60.527472527472526, 'shoulder_lift': 13.406593406593407, 'elbow_flex': 7.164835164835165, 'wrist_flex': 29.406593406593405, 'wrist_roll': 39.42857142857143}}
+[0.18940067326432244, -0.28112763869970553, 0.05109922349198647]
+{'episode': '20261119T160319-404ec137', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T160319-404ec137', 'frames': 180, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Lowered open jaws for contact alignment; not yet grasped'}

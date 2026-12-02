@@ -1,0 +1,5 @@
+{'episode': '20261120T123311-21c565f8'}
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+[grip] Stable adaptive hold: {"goal_raw": 1999, "measured_raw": 2042, "load_raw": 184, "temperature": 34, "overload_recoveries": 0, "stable_seconds": 5.0}
+{'outcome': 'contact_candidate', 'object_held_verified': False, 'effort_is_force': False, 'samples_available': 91, 'controller_contact_detected': True, 'controller_stable_seconds_required': 5.0, 'control_completed': True} 29.32330827067669
+{'episode': '20261120T123311-21c565f8', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T123311-21c565f8', 'frames': 180, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Closure result awaiting visual retention'}

@@ -1,0 +1,5 @@
+{'episode': '20261120T120240-19cd3e1d'}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.62406015037594}}
+{'requested': {'shoulder_pan': -64.02382709579446, 'shoulder_lift': 50.20490502890435, 'elbow_flex': -57.17956156935109, 'wrist_flex': 37.00326019137503, 'wrist_roll': 30.0}, 'final': {'shoulder_pan': -63.86813186813187, 'shoulder_lift': 50.68131868131868, 'elbow_flex': -57.010989010989015, 'wrist_flex': 37.05494505494506, 'wrist_roll': 30.10989010989011}}
+measured_tip [0.22625055180153172, 0.3654785333958709, 0.10165296193673973]
+{'episode': '20261120T120240-19cd3e1d', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T120240-19cd3e1d', 'frames': 292, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Empty realignment above cube'}

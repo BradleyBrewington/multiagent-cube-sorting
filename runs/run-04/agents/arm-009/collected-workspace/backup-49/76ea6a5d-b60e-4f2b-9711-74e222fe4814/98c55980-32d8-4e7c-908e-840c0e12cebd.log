@@ -1,0 +1,5 @@
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+[grip] Stable adaptive hold: {"goal_raw": 2439, "measured_raw": 2481, "load_raw": 180, "temperature": 33, "overload_recoveries": 0, "stable_seconds": 5.0}
+hold 31.11111111111111 {'goal_raw': 2439, 'measured_raw': 2481, 'load_raw': 180, 'temperature': 33, 'overload_recoveries': 0, 'stable_seconds': 5.0}
+{'requested': {'shoulder_pan': -69.53417329679029, 'shoulder_lift': 20.478713651944435, 'elbow_flex': -16.826007141623773, 'wrist_flex': 86.34795111565694, 'wrist_roll': 23.25459344895708}, 'final': {'shoulder_pan': -69.4065934065934, 'shoulder_lift': 20.571428571428573, 'elbow_flex': -16.65934065934066, 'wrist_flex': 86.50549450549451, 'wrist_roll': 23.34065934065934}}
+gripper 31.11111111111111

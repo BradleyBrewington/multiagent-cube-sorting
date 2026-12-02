@@ -1,0 +1,205 @@
+{
+  "calibration": {
+    "files": [
+      "calibration/ready.json"
+    ],
+    "manifest": "calibration/ready.json",
+    "command": [
+      "/usr/bin/python3",
+      "/opt/armfarm/runner/calibrate.py"
+    ]
+  },
+  "ready": {
+    "status": "calibration_complete",
+    "coordinate_frame": "checkerboard_table",
+    "robot_alignment": "not_calibrated",
+    "height": "not_measured",
+    "hostname": "arm-004",
+    "calibration_accepted": true,
+    "home_reached": true,
+    "home_error_degrees": {
+      "shoulder_pan": 1.2307692307692317,
+      "shoulder_lift": 1.098901098901095,
+      "elbow_flex": 3.384615384615387,
+      "wrist_flex": 0.219780219780219
+    },
+    "warnings": [],
+    "files": {
+      "calibration/20261012T172857_097639064/intrinsics.json": "284d374e09b34e25fd4798acda02442258d514fe9ac45a08340e8e0877d4f4f7",
+      "calibration/20261012T172857_097639064/workspace_map.json": "da34d8a2200163b6cb5208bb9fe213fcfc23b658c893a8546cd7f9d88bf4a0f5",
+      "calibration/20261012T172857_097639064/workspace_map.npz": "28b04428b9efee7f04e8b43ecc28ab47b168425ccd3eeabad1730dcd2c7af714",
+      "calibration/20261012T172857_097639064/workspace_undistorted.png": "ebeef6c6691420992e3aab60d0f5318ef8ddb6ab6e3fb384be7fd90e9e6fa081",
+      "calibration/20261012T172857_097639064/report.json": "74cc3a36729a00ba51d9563fdfdefae3d64c95a4ed52ebb3849b6514aa796f6c"
+    },
+    "schema_version": 2,
+    "provenance": {
+      "pi": {
+        "serial": "d245cf75c91a2729",
+        "hostname": "arm-004"
+      },
+      "motor_sha256": "0f429a8621f67eba43caf1cd62c9ce003777df41bda2b3e4741fb20990ca1edd",
+      "home_sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+      "procedure_sha256": "fde19f07d4c65ab2046f8e5da2fa907c1485ab6e3efc6f96a373732966a3c390",
+      "cameras": {
+        "top": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+        "wrist": "/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0"
+      },
+      "recording": {
+        "device": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B61034759-if00",
+        "image_size": [
+          640,
+          360
+        ],
+        "fps": 30
+      },
+      "robot_id": "arm-004",
+      "fingerprint": "439bc73c89ab5364395a75c3fa27e466aed4c8d6d1d23b4abc86a76428f017a3"
+    },
+    "observed_hardware": {
+      "cameras": {
+        "top": {
+          "status": "estimated",
+          "model": "opencv_pinhole",
+          "camera_matrix": [
+            [
+              987.4585356406302,
+              0.0,
+              781.2857394004319
+            ],
+            [
+              0.0,
+              983.345421440176,
+              375.1755832268699
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "dist_coeffs": [
+            -0.24078604576920523,
+            -0.04182516150686579,
+            -0.0016861930069415948,
+            -0.013842278062081468,
+            -0.16091855300628533
+          ],
+          "dist_coeff_order": [
+            "k1",
+            "k2",
+            "p1",
+            "p2",
+            "k3"
+          ],
+          "fitted_distortion_terms": [
+            "k1",
+            "k2",
+            "p1",
+            "p2",
+            "k3"
+          ],
+          "fixed_zero_terms": [],
+          "image_size": [
+            1280,
+            720
+          ],
+          "rms_px": 0.5568236062299499,
+          "per_view_rms_px": [
+            0.7857415676116943,
+            0.26854991912841797,
+            0.6670945286750793,
+            0.47337156534194946,
+            0.7231903076171875,
+            0.6678087711334229,
+            0.5048665404319763,
+            0.3918312191963196,
+            0.31290555000305176,
+            0.48676252365112305,
+            0.452675998210907,
+            0.3995210528373718,
+            0.4399885833263397,
+            0.5555039644241333,
+            0.652831494808197,
+            0.6393107175827026,
+            0.5085234045982361,
+            0.6966093182563782,
+            0.6121112108230591
+          ],
+          "board_normal_span_deg": 43.08273116604363,
+          "views": 19,
+          "board": {
+            "inner_corners": [
+              9,
+              7
+            ],
+            "square_m": 0.02
+          },
+          "validation": "Estimated from this run's photos; reprojection error is not independent accuracy validation.",
+          "camera": "top",
+          "device": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+          "calibrated_at_utc": "2026-10-12T23:41:47.408487+00:00",
+          "optical_controls": {
+            "before": {},
+            "during_capture": {}
+          }
+        }
+      }
+    }
+  },
+  "baseline_geometry": [
+    "robot_geometry.json",
+    "tools/robot_geometry.json",
+    "so101_collision_geometry.json",
+    "tools/so101_collision_geometry.json",
+    "capabilities.json"
+  ],
+  "reset_policy": {
+    "hardware_dependencies_reviewed": true,
+    "baseline_sha256": "ff911d05f1392ca96ddaa8606e2657b2fb484e36e802646abbbe8cc995768f1e",
+    "calibration_manifest_sha256": "c5567153999fb89c2452c67b6392d680e8a17e2265acf12475bbff111f2ba0dd",
+    "required_files": {
+      "TOOLS.md": "cc1bfbc144b6a6c99a08f5237ad3fff7fe55b111904705a836cf4777ea12126c",
+      "hardware/RESET_REVIEW.md": "76d7c7cb0eafb7030106f57dfc511281b0243c4f4a721ac0b4b64f3093a2dc67",
+      "tools/calibrate_workspace.py": "08aa23f507a3a3b891c036f45f841864f025c6e3f2c894c10c32c494e46f0fb0",
+      "tools/recording.py": "7b6f41d3738779a36cf579248490b4da3827e7bbcc1deeffe38ae56089fa26b6"
+    },
+    "review_date": "2026-09-24",
+    "review_method": "Static source and saved observations; no hardware movement",
+    "source_archive_sha256": "0430a90b2ca78b57806b1f6c83f5d15e2516db02d88ff43c2e7d976ba8158f34",
+    "evidence_sha256": {
+      "profile/.claude/projects/-var-lib-armfarm-stations-armfarm-workspace/memory/grasp-geometry-arm004.md": "35bb850b4b7d4cc9e972d4ec7819fd3418aba5aa333272bf437f339dc7ff7014",
+      "workspace/tools/arm.py": "b3caf0b0891b7797b73ff193eb2c012475c613d87f6eb946ef7dd4132bb7e017",
+      "workspace/tools/kin.py": "fbf47e14b8ff799f13ebd7ce39093ab63f240db83211ce3daa1d9622f59d08b6",
+      "workspace/tools/table_plane.json": "1f0b6e881248b00aa5b12fc5a71de787fbd0e0799f00c78d7a1eed20eb5575ae",
+      "workspace/tools/calibrate_workspace.py": "8e7f7acb7af7b5cde6ee65aa261ba43e947edf0c2d9f900afd3e95a10eebea0e",
+      "workspace/tools/ik.py": "177c8d56045540020d8a8d91d714a083a3a2be4c6513f54d2087d7537eaed6e0",
+      "workspace/tools/fk.py": "0293db07dc38b6d2525cc13ada4458a49bbe36dd28b96402487aebaff84da11d",
+      "workspace/calibration/ready.json": "94d3b6d8bcbd49b69bd47bfbad557270d8e04abacd8fce1fad29b4d9e7032ef2"
+    },
+    "settings_sha256_at_review": "c8ff565162309690cc2b8831494dbb2315e60a5be1a2a5520d12fa9a4f87528f",
+    "resource_review": {
+      "arm": "arm-004",
+      "controller_sha256": "9af0697c0a158086de0a47433c52e23f61157f0884501d6a85dd2e118755e6c0",
+      "task_agnostic_assets": [
+        "README.md",
+        "ROBOT_RESOURCES.md",
+        "TOOLS.md",
+        "calibration-evidence.json",
+        "camera-coordinate-reference.png",
+        "connection.json",
+        "gripper/0-wrist.jpg",
+        "gripper/15-wrist.jpg",
+        "gripper/30-wrist.jpg",
+        "gripper/60-wrist.jpg",
+        "gripper/README.md",
+        "jaw-axis-evidence.json",
+        "robot.py",
+        "robot_geometry.json",
+        "robot_resources.py",
+        "tools/robot_geometry.json",
+        "tools/robot_resources.py"
+      ],
+      "task_settings_changed": false
+    }
+  }
+}

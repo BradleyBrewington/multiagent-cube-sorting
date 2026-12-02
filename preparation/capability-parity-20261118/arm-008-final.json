@@ -1,0 +1,139 @@
+{
+  "pen_preflight": {
+    "error": "No module named 'pens'"
+  },
+  "old_motor_path": "fresh-starts/715a127f-3a10-41c7-896b-9ad6a5c14131/workspace/config/motors/arm-008.json",
+  "camera_samples": {
+    "top": [
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/top.frame'"
+      }
+    ],
+    "wrist": [
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      },
+      {
+        "error": "[Errno 2] No such file or directory: '/dev/shm/so101_camd/wrist.frame'"
+      }
+    ]
+  },
+  "named_devices": {
+    "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79015489-if00": "/dev/ttyACM0",
+    "/dev/v4l/by-id/usb-USB_Camera_USB_Camera_20250807114148-video-index1": "/dev/video3",
+    "/dev/v4l/by-id/usb-USB_Camera_USB_Camera_20250807114148-video-index0": "/dev/video2",
+    "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index0": "/dev/video0",
+    "/dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._USB2.0_CAM1_USB2.0_CAM1-video-index1": "/dev/video1"
+  }
+}

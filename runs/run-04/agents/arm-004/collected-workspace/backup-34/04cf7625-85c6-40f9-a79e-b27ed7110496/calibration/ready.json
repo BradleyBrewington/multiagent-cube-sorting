@@ -1,0 +1,137 @@
+{
+  "status": "calibration_complete",
+  "coordinate_frame": "checkerboard_table",
+  "robot_alignment": "not_calibrated",
+  "height": "not_measured",
+  "hostname": "arm-004",
+  "calibration_accepted": true,
+  "home_reached": true,
+  "home_error_degrees": {
+    "shoulder_pan": 1.2307692307692317,
+    "shoulder_lift": 1.098901098901095,
+    "elbow_flex": 3.384615384615387,
+    "wrist_flex": 0.219780219780219
+  },
+  "warnings": [],
+  "files": {
+    "calibration/20261012T172857_097639064/intrinsics.json": "284d374e09b34e25fd4798acda02442258d514fe9ac45a08340e8e0877d4f4f7",
+    "calibration/20261012T172857_097639064/workspace_map.json": "da34d8a2200163b6cb5208bb9fe213fcfc23b658c893a8546cd7f9d88bf4a0f5",
+    "calibration/20261012T172857_097639064/workspace_map.npz": "28b04428b9efee7f04e8b43ecc28ab47b168425ccd3eeabad1730dcd2c7af714",
+    "calibration/20261012T172857_097639064/workspace_undistorted.png": "ebeef6c6691420992e3aab60d0f5318ef8ddb6ab6e3fb384be7fd90e9e6fa081",
+    "calibration/20261012T172857_097639064/report.json": "74cc3a36729a00ba51d9563fdfdefae3d64c95a4ed52ebb3849b6514aa796f6c"
+  },
+  "schema_version": 2,
+  "provenance": {
+    "pi": {
+      "serial": "d245cf75c91a2729",
+      "hostname": "arm-004"
+    },
+    "motor_sha256": "0f429a8621f67eba43caf1cd62c9ce003777df41bda2b3e4741fb20990ca1edd",
+    "home_sha256": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+    "procedure_sha256": "fde19f07d4c65ab2046f8e5da2fa907c1485ab6e3efc6f96a373732966a3c390",
+    "cameras": {
+      "top": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+      "wrist": "/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0"
+    },
+    "recording": {
+      "device": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B61034759-if00",
+      "image_size": [
+        640,
+        360
+      ],
+      "fps": 30
+    },
+    "robot_id": "arm-004",
+    "fingerprint": "439bc73c89ab5364395a75c3fa27e466aed4c8d6d1d23b4abc86a76428f017a3"
+  },
+  "observed_hardware": {
+    "cameras": {
+      "top": {
+        "status": "estimated",
+        "model": "opencv_pinhole",
+        "camera_matrix": [
+          [
+            987.4585356406302,
+            0.0,
+            781.2857394004319
+          ],
+          [
+            0.0,
+            983.345421440176,
+            375.1755832268699
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "dist_coeffs": [
+          -0.24078604576920523,
+          -0.04182516150686579,
+          -0.0016861930069415948,
+          -0.013842278062081468,
+          -0.16091855300628533
+        ],
+        "dist_coeff_order": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3"
+        ],
+        "fitted_distortion_terms": [
+          "k1",
+          "k2",
+          "p1",
+          "p2",
+          "k3"
+        ],
+        "fixed_zero_terms": [],
+        "image_size": [
+          1280,
+          720
+        ],
+        "rms_px": 0.5568236062299499,
+        "per_view_rms_px": [
+          0.7857415676116943,
+          0.26854991912841797,
+          0.6670945286750793,
+          0.47337156534194946,
+          0.7231903076171875,
+          0.6678087711334229,
+          0.5048665404319763,
+          0.3918312191963196,
+          0.31290555000305176,
+          0.48676252365112305,
+          0.452675998210907,
+          0.3995210528373718,
+          0.4399885833263397,
+          0.5555039644241333,
+          0.652831494808197,
+          0.6393107175827026,
+          0.5085234045982361,
+          0.6966093182563782,
+          0.6121112108230591
+        ],
+        "board_normal_span_deg": 43.08273116604363,
+        "views": 19,
+        "board": {
+          "inner_corners": [
+            9,
+            7
+          ],
+          "square_m": 0.02
+        },
+        "validation": "Estimated from this run's photos; reprojection error is not independent accuracy validation.",
+        "camera": "top",
+        "device": "/dev/v4l/by-id/usb-HHWei_Technology_Co.__Ltd._USB_Camera_HHW001-video-index0",
+        "calibrated_at_utc": "2026-10-12T23:41:47.408487+00:00",
+        "optical_controls": {
+          "before": {},
+          "during_capture": {}
+        }
+      }
+    }
+  }
+}

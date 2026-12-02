@@ -1,0 +1,6 @@
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+[grip] Stable adaptive hold: {"goal_raw": 2050, "measured_raw": 2092, "load_raw": 180, "temperature": 33, "overload_recoveries": 0, "stable_seconds": 5.0}
+{'outcome': 'contact_candidate', 'object_held_verified': False, 'effort_is_force': False, 'samples_available': 86, 'controller_contact_detected': True, 'controller_stable_seconds_required': 5.0, 'control_completed': True}
+joints {'shoulder_pan': -70.28571428571429, 'shoulder_lift': 30.46153846153846, 'elbow_flex': -7.6923076923076925, 'wrist_flex': 17.53846153846154, 'wrist_roll': 39.42857142857143, 'gripper': 32.74094326725906}
+faults {'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}
+{'episode': '20261119T165404-affa0a87', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T165404-affa0a87', 'frames': 129, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Closure completed; retention pending short lift observation'}

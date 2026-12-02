@@ -1,0 +1,5 @@
+{
+  "hosts": [],
+  "arm-003": "192.168.1.30    STREAM arm-003.local\n192.168.1.30    DGRAM  \n192.168.1.30    RAW    \n",
+  "arm-004": "192.168.1.135   STREAM arm-004.local\n192.168.1.135   DGRAM  \n192.168.1.135   RAW    \n"
+}

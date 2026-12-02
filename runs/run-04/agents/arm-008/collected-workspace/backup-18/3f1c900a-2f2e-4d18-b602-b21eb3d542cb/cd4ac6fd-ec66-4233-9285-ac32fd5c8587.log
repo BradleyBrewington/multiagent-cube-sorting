@@ -1,0 +1,4 @@
+{'episode': '20261119T195841-d687ebac'}
+{'requested': {'shoulder_pan': 2.664551785332198, 'shoulder_lift': 4.554438525771723, 'elbow_flex': 3.4755490404256077, 'wrist_flex': 71.98737154194714, 'wrist_roll': 28.0}, 'final': {'shoulder_pan': 2.5934065934065935, 'shoulder_lift': 4.483516483516484, 'elbow_flex': 3.5604395604395602, 'wrist_flex': 72.17582417582418, 'wrist_roll': 28.175824175824175}}
+[0.26024338403001185, -0.001957194576170586, 0.05816522928895465]
+{'episode': '20261119T195841-d687ebac', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261119T195841-d687ebac', 'frames': 150, 'quality_flags': [], 'training_ready': True, 'success': True, 'notes': 'Pregrasp descent segment complete; no closure yet'}

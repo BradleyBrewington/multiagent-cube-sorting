@@ -1,0 +1,8 @@
+0.185 {'requested': {'shoulder_pan': -66.57432309257841, 'shoulder_lift': 5.586977644580971, 'elbow_flex': 3.877904973990516, 'wrist_flex': 80.53576930213494, 'wrist_roll': 26.214441424812605}, 'final': {'shoulder_pan': -66.41758241758242, 'shoulder_lift': 5.626373626373627, 'elbow_flex': 4.175824175824176, 'wrist_flex': 80.52747252747253, 'wrist_roll': 26.417582417582416}}
+gripper 31.11111111111111
+0.155 {'requested': {'shoulder_pan': -62.6892862405336, 'shoulder_lift': -7.723434225369908, 'elbow_flex': 19.764596992621094, 'wrist_flex': 77.95948015703028, 'wrist_roll': 30.09946896053205}, 'final': {'shoulder_pan': -62.54945054945055, 'shoulder_lift': -7.384615384615385, 'elbow_flex': 19.912087912087912, 'wrist_flex': 77.89010989010988, 'wrist_roll': 30.197802197802197}}
+gripper 31.11111111111111
+0.125 {'requested': {'shoulder_pan': -57.42490471097796, 'shoulder_lift': -20.603807197595856, 'elbow_flex': 32.6066179943467, 'wrist_flex': 77.99781818707318, 'wrist_roll': 35.36380065007495}, 'final': {'shoulder_pan': -57.27472527472528, 'shoulder_lift': -20.307692307692307, 'elbow_flex': 32.83516483516483, 'wrist_flex': 77.97802197802197, 'wrist_roll': 35.472527472527474}}
+gripper 31.11111111111111
+0.095 {'requested': {'shoulder_pan': -50.047961382061715, 'shoulder_lift': -33.348166017132925, 'elbow_flex': 42.86326707400011, 'wrist_flex': 80.48550478589978, 'wrist_roll': 42.74046308389558}, 'final': {'shoulder_pan': -50.15384615384615, 'shoulder_lift': -33.40659340659341, 'elbow_flex': 42.76923076923077, 'wrist_flex': 80.52747252747253, 'wrist_roll': 42.68131868131868}}
+gripper 31.11111111111111

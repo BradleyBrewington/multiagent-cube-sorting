@@ -1,0 +1,6 @@
+down {'requested': {'shoulder_pan': 71.93541261723536, 'shoulder_lift': 41.987159627638064, 'elbow_flex': -39.0641450598142, 'wrist_flex': 87.07706908228907, 'wrist_roll': 164.724}, 'final': {'shoulder_pan': 71.6923076923077, 'shoulder_lift': 41.75824175824176, 'elbow_flex': -38.989010989010985, 'wrist_flex': 87.38461538461539, 'wrist_roll': 164.6153846153846}}
+release {'requested': {'gripper': 50}, 'final': {'gripper': 49.764309764309765}}
+raise {'requested': {'shoulder_pan': 71.93149877089508, 'shoulder_lift': 2.663617268543582, 'elbow_flex': -8.363653905475696, 'wrist_flex': 70.7525987833351, 'wrist_roll': 164.724}, 'final': {'shoulder_pan': 71.86813186813187, 'shoulder_lift': 2.5494505494505493, 'elbow_flex': -8.219780219780219, 'wrist_flex': 70.68131868131869, 'wrist_roll': 164.7032967032967}}
+park path minz 0.10585478296416043
+park {'requested': {'shoulder_pan': 13.05, 'shoulder_lift': -92.66, 'elbow_flex': 80, 'wrist_flex': 25.23, 'wrist_roll': 0.22}, 'final': {'shoulder_pan': 12.967032967032967, 'shoulder_lift': -92.74725274725274, 'elbow_flex': 80.13186813186813, 'wrist_flex': 25.23076923076923, 'wrist_roll': 0.21978021978021978}}
+final {'shoulder_pan': 12.967032967032967, 'shoulder_lift': -92.74725274725274, 'elbow_flex': 80.13186813186813, 'wrist_flex': 25.23076923076923, 'wrist_roll': 0.21978021978021978, 'gripper': 49.696969696969695}

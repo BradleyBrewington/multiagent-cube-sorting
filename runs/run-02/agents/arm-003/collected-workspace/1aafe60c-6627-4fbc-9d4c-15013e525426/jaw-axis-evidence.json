@@ -1,0 +1,70 @@
+{
+  "vector_tool_m": [
+    0.07579171045870595,
+    0.04033784457618959,
+    -0.014036003056930962
+  ],
+  "samples": [
+    {
+      "name": "jaw-open0",
+      "joints": {
+        "shoulder_pan": 29.01098901098901,
+        "shoulder_lift": -40.7032967032967,
+        "elbow_flex": 17.714285714285715,
+        "wrist_flex": 68.61538461538461,
+        "wrist_roll": 0.13186813186813187,
+        "gripper": 49.61725817675713
+      },
+      "uv": [
+        525,
+        160
+      ],
+      "prediction": [
+        525.64484400361,
+        156.2194022389357
+      ],
+      "pixel_error": 3.8351979375198275
+    },
+    {
+      "name": "jaw-open-minus45",
+      "joints": {
+        "shoulder_pan": 29.01098901098901,
+        "shoulder_lift": -40.7032967032967,
+        "elbow_flex": 17.714285714285715,
+        "wrist_flex": 68.61538461538461,
+        "wrist_roll": -44.7032967032967,
+        "gripper": 49.75643702157272
+      },
+      "uv": [
+        545,
+        200
+      ],
+      "prediction": [
+        543.4717658924274,
+        203.10806064803694
+      ],
+      "pixel_error": 3.463457878973578
+    },
+    {
+      "name": "jaw-heldout",
+      "joints": {
+        "shoulder_pan": 29.01098901098901,
+        "shoulder_lift": -40.7032967032967,
+        "elbow_flex": 17.714285714285715,
+        "wrist_flex": 68.61538461538461,
+        "wrist_roll": -20.35164835164835,
+        "gripper": 49.75643702157272
+      },
+      "uv": [
+        545,
+        182
+      ],
+      "prediction": [
+        543.1751944190463,
+        178.97238516111273
+      ],
+      "pixel_error": 3.5350200877689737
+    }
+  ],
+  "limitations": "Manual moving-tip labels and nominal FK. Two fitted views and one held-out rotation; not a calibrated width or force model."
+}

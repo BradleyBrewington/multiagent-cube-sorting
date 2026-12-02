@@ -1,0 +1,4 @@
+{'episode': '20261120T115948-0abfb328'}
+{'requested': {'shoulder_pan': -65.77692284757215, 'shoulder_lift': 42.31525032782453, 'elbow_flex': -30.473273099447304, 'wrist_flex': 28.196676626743525, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -64.74725274725274, 'shoulder_lift': 42.76923076923077, 'elbow_flex': -30.373626373626372, 'wrist_flex': 28.87912087912088, 'wrist_roll': 0.3956043956043956}}
+measured_tip [0.20742962061203052, 0.3428351218826118, 0.04451163200362809]
+{'episode': '20261120T115948-0abfb328', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T115948-0abfb328', 'frames': 99, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Low pregrasp checked; no closure yet'}

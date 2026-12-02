@@ -1,0 +1,105 @@
+{
+  "camera_matrix": [
+    [
+      987.4585356406302,
+      0.0,
+      781.2857394004319
+    ],
+    [
+      0.0,
+      983.345421440176,
+      375.1755832268699
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    -0.24078604576920523,
+    -0.04182516150686579,
+    -0.0016861930069415948,
+    -0.013842278062081468,
+    -0.16091855300628533
+  ],
+  "image_size": [
+    1280,
+    720
+  ],
+  "robot_id": "arm-004",
+  "projection": {
+    "R_base_to_camera": [
+      [
+        -0.05271546690358808,
+        0.9968742498613797,
+        0.05884564140570284
+      ],
+      [
+        0.8885815472510045,
+        0.07371518275718802,
+        -0.45275700515407336
+      ],
+      [
+        -0.455679617093137,
+        0.028421854168689926,
+        -0.8896899936334374
+      ]
+    ],
+    "t_base_to_camera_m": [
+      -0.0773101929062772,
+      -0.14048368816676293,
+      0.7401308068855482
+    ],
+    "camera_origin_base_m": [
+      0.4580182927597301,
+      0.06638843144864454,
+      0.5994313668273005
+    ]
+  },
+  "provenance": "Empty fixed-fingertip observations only; no target locations or dimensions.",
+  "validation": {
+    "date": "2026-11-18",
+    "method": "Manual empty fixed-tip observations; six-parameter camera fit with existing rigid tool offset held fixed. No cube measurements used.",
+    "fit_points": 6,
+    "held_out_points": 1,
+    "held_out_pixel_errors": [
+      9.307444090163386
+    ],
+    "maximum_fit_error_pixels": 18.392738271648852,
+    "limitations": "Nominal FK and visually labeled points are not external metrology. Use coarse projection followed by current visual alignment. Table heights remain nominal priors; no arbitrary-path collision acceptance."
+  },
+  "surface_reference": {
+    "name": "white tabletop",
+    "approximate_base_z_m": 0,
+    "status": "Provisional robot-base/table prior, not contact-calibrated. No guaranteed clearance.",
+    "method": "Nominal base/table relation; low empty-tool observations only.",
+    "observation_date": "2026-10-21"
+  },
+  "operating_limits_deg": {
+    "wrist_roll": [
+      0,
+      80
+    ]
+  },
+  "operating_limits_provenance": "Conservative observed traversal envelope. Not a complete mechanical-range calibration. Arm003 positive travel stopped by tracking guard near 23 degrees; no fault or forced motion.",
+  "tool_reference": {
+    "translation_from_urdf_m": [
+      -0.0044074663226587,
+      -0.005982988643334316,
+      0.00603386332393895
+    ],
+    "aperture_axis_tool": [
+      -0.229174399001347,
+      0.9733853783791758,
+      0.0
+    ],
+    "definition": "Empty fixed-fingertip visual reference",
+    "orientation": "Nominal live tool axes; aperture direction is the measured lateral vector.",
+    "date": "2026-10-21"
+  },
+  "sorting_review_20261118": {
+    "scope": "Current cameras, empty movement, parking; coarse geometry with visual alignment",
+    "limitations": "Nominal FK and visually labeled points are not external metrology. Use coarse projection followed by current visual alignment. Table heights remain nominal priors; no arbitrary-path collision acceptance."
+  }
+}

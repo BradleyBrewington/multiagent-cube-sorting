@@ -1,0 +1,2 @@
+descent {'reached': True, 'error_deg': {'shoulder_pan': -0.0512035072030983, 'shoulder_lift': 0.16251182002878695, 'elbow_flex': 0.1407618807942157, 'wrist_flex': -0.3017321938040216, 'wrist_roll': 0.1318681318681314}} {'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}
+open {'shoulder_pan': 41.27472527472528, 'shoulder_lift': 3.120879120879121, 'elbow_flex': 34.76923076923077, 'wrist_flex': 3.120879120879121, 'wrist_roll': 16.21978021978022, 'gripper': 49.62406015037594}

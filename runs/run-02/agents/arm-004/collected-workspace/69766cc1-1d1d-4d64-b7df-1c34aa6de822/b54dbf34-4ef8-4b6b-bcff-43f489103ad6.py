@@ -1,0 +1,6 @@
+import robot_resources as r,numpy as np,recording
+recording.start_recording('Withdraw from observed cube3 top contact and realign')
+with r.hardware() as bus:
+ s=r.state(bus);p=r.cartesian_plan([.212,-.274,.078],s['joints'],s['limits'],tilt=30,roll=16,offset=np.array([-.229174399,.973385378,0])*.024)
+ m=r.move(bus,p['joints'],4,precision=True);print('precision',m['precision']);print('tip',m['state']['tip_xyz_m']);print('faults',m['state']['faults'])
+recording.stop_recording(True,'Recovery to visually inspect lateral clearance')

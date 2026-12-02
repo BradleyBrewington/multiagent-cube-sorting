@@ -1,0 +1,4 @@
+{'episode': '20261118T180049-1845db50'}
+{'reached': None, 'skipped': True, 'reason': 'Precision settling applies only to arm joints; no arm target supplied'}
+{'shoulder_pan': -28.615384615384617, 'shoulder_lift': -26.373626373626372, 'elbow_flex': 71.25274725274726, 'wrist_flex': -7.824175824175824, 'wrist_roll': -0.04395604395604396, 'gripper': 49.696969696969695}
+{'episode': '20261118T180049-1845db50', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261118T180049-1845db50', 'frames': 72, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Opened at near-table placement; visual settled verdict pending'}

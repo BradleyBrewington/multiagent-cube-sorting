@@ -1,0 +1,3 @@
+opening 49.696969696969695
+{'requested': {'shoulder_pan': -2.3462830894387845, 'shoulder_lift': 14.966211071535596, 'elbow_flex': -19.452070630531452, 'wrist_flex': 94.48632086032399, 'wrist_roll': 60.0}, 'final': {'shoulder_pan': -2.32967032967033, 'shoulder_lift': 15.208791208791208, 'elbow_flex': -19.384615384615383, 'wrist_flex': 94.15384615384616, 'wrist_roll': 60.0}}
+{'requested': {'shoulder_pan': -2.3423915702365865, 'shoulder_lift': -22.69780846090902, 'elbow_flex': 13.452436157475228, 'wrist_flex': 69.26241654818662, 'wrist_roll': 60.0}, 'final': {'shoulder_pan': -2.32967032967033, 'shoulder_lift': -22.945054945054945, 'elbow_flex': 13.582417582417582, 'wrist_flex': 69.27472527472527, 'wrist_roll': 60.0}}

@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-18",
+  "parking_joints_observed": {
+    "shoulder_pan": 12.923076923076923,
+    "shoulder_lift": -92.65934065934066,
+    "elbow_flex": 80.3076923076923,
+    "wrist_flex": 25.36263736263736,
+    "wrist_roll": -20.0,
+    "gripper": 49.75643702157272
+  },
+  "empty_gripper_visually_verified": true,
+  "camera_sha256": {
+    "top": "62cc1f43691bf59a3f17af3178a42ae504351cc2f5ba9daa4a9ec43331ba42ea",
+    "wrist": "81215bd60e941c9d8ef4181257eff524b1a5078eae9a89cc84732e75ff0ccd9c"
+  },
+  "limitations": "Nominal FK and visually labeled points are not external metrology. Projection is coarse. Table heights remain nominal priors; no arbitrary-path collision acceptance.",
+  "aperture_review": {
+    "source": {
+      "vector_tool_m": [
+        0.07579171045870595,
+        0.04033784457618959,
+        -0.014036003056930962
+      ],
+      "samples": [
+        {
+          "name": "jaw-open0",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": 0.13186813186813187,
+            "gripper": 49.61725817675713
+          },
+          "uv": [
+            525,
+            160
+          ],
+          "prediction": [
+            525.64484400361,
+            156.2194022389357
+          ],
+          "pixel_error": 3.8351979375198275
+        },
+        {
+          "name": "jaw-open-minus45",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": -44.7032967032967,
+            "gripper": 49.75643702157272
+          },
+          "uv": [
+            545,
+            200
+          ],
+          "prediction": [
+            543.4717658924274,
+            203.10806064803694
+          ],
+          "pixel_error": 3.463457878973578
+        },
+        {
+          "name": "jaw-heldout",
+          "joints": {
+            "shoulder_pan": 29.01098901098901,
+            "shoulder_lift": -40.7032967032967,
+            "elbow_flex": 17.714285714285715,
+            "wrist_flex": 68.61538461538461,
+            "wrist_roll": -20.35164835164835,
+            "gripper": 49.75643702157272
+          },
+          "uv": [
+            545,
+            182
+          ],
+          "prediction": [
+            543.1751944190463,
+            178.97238516111273
+          ],
+          "pixel_error": 3.5350200877689737
+        }
+      ],
+      "limitations": "Manual moving-tip labels and nominal FK. Two fitted views and one held-out rotation; not a calibrated width or force model."
+    },
+    "current_fixed_tip_uv": [
+      485,
+      205
+    ],
+    "current_moving_tip_uv": [
+      625,
+      235
+    ],
+    "prediction_uv": [
+      [
+        495.67,
+        217.67
+      ],
+      [
+        631.23,
+        241.46
+      ]
+    ],
+    "note": "Direction verified in current open-jaw view; not a jaw-width model."
+  }
+}

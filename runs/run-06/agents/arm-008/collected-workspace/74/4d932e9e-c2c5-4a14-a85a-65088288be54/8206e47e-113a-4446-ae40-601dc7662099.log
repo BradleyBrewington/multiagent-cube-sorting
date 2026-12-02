@@ -1,0 +1,4 @@
+{'episode': '20261120T124545-4010bcf8'}
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.76494291470786}}
+{'requested': {'shoulder_pan': 25.815226940118293, 'shoulder_lift': 27.897860593096304, 'elbow_flex': 4.841989326302966, 'wrist_flex': 12.354845102477036, 'wrist_roll': 25.0}, 'final': {'shoulder_pan': 25.89010989010989, 'shoulder_lift': 27.692307692307693, 'elbow_flex': 4.791208791208791, 'wrist_flex': 12.307692307692308, 'wrist_roll': 25.01098901098901}}
+{'episode': '20261120T124545-4010bcf8', 'folder': '/var/lib/armfarm/stations/armfarm/benchmark-starts/grasp-crossover-20261104/episodes/completed/20261120T124545-4010bcf8', 'frames': 248, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Advanced empty jaw along approach for deeper contact; inspection before closure.'}

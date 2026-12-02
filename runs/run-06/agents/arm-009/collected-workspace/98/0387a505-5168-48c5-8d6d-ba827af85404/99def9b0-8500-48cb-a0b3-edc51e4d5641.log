@@ -1,0 +1,4 @@
+{'requested': {'gripper': 50}, 'final': {'gripper': 49.696969696969695}}
+{'requested': {'shoulder_pan': -11.616335406225252, 'shoulder_lift': -7.601349088720578, 'elbow_flex': 8.767968834759607, 'wrist_flex': 58.87917571538982, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -11.648351648351648, 'shoulder_lift': -7.208791208791209, 'elbow_flex': 8.923076923076923, 'wrist_flex': 58.9010989010989, 'wrist_roll': 0.21978021978021978}}
+{'requested': {'shoulder_pan': -11.61629137450285, 'shoulder_lift': 1.8983319311230686, 'elbow_flex': 30.969873704699168, 'wrist_flex': 27.17758874208844, 'wrist_roll': 0.0}, 'final': {'shoulder_pan': -11.56043956043956, 'shoulder_lift': 2.2857142857142856, 'elbow_flex': 31.34065934065934, 'wrist_flex': 27.164835164835164, 'wrist_roll': -0.3076923076923077}}
+{'requested': {'gripper': 35}, 'final': {'gripper': 36.83501683501684}}

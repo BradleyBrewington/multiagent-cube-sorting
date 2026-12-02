@@ -1,0 +1,178 @@
+{
+  "state": "complete",
+  "started_at_utc": "2026-10-13T00:14:12.920396+00:00",
+  "mode": "top_camera_intrinsics_and_2d_table_map",
+  "trajectory": {
+    "samples": 3465,
+    "duration_seconds": 70.2158626700002,
+    "largest_recording_gap_seconds": 0.8411603739998554,
+    "sha256": "1579755c677cfe5127282db77545b60802f5ba2ef605dcb5a62d49b97334cc09",
+    "gripper_override": {
+      "recorded_hold_percent": 7.058001397624039,
+      "closed_target_percent": 0.0,
+      "release_open_percent": 44.72396925227114,
+      "method": "Rebase opening progression; retain release timing"
+    },
+    "replay_duration_seconds": 47.07615787250006,
+    "timing": "Recorded relative timestamps and initial still time retained; final stationary tail skipped; exact endpoint retained"
+  },
+  "calibration_poses": [
+    {
+      "shoulder_pan": 68.96703296703296,
+      "shoulder_lift": 13.89010989010989,
+      "elbow_flex": 92.87912087912088,
+      "wrist_flex": -85.71428571428571,
+      "wrist_roll": 113.18681318681318,
+      "gripper": 0.0
+    },
+    {
+      "shoulder_pan": 13.054945054945055,
+      "shoulder_lift": -92.65934065934066,
+      "elbow_flex": 97.0989010989011,
+      "wrist_flex": 25.23076923076923,
+      "wrist_roll": 105.62637362637362,
+      "gripper": 0.0
+    },
+    {
+      "shoulder_pan": -38.72527472527472,
+      "shoulder_lift": -95.12087912087912,
+      "elbow_flex": 97.18681318681318,
+      "wrist_flex": 32.527472527472526,
+      "wrist_roll": 105.62637362637362,
+      "gripper": 0.0
+    }
+  ],
+  "wrist_roll_offset_degrees": 0.0,
+  "target_clamping": {},
+  "initial_joints": {
+    "shoulder_pan": 1.978021978021978,
+    "shoulder_lift": -93.97802197802197,
+    "elbow_flex": 96.48351648351648,
+    "wrist_flex": 32.43956043956044
+  },
+  "reused_from": "/var/lib/armfarm/stations/armfarm/fresh-starts/715a127f-3a10-41c7-896b-9ad6a5c14131/workspace/calibration/20261012T190844_687968748/attempts/0001",
+  "photos": {
+    "pose_1": {
+      "detected_corners": 63,
+      "image": "captures/pose_1_top.png"
+    },
+    "pose_3": {
+      "detected_corners": 63,
+      "image": "captures/pose_3_top.png"
+    },
+    "workspace": {
+      "detected_corners": 63,
+      "image": "captures/workspace_top.png"
+    }
+  },
+  "cameras": {
+    "top": {
+      "status": "estimated",
+      "model": "opencv_pinhole",
+      "camera_matrix": [
+        [
+          1101.6771637744612,
+          0.0,
+          624.0061111205425
+        ],
+        [
+          0.0,
+          1103.423198348221,
+          361.0236354515074
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        -0.4554425015402115,
+        0.3557676423815629,
+        -0.001953882305163861,
+        -0.0037359121814987952,
+        -0.17497190557065623
+      ],
+      "dist_coeff_order": [
+        "k1",
+        "k2",
+        "p1",
+        "p2",
+        "k3"
+      ],
+      "fitted_distortion_terms": [
+        "k1",
+        "k2",
+        "p1",
+        "p2",
+        "k3"
+      ],
+      "fixed_zero_terms": [],
+      "image_size": [
+        1280,
+        720
+      ],
+      "rms_px": 0.3149301563610323,
+      "per_view_rms_px": [
+        0.36340078711509705,
+        0.4666931629180908,
+        0.23031732439994812,
+        0.2858774960041046,
+        0.20814096927642822,
+        0.2228313833475113,
+        0.3480243980884552,
+        0.45901668071746826,
+        0.41356009244918823,
+        0.25424692034721375,
+        0.19444333016872406,
+        0.26095542311668396,
+        0.19579313695430756
+      ],
+      "board_normal_span_deg": 43.25380232174544,
+      "views": 13,
+      "board": {
+        "inner_corners": [
+          9,
+          7
+        ],
+        "square_m": 0.02
+      },
+      "validation": "Estimated from this run's photos; reprojection error is not independent accuracy validation.",
+      "camera": "top",
+      "device": "/dev/v4l/by-id/usb-USB_Camera_USB_Camera_20250807114148-video-index0",
+      "calibrated_at_utc": "2026-10-13T00:14:14.779712+00:00",
+      "optical_controls": {
+        "during_capture": {}
+      },
+      "reused_from": "/var/lib/armfarm/stations/armfarm/fresh-starts/715a127f-3a10-41c7-896b-9ad6a5c14131/workspace/calibration/20261012T190844_687968748/attempts/0001"
+    }
+  },
+  "map_reprojection_rms_px": 0.265368344092142,
+  "calibration_accepted": true,
+  "message": "Camera calibration complete.",
+  "workspace_map": "workspace_map.npz",
+  "coordinate_frame": "checkerboard_table",
+  "robot_alignment": "not_calibrated",
+  "height": "not_measured",
+  "finished_at_utc": "2026-10-13T00:14:22.152577+00:00",
+  "home_reached": true,
+  "home_joints": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex"
+  ],
+  "home_error_degrees": {
+    "shoulder_pan": 0.0879120879120876,
+    "shoulder_lift": 0.0,
+    "elbow_flex": 4.0,
+    "wrist_flex": 0.7032967032967044
+  },
+  "final_joints": {
+    "shoulder_pan": 12.967032967032967,
+    "shoulder_lift": -92.65934065934066,
+    "elbow_flex": 84.0,
+    "wrist_flex": 25.934065934065934
+  },
+  "physical_stops": {}
+}

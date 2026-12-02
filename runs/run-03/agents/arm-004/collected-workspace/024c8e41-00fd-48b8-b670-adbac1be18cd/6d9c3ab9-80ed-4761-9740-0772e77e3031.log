@@ -1,0 +1,5 @@
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+feedback {'outcome': 'unknown', 'object_held_verified': False, 'effort_is_force': False, 'reason': 'ambiguous_or_unstable_feedback', 'samples_available': 63, 'controller_contact_detected': False, 'controller_stable_seconds_required': 5.0, 'control_error_type': 'CalibrationRetry', 'control_error_message': 'Gripper reached closed limit without establishing object contact', 'control_error_message_truncated': False, 'control_completed': False}
+joints {'shoulder_pan': -68.7032967032967, 'shoulder_lift': 19.296703296703296, 'elbow_flex': 12.615384615384615, 'wrist_flex': 8.923076923076923, 'wrist_roll': 39.51648351648352, 'gripper': 0.7518796992481203}
+faults {'shoulder_pan': 0, 'shoulder_lift': 0, 'elbow_flex': 0, 'wrist_flex': 0, 'wrist_roll': 0, 'gripper': 0}
+{'episode': '20261119T165049-f377c217', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261119T165049-f377c217', 'frames': 232, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Closure attempted; retained object not yet independently verified'}

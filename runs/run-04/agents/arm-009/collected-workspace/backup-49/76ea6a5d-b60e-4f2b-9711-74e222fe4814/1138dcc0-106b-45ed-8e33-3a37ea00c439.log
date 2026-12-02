@@ -1,0 +1,12 @@
+0.065 {'requested': {'shoulder_pan': -39.436869616003186, 'shoulder_lift': -45.46287258888902, 'elbow_flex': 50.49635014782627, 'wrist_flex': 84.96708834175614, 'wrist_roll': 53.35165322997909}, 'final': {'shoulder_pan': -39.42857142857143, 'shoulder_lift': -45.18681318681319, 'elbow_flex': 50.59340659340659, 'wrist_flex': 85.0989010989011, 'wrist_roll': 53.40659340659341}}
+gripper 31.11111111111111
+0.035 {'requested': {'shoulder_pan': -24.291548505640947, 'shoulder_lift': -55.29201321053191, 'elbow_flex': 55.31691026691577, 'wrist_flex': 89.9756007803289, 'wrist_roll': 68.49569471763778}, 'final': {'shoulder_pan': -24.395604395604394, 'shoulder_lift': -55.2967032967033, 'elbow_flex': 55.42857142857143, 'wrist_flex': 90.10989010989012, 'wrist_roll': 68.52747252747253}}
+gripper 31.11111111111111
+0.005 {'requested': {'shoulder_pan': -4.598169836179032, 'shoulder_lift': -60.15024622657527, 'elbow_flex': 57.28300983030796, 'wrist_flex': 92.86763352669797, 'wrist_roll': 88.18600669483465}, 'final': {'shoulder_pan': -4.615384615384615, 'shoulder_lift': -59.86813186813187, 'elbow_flex': 57.53846153846154, 'wrist_flex': 92.83516483516483, 'wrist_roll': 88.21978021978022}}
+gripper 31.11111111111111
+-0.025 {'requested': {'shoulder_pan': 16.183489029078597, 'shoulder_lift': -58.1083068891524, 'elbow_flex': 56.48893518857083, 'wrist_flex': 91.6196597014524, 'wrist_roll': 108.96795988849203}, 'final': {'shoulder_pan': 16.21978021978022, 'shoulder_lift': -57.75824175824176, 'elbow_flex': 56.83516483516483, 'wrist_flex': 91.6043956043956, 'wrist_roll': 108.96703296703296}}
+gripper 31.11111111111111
+-0.055 {'requested': {'shoulder_pan': 33.44902989121173, 'shoulder_lift': -50.03175277048498, 'elbow_flex': 52.88185335332114, 'wrist_flex': 87.15010455348185, 'wrist_roll': 126.23644076991144}, 'final': {'shoulder_pan': 33.45054945054945, 'shoulder_lift': -49.934065934065934, 'elbow_flex': 53.23076923076923, 'wrist_flex': 87.12087912087912, 'wrist_roll': 126.37362637362638}}
+gripper 31.11111111111111
+-0.085 {'requested': {'shoulder_pan': 45.86937799909033, 'shoulder_lift': -38.60255020092142, 'elbow_flex': 46.41541743345264, 'wrist_flex': 82.18728717993046, 'wrist_roll': 138.65790968266379}, 'final': {'shoulder_pan': 45.934065934065934, 'shoulder_lift': -38.505494505494504, 'elbow_flex': 46.54945054945055, 'wrist_flex': 82.02197802197803, 'wrist_roll': 138.6813186813187}}
+gripper 31.11111111111111

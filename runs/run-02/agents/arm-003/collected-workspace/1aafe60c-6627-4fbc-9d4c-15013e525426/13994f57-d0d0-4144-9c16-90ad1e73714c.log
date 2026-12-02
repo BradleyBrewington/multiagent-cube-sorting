@@ -1,0 +1,1 @@
+{'reached': None, 'skipped': True, 'reason': 'Precision settling applies only to arm joints; no arm target supplied'}

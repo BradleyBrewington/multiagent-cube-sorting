@@ -1,0 +1,6 @@
+{'episode': '20261120T121536-30144929'}
+{'requested': {'shoulder_pan': 51.283346894794256, 'shoulder_lift': 29.817521378697034, 'elbow_flex': -6.540017974419638, 'wrist_flex': 21.771201999322695, 'wrist_roll': 10.0}, 'final': {'shoulder_pan': 51.20879120879121, 'shoulder_lift': 30.285714285714285, 'elbow_flex': -6.373626373626373, 'wrist_flex': 21.75824175824176, 'wrist_roll': 9.978021978021978}}
+[grip] Adaptive grasp: effort 200/1000, output ceiling 500/1000, stable hold 5.0s
+[grip] Stable adaptive hold: {"goal_raw": 2029, "measured_raw": 2072, "load_raw": 184, "temperature": 36, "overload_recoveries": 0, "stable_seconds": 5.0}
+{'outcome': 'contact_candidate', 'object_held_verified': False, 'effort_is_force': False, 'samples_available': 86, 'controller_contact_detected': True, 'controller_stable_seconds_required': 5.0, 'control_completed': True} 31.373889268626108
+{'episode': '20261120T121536-30144929', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T121536-30144929', 'frames': 247, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Cube3 closure pending retention test'}

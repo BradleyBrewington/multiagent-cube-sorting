@@ -1,0 +1,5 @@
+{'episode': '20261120T123400-dcbff18b'}
+{'requested': {'shoulder_pan': 60.745755008341035, 'shoulder_lift': -12.037397438813274, 'elbow_flex': -14.764777829356245, 'wrist_flex': 91.81566913083721, 'wrist_roll': 80.0}, 'final': {'shoulder_pan': 59.73626373626374, 'shoulder_lift': -8.043956043956044, 'elbow_flex': -14.54945054945055, 'wrist_flex': 92.61538461538461, 'wrist_roll': 79.6043956043956}}
+{'requested': {'shoulder_pan': 2.8750001850177775, 'shoulder_lift': -41.11761370192143, 'elbow_flex': -0.24929258721062397, 'wrist_flex': 101.39853621180637, 'wrist_roll': 80.0}, 'final': {'shoulder_pan': 3.7362637362637363, 'shoulder_lift': -39.34065934065934, 'elbow_flex': -0.13186813186813187, 'wrist_flex': 101.14285714285714, 'wrist_roll': 79.6043956043956}}
+tip [0.20271798478241196, -0.015704264304661902, 0.16820079611745956]
+{'episode': '20261120T123400-dcbff18b', 'folder': '/var/lib/armfarm/stations/armfarm/episodes/completed/20261120T123400-dcbff18b', 'frames': 332, 'quality_flags': [], 'training_ready': True, 'success': False, 'notes': 'Cube3 crossing above back of row'}

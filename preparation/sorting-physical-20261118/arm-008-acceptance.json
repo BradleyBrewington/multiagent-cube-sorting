@@ -1,0 +1,32 @@
+{
+  "arm": "arm-008",
+  "physical_readiness": {
+    "schema_version": 1,
+    "physical_validated": true,
+    "accepted_at": 1795036337.7096875,
+    "parking_joints_deg": {
+      "shoulder_pan": 13.05,
+      "shoulder_lift": -92.66,
+      "elbow_flex": 80,
+      "wrist_flex": 25.23,
+      "wrist_roll": 0.22
+    },
+    "parking_gripper_percent": 50,
+    "shared_area": "sorting-table",
+    "acceptance_scope": "Empty movement, current cameras, precise parking, installed kinematics and one-at-a-time visual control. Not arbitrary trajectory or contact-table certification.",
+    "input_hashes": {
+      "/var/lib/armfarm/stations/armfarm/settings.json": "cb19c48239ef641bdee074cb17a49b0a8f53e56fe0c645ae5abc26c1cea4b3f8",
+      "/opt/armfarm/reset-baseline/manifest.json": "cc59df3aeb07dd970ab798f75916925cbc78e113e7585beb8dffb16c084fa0b2",
+      "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/robot_geometry.json": "7d5bc10239a66b1d39196ea2af9590e079ce629852749f0ca9b3dd410f1c7707",
+      "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_geometry.json": "7d5bc10239a66b1d39196ea2af9590e079ce629852749f0ca9b3dd410f1c7707",
+      "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/capabilities.json": "0798c19319c0b8689fba5af6d41afb8e0a49593510409a689b9c6fe629e5d402",
+      "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/sorting-acceptance-evidence.json": "145d43db75acff4a1bae5fb389d6a33fa0c1a9b8c8614d3445a61a41e24549ca",
+      "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/tools/robot_resources.py": "c23e7208b6ad4fcce3d3f66dc18bd01218a104bc073e24cf52c172406876afa4",
+      "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/config/motors/arm-008.json": "007c202629e617d1a6f94864c4403175f5ff67f0c2ce457e8dada6eed1019277",
+      "/var/lib/armfarm/stations/armfarm/prepared/sorting-20261118/workspace/home_pose.json": "908e801e509a421a940722512db24462fd5390764e1e33a5464ccec438febb21",
+      "/opt/armfarm/pens/station.py": "a245aca8923d44788ab8c368cc507024ac3ca23f4e77fcaa09d39c85f204500d"
+    }
+  },
+  "baseline_sha256": "af8557f0b6eb5901bc47c5557dbf9908233ac9966dc11d956dd32b0fb9dcfc50",
+  "calibration_error": null
+}
